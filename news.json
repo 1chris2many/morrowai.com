@@ -4,8 +4,8 @@
   "latestSavedDigest": "2026-11-28",
   "fresh": true,
   "coverage": {
-    "count": 3,
-    "sourceCount": 3,
+    "count": 4,
+    "sourceCount": 4,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
@@ -33,6 +33,26 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-11-28-nvidia-s-most-advanced-ai-chips-found-in-chinese-data-centers-linked-to-blacklisted-megaspeed",
       "editorialNote": "Bloomberg report via The Verge; how the chips reached China is not established."
+    },
+    {
+      "digestItemId": 1218,
+      "digestDate": "2026-11-28",
+      "title": "OpenAI countersues Apple, alleging it took device secrets and pressured suppliers",
+      "summary": "OpenAI filed counterclaims against Apple in California federal court on November 27, Reuters reported, alleging that Apple obtained confidential information about a new OpenAI device and its hardware roadmap by rehiring an employee who had worked at OpenAI for six months, and that it discouraged hardware suppliers from working on future OpenAI devices. Apple denied both allegations, calling the counterclaims 'a transparent attempt to distract' from its own lawsuit, filed in July, which accuses OpenAI and two former Apple employees of misappropriating trade secrets.",
+      "whyItMatters": "The dispute now reaches suppliers as well as people. A newcomer building devices relies on manufacturers who also work for incumbents, so an allegation that one company discouraged suppliers from working with the other goes to whether a rival can get hardware made. Each side's case is that the other used employees to carry secrets across. These are contested claims in a pending case.",
+      "url": "https://www.channelnewsasia.com/business/openai-countersues-apple-stealing-trade-secrets-6588456",
+      "source": "CNA (Reuters)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-11-28-openai-countersues-apple-alleging-it-took-device-secrets-and-pressured-suppliers",
+      "editorialNote": "Allegations from OpenAI's counterclaims and Apple's response, as reported by Reuters; not court findings."
     },
     {
       "digestItemId": 1215,
@@ -9522,7 +9542,7 @@
     }
   ],
   "publicationStatus": "thin",
-  "notice": "2026-11-28 · Partial edition · 3 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-11-28T16:09:25.873Z",
-  "contentHash": "98cb33830968270f67797ddfaab7eea6916ee9e988ea8b9c4a679ed4466f7db2"
+  "notice": "2026-11-28 · Partial edition · 4 stories from 4 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-11-28T16:39:30.274Z",
+  "contentHash": "f23c90592e8e46e191e9049a5eda0e704b6a4ee10f8d4b3f8139ee56d634afd8"
 }
