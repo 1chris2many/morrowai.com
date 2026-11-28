@@ -1,18 +1,79 @@
 {
   "version": 1,
-  "digestDate": "2026-11-27",
+  "digestDate": "2026-11-28",
   "latestSavedDigest": "2026-11-28",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 3,
+    "sourceCount": 3,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
-  "pending": 8,
+  "pending": 5,
   "items": [
+    {
+      "digestItemId": 1217,
+      "digestDate": "2026-11-28",
+      "title": "Nvidia's Blackwell chips turn up in Chinese data centers tied to Megaspeed, Bloomberg reports",
+      "summary": "Nvidia Blackwell GB200 and GB300 chips, which were not approved for export to China, have been installed in at least two Chinese data centers with links to Megaspeed, Bloomberg reported, according to The Verge on November 27. Megaspeed, the Singapore company Alice Huang once led, was added to the US Entity List on November 23.",
+      "whyItMatters": "US export rules cover not only the sale but also reexport and end use, yet the report suggests the most advanced chips still reached China. That puts weight on verifying where chips are actually deployed, not only on sales assurances at the point of shipment. The report doesn't say how the chips got there, when, or whether Nvidia knew.",
+      "url": "https://www.theverge.com/tech/1043882/nvidias-most-powerful-chips-made-it-into-chinese-data-centers-linked-to-megaspeed",
+      "source": "The Verge (reporting Bloomberg)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Hardware",
+        "Policy",
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-11-28-nvidia-s-most-advanced-ai-chips-found-in-chinese-data-centers-linked-to-blacklisted-megaspeed",
+      "editorialNote": "Bloomberg report via The Verge; how the chips reached China is not established."
+    },
+    {
+      "digestItemId": 1215,
+      "digestDate": "2026-11-28",
+      "title": "Poland signs a $300 million, five-year deal for Palantir's AI command software",
+      "summary": "Poland's defence ministry signed an agreement on November 27 with Palantir worth about $300 million over five years for software that uses AI to support decision-making by army commanders, Reuters reported. Defence Minister Wladyslaw Kosiniak-Kamysz called it a 'watershed moment' and said all keys, servers and information are and will remain the exclusive property of the Polish Armed Forces. The deal follows a 2025 memorandum of understanding covering AI, IT and cybersecurity.",
+      "whyItMatters": "Governments buying AI for defense want the capability without handing over control. The minister's statement makes ownership of keys, servers and information Poland's condition, even though the software comes from a US vendor. That puts continuity and control obligations on the vendor relationship, for example what happens to access and data if the contract or politics change; Reuters does not describe the deployment terms.",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/27/poland-signs-contract-with-palantir-worth-300-million-over-5-years",
+      "source": "Reuters via The Star",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-11-28-poland-signs-300-million-five-year-ai-defense-software-deal-with-palantir",
+      "editorialNote": "Ministry statements as reported by Reuters."
+    },
+    {
+      "digestItemId": 1216,
+      "digestDate": "2026-11-28",
+      "title": "Sakana AI plans to begin training Sawara, its own foundation model, citing Japan's security needs",
+      "summary": "Sakana AI will begin work on Sawara, its own foundation model, this month and aims to release a smaller version in early 2027 followed by a larger one, CEO David Ha told TechCrunch. Ha said the model is mainly for Japan's industry and manufacturing, but that the country also needs domestic AI for security uses, particularly if access to foreign models becomes limited, and that a small model would suit on-premises deployment. Sakana has a research contract with Japan's Ministry of Defense and has worked with its communications ministry on detecting disinformation.",
+      "whyItMatters": "Ha describes requirements from government customers: auditing training data, customizing models and deploying them on-premises. A domestic model is his answer to meeting those requirements under Japanese control, while he acknowledges Japan will keep using US systems. The trade-off is capability for control: a national model may trail the frontier but can be run and inspected where the work is.",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Models",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-11-28-sakana-ai-s-ceo-says-its-new-foundation-model-is-about-more-than-japan-s-national-security",
+      "editorialNote": "Plans and rationale as described by Sakana's CEO."
+    },
     {
       "digestItemId": 1214,
       "digestDate": "2026-11-27",
@@ -9460,8 +9521,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "delayed",
-  "notice": "2026-11-27 · 4 stories · Today’s edition is delayed",
-  "publishedAt": "2026-11-28T14:52:55.445Z",
-  "contentHash": "49ae824e3ed2b80682c6e41e45f388f6b0731f03c8e914f5ae44f3644daf0859"
+  "publicationStatus": "thin",
+  "notice": "2026-11-28 · Partial edition · 3 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-11-28T16:09:25.873Z",
+  "contentHash": "98cb33830968270f67797ddfaab7eea6916ee9e988ea8b9c4a679ed4466f7db2"
 }
