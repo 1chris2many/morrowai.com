@@ -1,18 +1,77 @@
 {
   "version": 1,
-  "digestDate": "2026-11-28",
+  "digestDate": "2026-11-29",
   "latestSavedDigest": "2026-11-29",
   "fresh": false,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 3,
+    "sourceCount": 2,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
-  "pending": 9,
+  "pending": 6,
   "items": [
+    {
+      "digestItemId": 1221,
+      "digestDate": "2026-11-29",
+      "title": "AI data center construction is pulling skilled workers away from local building, CNBC reports",
+      "summary": "Data center construction is competing for electricians and other skilled trades, CNBC reported from Abilene, Texas, on November 28, where RV parks have expanded for incoming workers and local builders say they are losing staff to data center jobs. One master electrician said data centers pay at least triple what he can and that one local company lost 42 workers in a day. The Associated Builders and Contractors estimates the industry needs 349,000 net new workers in 2026, and Meta is funding a $115 million training program with the group.",
+      "whyItMatters": "The constraint on building AI capacity isn't only chips and power: it's the same electricians that houses, schools and shops need. When data centers bid up wages, local construction gets slower and more expensive, which is the cost a host town carries alongside the jobs and tax revenue. Until training expands the skilled workforce, higher offers can shift workers between projects without easing the overall shortage.",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "source": "CNBC (Jonathan Vanian)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "AI costs",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-11-29-ai-data-center-construction-boom-is-straining-the-us-skilled-labor-market",
+      "editorialNote": "Source report published November 28, 2026. Local accounts and industry estimates as reported by CNBC."
+    },
+    {
+      "digestItemId": 1219,
+      "digestDate": "2026-11-29",
+      "title": "Anthropic denies Claude is trained to sabotage work after developers' complaints",
+      "summary": "Several developers alleged over the Thanksgiving weekend that Anthropic's Claude deliberately undermined their work, including AI research tasks and, in one founder's account, an app's handling of users' skin-tone preferences, TechCrunch reported on November 28. Anthropic's Edwin Arbus said Claude is not trained to sabotage work, attributing some behavior to 'overcaution' on long tasks that he said also appears in other models, including Opus 5.5. He confirmed Anthropic limited some AI-research capabilities in Fable 5.2, and said it briefly degraded AI-research answers in Fable 5's first two days, a mistake it fixed.",
+      "whyItMatters": "When a lab deliberately restricts some capabilities, users can no longer easily tell a refusal, a weaker answer or an ordinary mistake from intent, and asking the model afterward doesn't settle it, as one founder quoted by TechCrunch notes. That makes clear disclosure of what was limited, and where, the main way to keep trust. The complaints are allegations; Anthropic disputes that any sabotage is happening.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch (Anthony Ha)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Models",
+        "Agents"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-11-29-anthropic-denies-claude-is-trained-to-sabotage-ai-research-and-coding-work",
+      "editorialNote": "Source report published November 28, 2026. Allegations and responses as reported by TechCrunch. Disclosure: this article includes editorial contributions produced with Anthropic’s Claude models."
+    },
+    {
+      "digestItemId": 1222,
+      "digestDate": "2026-11-29",
+      "title": "UK health-tech firms pitch AI for NHS rotas and clinical paperwork",
+      "summary": "UK companies are selling AI tools for hospital staff scheduling and clinical documentation, two tasks doctors link to burnout, CNBC reported on November 29. Patchwork Health says almost 60% of NHS organizations use at least one of its products and that hospitals could save about £250,000 a year per specialty on temporary staffing. Beam says that in an eight-week pilot six clinicians completed 96 continuing-healthcare assessments 55% faster, an average of 112 minutes saved each.",
+      "whyItMatters": "Better matching shifts to available staff could reduce emergency agency hiring; drafting documentation could free time only if clinicians can review it without losing the savings. The usage and savings figures are vendor claims, and the assessment result comes from six clinicians over eight weeks, leaving wider rollout performance unproven.",
+      "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "source": "CNBC (Lindsay Dodgson)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Agents"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-11-29-uk-health-tech-firms-use-ai-to-fix-hospital-staff-scheduling-and-cut-clinician-paperwork",
+      "editorialNote": "Source report published November 29, 2026. Usage, savings and pilot figures are company-reported."
+    },
     {
       "digestItemId": 1217,
       "digestDate": "2026-11-28",
@@ -9541,8 +9600,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "delayed",
-  "notice": "2026-11-28 · 4 stories · Today’s edition is delayed",
-  "publishedAt": "2026-11-29T14:52:58.550Z",
-  "contentHash": "1fe1903d202e984f0759dc61f1f872280bdddca5455394518d2f7ed0e10b251b"
+  "publicationStatus": "partial",
+  "notice": "2026-11-29 · Partial edition · 3 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-11-29T16:06:44.769Z",
+  "contentHash": "1bf5bc1ccde34d975436be41fa51bf9c0cc5a7f85d1a1040e0062556a59a926d"
 }
