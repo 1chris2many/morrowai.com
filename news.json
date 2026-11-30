@@ -1,18 +1,76 @@
 {
   "version": 1,
-  "digestDate": "2026-11-29",
+  "digestDate": "2026-11-30",
   "latestSavedDigest": "2026-11-30",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 3,
+    "sourceCount": 3,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
-  "pending": 9,
+  "pending": 6,
   "items": [
+    {
+      "digestItemId": 1223,
+      "digestDate": "2026-11-30",
+      "title": "AWS adds agent-native Docs, Sheets and Slides to its Quick workspace",
+      "summary": "AWS announced Quick Docs, Sheets and Slides on November 30: productivity apps in which agents can make tracked edits, comment and update connected data, with a visible cursor showing their activity. AWS says agents can use context from employees’ projects, conversations and previous decisions and suggest changes when new information arrives. Docs enters preview in December; Sheets and Slides follow in January 2027.",
+      "whyItMatters": "The proposed workflow brings information from email, business systems and conversations into the file being edited. If those connections stay accurate, agents could keep a document current as decisions change, reducing repeated manual updates. Source-linked suggestions and review matter because an error in the connected data could otherwise spread into several working files; AWS has not established those benefits for these upcoming previews.",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "source": "Amazon",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Agents"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-11-30-amazon-launches-ai-native-quick-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+      "editorialNote": "AWS announcement; product capabilities and benefits are vendor claims. The new apps are not yet generally available."
+    },
+    {
+      "digestItemId": 1224,
+      "digestDate": "2026-11-30",
+      "title": "Jensen Huang is scheduled to face Congress this week",
+      "summary": "Nvidia CEO Jensen Huang is scheduled for closed-door questioning by House committees on December 1 and a public Senate Banking Committee hearing on December 3, The Verge reported on November 29. General counsel Tim Teter is due before lawmakers on December 2. The report says questions are expected about Huang’s relationship with Alice Huang, a suspected Chinese spy, and Nvidia’s chip sales to intermediaries.",
+      "whyItMatters": "The hearings would bring scrutiny of Nvidia’s leadership and export controls into the same proceeding. Public testimony could make commitments on buyer vetting easier to scrutinize later, but neither new restrictions nor changes to Nvidia’s controls are established outcomes of a scheduled hearing.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-11-30-jensen-huang-scheduled-to-testify-before-congress-this-week-over-nvidia-china-chip-concerns",
+      "editorialNote": "Scheduled hearings as reported by The Verge."
+    },
+    {
+      "digestItemId": 1225,
+      "digestDate": "2026-11-30",
+      "title": "New US rule targets Chinese AI labs' use of Nvidia chips in overseas data centers",
+      "summary": "A Commerce Department rule introduced this month aims to stop Chinese firms using advanced Nvidia chips in overseas data centers, CNBC reported on November 29. Citing people familiar with the matter, Reuters reported that Z.AI is behind schedule on its next flagship model and Moonshot expects development cycles to lengthen. Analysts told CNBC that chip restrictions and a crackdown on model distillation could widen the US–China model gap through 2027.",
+      "whyItMatters": "Renting compute abroad let Chinese labs train large models without importing restricted chips. Closing that route would hit frontier-scale training hardest, one analyst told CNBC; smaller open-weight models may be less affected if domestic capacity covers their needs. These are reported delays and forecasts, not a measured causal estimate of the rule’s effect.",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-11-30-new-us-chip-export-rule-threatens-to-widen-the-ai-gap-between-american-and-chinese-models",
+      "editorialNote": "Rule effects and lab delays are as reported by CNBC and Reuters, citing analysts and unnamed sources."
+    },
     {
       "digestItemId": 1221,
       "digestDate": "2026-11-29",
@@ -9600,8 +9658,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "delayed",
-  "notice": "2026-11-29 · 3 stories · Today’s edition is delayed",
-  "publishedAt": "2026-11-30T14:53:02.192Z",
-  "contentHash": "38722a1585e8a6a487201a39689fc6bdcb9cf6fc4e0fc2089100d88f691066df"
+  "publicationStatus": "thin",
+  "notice": "2026-11-30 · Partial edition · 3 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-11-30T16:06:21.746Z",
+  "contentHash": "fbb0971ca20fa0f44216a00ca27ddfbc1d43b76c3f06e8a5da3fbfda88b4641c"
 }
