@@ -4,8 +4,8 @@
   "latestSavedDigest": "2026-11-30",
   "fresh": true,
   "coverage": {
-    "count": 3,
-    "sourceCount": 3,
+    "count": 4,
+    "sourceCount": 4,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
@@ -70,6 +70,26 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-11-30-new-us-chip-export-rule-threatens-to-widen-the-ai-gap-between-american-and-chinese-models",
       "editorialNote": "Rule effects and lab delays are as reported by CNBC and Reuters, citing analysts and unnamed sources."
+    },
+    {
+      "digestItemId": 1226,
+      "digestDate": "2026-11-30",
+      "title": "Nvidia will require location-verification software for foreign neocloud customers",
+      "summary": "Nvidia said on November 30 it is expanding its export-control compliance programs and will require non-US neocloud providers to use Fleet Intelligence, a tool that lets customers verify the identity and location of their products for Commerce Department audits; Nvidia says it already covers more than 100,000 data-center GPUs. The company said it will keep doing post-shipment checks at customer sites, apply the Commerce Department's new remote-access rules worldwide, create a chief compliance officer role reporting to the CEO and board, have its chief security officer report to the CEO, and establish a national-security team. The announcement comes the day before Huang's scheduled closed-door House session.",
+      "whyItMatters": "This extends Nvidia's controls toward where a chip ends up running: software that reports a GPU's location makes diversion checkable after shipment, the kind of verification that recent reports of advanced chips found in China raise questions about. Its value depends on coverage and enforcement: whether every relevant customer is enrolled, and what happens when a location doesn't match. These are announced measures; their effectiveness is untested.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "source": "NVIDIA Newsroom",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-11-30-nvidia-will-require-location-verification-software-for-foreign-neocloud-customers",
+      "editorialNote": "Company announcement; effectiveness not established."
     },
     {
       "digestItemId": 1221,
@@ -9659,7 +9679,7 @@
     }
   ],
   "publicationStatus": "thin",
-  "notice": "2026-11-30 · Partial edition · 3 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-11-30T16:06:21.746Z",
-  "contentHash": "fbb0971ca20fa0f44216a00ca27ddfbc1d43b76c3f06e8a5da3fbfda88b4641c"
+  "notice": "2026-11-30 · Partial edition · 4 stories from 4 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-11-30T16:25:10.940Z",
+  "contentHash": "60ac750bd14c0cdafc90bc4eb1b127607cb0fae93dd4b113d1b2c0df270b92d8"
 }
