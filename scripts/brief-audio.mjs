@@ -13,6 +13,7 @@ export function narration(b){
  // Chronological for listening; newest-first remains better for scanning the page.
  for(const d of [...b.developments].sort((a,b)=>a.date.localeCompare(b.date)))parts.push(`${d.dateKind==='source-review'?'Source checked ':''}${new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',timeZone:'UTC'}).format(new Date(d.date+'T12:00:00Z'))}. ${d.title}. ${d.text}${d.why?` Why it’s here. ${d.why}`:''} Source: ${d.source}.`);
  parts.push(`What to watch. ${b.watch}`);
+ if(b.disclosure)parts.push(b.disclosure);
  return parts.join('\n\n');
 }
 export const audioHash=b=>createHash('sha256').update(AUDIO_VERSION+'\n'+narration(b)).digest('hex');

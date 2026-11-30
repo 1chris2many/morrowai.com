@@ -56,7 +56,7 @@ test('all five new cards are triaged without forcing a new theme or redating gov
  assert.ok(!briefs.some(b=>b.developments.some(d=>d.id===975)));
  // This dated regression must not require later news to have been triaged.
  const historicalFeed={...feed,items:feed.items.filter(i=>i.digestDate<='2026-10-17')};
- const q=themeQueue(historicalFeed,briefs.map(b=>b.reviewedAt).sort().at(-1));assert.equal(q.candidates.length,0);
+ const q=themeQueue(historicalFeed,briefs.map(b=>b.reviewedAt).sort().at(-1),briefs);assert.equal(q.candidates.length,0);
  assert.ok(q.updates.every(b=>b.items.length===0));
  assert.equal(get('ai-regulation').reviewedAt,'2026-10-09');
 });

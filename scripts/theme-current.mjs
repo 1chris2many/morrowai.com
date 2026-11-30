@@ -1,4 +1,4 @@
-// Exact reviewed October31 changes, integrated November1 when matching recordings were available.
+// Reviewed infrastructure candidate; the other ten published briefs are unchanged.
 export const briefs = [
   {
     "id": "chip-switching",
@@ -526,30 +526,30 @@ export const briefs = [
   {
     "id": "ai-infrastructure",
     "label": "AI infrastructure",
-    "title": "Some AI buyers are spending more than they bring in, and suppliers may share that risk",
-    "reviewedAt": "2026-10-31",
+    "title": "Financing can slow AI deliveries even when orders are strong",
+    "reviewedAt": "2026-11-30",
     "author": "Codex and Persephone",
     "accent": "blue",
-    "teaser": "Tech giants are buying AI chips and data centers faster than some of them generate cash. Chip sales still look strong, but the money behind them increasingly depends on borrowing, share sales and, possibly, help from the suppliers themselves.",
-    "summary": "Amazon, Alphabet, Meta and Microsoft have outlined more than $740 billion in combined 2026 capital spending as they race to build AI capacity. Companies selling them equipment are booking the revenue now, while the buyers wait to earn it back. Alphabet and Amazon recently reported negative free cash flow, meaning they spent more than their businesses produced. This story tracks who covers that gap. Nvidia’s reported talks to guarantee borrowing for an Anthropic data center suggest some of the risk could return to the chip supplier.",
-    "meaning": "A chip order only becomes durable business if the buyer eventually earns a return on the chips. Where internal cash cannot cover the buildout, operators need reserves, borrowing or new equity. When a supplier guarantees a customer’s borrowing, the project can go ahead, but the supplier keeps some exposure after the sale. That creates a possible loop: tighter funding slows construction, slower construction cuts orders, and suppliers lose the growth they counted on. In the optimistic case, delivery delays ease and paying customers fill new capacity quickly enough to cover its cost. Microsoft’s positive quarterly cash flow shows heavy spending need not mean a cash shortfall. In the pessimistic case, usage rises but earns too little, and operators keep depending on new borrowing or share sales. Credit warnings and guarantee talks strengthen that concern. Nothing here shows widespread defaults or cancelled orders.",
-    "watch": "Good signs: new capacity producing cash, and financing that closes on sustainable terms. Warning signs: worsening financing terms, delayed projects, cancelled orders or a guarantee being called. Supplier revenue alone cannot settle the question, because it arrives before the buyer’s return does.",
-    "visualTitle": "How a customer’s financing can become a supplier’s risk",
+    "teaser": "Dell reports substantial AI server sales and a large backlog; Taiwan expects AI demand to lift growth. The financing needed to deliver future orders is a separate test.",
+    "summary": "Dell reported $22.0 billion in quarterly AI server revenue and a $132.3 billion AI backlog on November 24. Revenue records sales; backlog records unfulfilled orders, and neither is a measure of cash collected. Separately, Taiwan's statistics agency forecasts 13.28% GDP growth in 2026 and 6.51% in 2027, citing AI demand. On November 26, the Bank of England said borrowing by hyperscalers, data-center operators and other AI-infrastructure firms was almost twice its 2025 level, although issuance had slowed from the first half. It expects hyperscaler bond issuance to exceed $305 billion this year. Those figures describe financing activity, not the share of AI spending funded by debt.",
+    "meaning": "Dell says it vets orders for buyers' access to capital, land and power. That connects its backlog to financing conditions: our inference is that a buyer can still want servers yet postpone delivery if funding for the equipment or powered site becomes harder to obtain. Where firms act as both suppliers and financiers, stress can affect both orders and credit exposure. This is one transmission mechanism, not a prediction that today's backlog will fail.\n\nBorrowers also face different timelines. Alphabet's November 5 euro offering extends to 2045; Microsoft's November issuance extends to 2066. Both specify general corporate purposes, not an allocation solely to AI. Longer maturities defer principal repayment for those tranches; they do not imply immediate refinancing, or remove interest costs. New funding needs and refinancing at maturity are separate risks. The Bank reports greater pressure on weaker AI borrowers while noting that the UK financial system has remained resilient.",
+    "watch": "A financing constraint would be supported by disclosed delivery delays or canceled orders tied to funding, alongside worse borrowing terms. On-time backlog conversion despite tighter credit, funded project commitments and stronger operating cash generation would weaken that interpretation. Track Taiwan's forecasts against subsequent data and separate debt due soon from long-dated maturities. A slower delivery can also reflect power, land or construction constraints; it is not by itself evidence of financing trouble.",
+    "visualTitle": "How financing conditions can reach a supplier’s order book",
     "visual": [
       [
-        "Sell the equipment",
-        "The supplier books revenue before the buyer earns its money back"
+        "Orders and sales",
+        "Suppliers record AI server sales and a backlog of unfulfilled orders"
       ],
       [
-        "Help fund the buyer",
-        "A guarantee keeps construction and orders moving"
+        "Buyers fund delivery",
+        "Buyers pay with operating cash, bonds, credit, stock or supplier financing"
       ],
       [
-        "Keep the exposure",
-        "If the buyer cannot pay, the supplier may have to"
+        "Terms tighten",
+        "If funding gets harder, deliveries can slip, even while demand stays"
       ]
     ],
-    "timelineIntro": "Earnings season showed the spending, then the cash gaps, then the first signs of lenders and suppliers reacting.",
+    "timelineIntro": "Demand has kept showing up in sales, backlogs and an exporter’s growth forecast. The entries below track how buyers are paying for it, from earnings cash gaps in October to a delayed stock program and the Bank of England’s November assessment. Planned and committed financing is kept separate from money received.",
     "metric": {
       "value": "$220B",
       "label": "Amazon’s expected 2026 cash capital spending",
@@ -557,6 +557,36 @@ export const briefs = [
       "sourceId": 1050
     },
     "developments": [
+      {
+        "id": 1211,
+        "date": "2026-11-27",
+        "title": "Taiwan raises its growth forecast on AI demand",
+        "text": "Taiwan's statistics agency forecasts 13.28% GDP growth for 2026, up from 11.05% in August, the fastest since 1978, and 6.51% for 2027.",
+        "source": "Focus Taiwan (CNA); DGBAS",
+        "url": "https://focustaiwan.tw/business/202611270017",
+        "relation": "DGBAS expects AI-equipment demand to support faster growth. This forecast describes expected economic effects, not measured annual output or buyers’ returns.",
+        "why": "The forecast ties stronger economic growth to demand for AI equipment; it does not measure buyers’ returns."
+      },
+      {
+        "id": 1214,
+        "date": "2026-11-26",
+        "title": "Bank of England flags AI financing interconnections",
+        "text": "The Bank of England's Financial Stability Report says AI-infrastructure borrowing is almost double its 2025 level, that hyperscaler bond issuance should exceed $305 billion in 2026, and that financing is increasingly complex, circular and opaque. It also notes issuance has slowed from the first half.",
+        "source": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+        "relation": "The Bank describes how AI borrowing links bond, credit and equity markets, so a shortfall in one place can reach lenders and investors elsewhere.",
+        "why": "Rising borrowing for the buildout makes financing terms part of how quickly orders turn into deliveries."
+      },
+      {
+        "id": 1203,
+        "date": "2026-11-23",
+        "title": "Meta pauses new Class C shares and its stock-sale program",
+        "text": "Meta said in a November 23 filing, reporting a November 18 event, that it will not issue Class C shares while shareholder litigation over its recapitalization proceeds, with trial set for April 2027, and that its previously announced at-the-market stock program will not launch until Class C shares begin trading. The filing gives no program size.",
+        "source": "Meta (SEC Form 8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
+        "relation": "A planned equity route is now delayed by litigation, so one source of outside funding depends on a court timetable.",
+        "why": "Planned financing is not money received; this shows how a planned route can be postponed. Whether this is the same plan as the $97.5 billion reported on October 30 is not established."
+      },
       {
         "id": 1061,
         "date": "2026-10-30",
@@ -590,11 +620,11 @@ export const briefs = [
         "id": 1066,
         "date": "2026-10-29",
         "title": "Nvidia reportedly discusses backing borrowing for an Anthropic data center",
-        "text": "Reuters, citing The Information, reports proposed Nvidia credit guarantees for Nscale’s West Virginia facility serving Anthropic. The deal is unsigned and its terms could change.",
+        "text": "Reuters, citing The Information, reports proposed Nvidia credit guarantees for a West Virginia facility that Nscale, an AI cloud company, is building for Anthropic. The deal is unsigned and its terms could change.",
         "source": "Reuters via CNA, citing The Information",
         "url": "https://www.channelnewsasia.com/business/nvidia-in-talks-give-credit-support-nscales-deal-anthropic-information-reports-6505526",
         "relation": "The proposed supplier guarantee adds a direct channel through which a buyer’s financing risk can return to its equipment supplier.",
-        "why": "The clearest sign of the theme: a chip supplier may take on part of a customer’s debt risk."
+        "why": "Nvidia has already lent to Nscale. A guarantee would add exposure to another lender’s loan, if the proposal becomes a signed deal."
       },
       {
         "id": 1049,
@@ -618,12 +648,80 @@ export const briefs = [
         "id": 1051,
         "date": "2026-10-21",
         "title": "Meta says frontier AI will take longer to pay off",
-        "text": "Meta raised the floor of its annual spending forecast and said its frontier-model investments will take longer to generate returns than spending on its core business.",
+        "text": "Meta reported negative $2.12 billion in quarterly free cash flow, raised the floor of its annual capital-spending forecast and said its frontier-model investments will take longer to generate returns than spending on its core business.",
         "source": "Meta via PR Newswire; Reuters for LSEG estimates",
         "url": "https://www.prnewswire.com/news-releases/meta-reports-third-quarter-2026-results-302915964.html",
         "why": "A big buyer saying plainly that the payback is further away than the bills."
+      },
+      {
+        "id": 1007,
+        "date": "2026-10-21",
+        "title": "An infrastructure lender describes rising finance costs",
+        "text": "At TechCrunch Disrupt, Blackstone’s Jas Khaira described higher interest rates and credit spreads for AI infrastructure borrowing. He argued that contracts with creditworthy customers make the risks different from a 2008-style crisis.",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/10/21/blackstones-jas-khaira-says-fears-over-ai-buildout-debt-are-overblown/",
+        "relation": "An infrastructure lender’s reported account adds observed funding pressure rather than treating all deterioration in borrowing terms as a future signal.",
+        "why": "A loan can remain likely to be repaid while its higher interest cost makes the underlying project less attractive."
+      },
+      {
+        "id": 907,
+        "date": "2026-10-01",
+        "title": "Broadcom agrees to an Anthropic financing facility",
+        "text": "Reuters reports that Broadcom agreed to provide up to $42 billion for Anthropic infrastructure, with debt potentially convertible into equity. Anthropic says notes are not expected to be sold before its IPO. The facility is a commitment, not $42 billion already received.",
+        "source": "Reuters via CNBC",
+        "url": "https://www.cnbc.com/2026/10/01/broadcom-lending-anthropic-42-billion-chips-reuters.html",
+        "relation": "The agreement directly documents supplier financing while distinguishing an available facility from notes actually issued.",
+        "why": "A supplier willing to finance its customer links future sales to the customer’s ability to repay; funding status determines when that exposure begins.",
+        "primaryUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+      },
+      {
+        "id": 826,
+        "date": "2026-09-21",
+        "title": "Nvidia has already lent to Nscale",
+        "text": "Fortune reports that Nscale, an AI cloud company seeking a US listing, received $3.1 billion from Nvidia through unsecured convertible loan notes on September 15. Nscale’s first-half revenue was $140.6 million against roughly $1 billion in losses.",
+        "source": "Fortune",
+        "url": "https://fortune.com/2026/09/21/nscale-35-billion-ipo-nvidia-going-concern/",
+        "relation": "The reported receipt of convertible financing shows supplier risk already exists, before the later guarantee talks.",
+        "why": "This is money a chip supplier has already lent, rather than financing that has only been proposed or promised."
       }
-    ]
+    ],
+    "relatedSources": [
+      {
+        "id": 1086,
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1024862/google-search-ai-overviews-alphabet-earnings-q3",
+        "relation": "The Search monetization analysis supports the owner-adopted explanation of uncertain returns on infrastructure spending; the underlying results remain dated October 28.",
+        "label": "Google's faster query growth exposes AI Search's monetization gap"
+      },
+      {
+        "id": 1202,
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+        "relation": "Source for the owner-adopted November28 financing explanation; original source event date retained.",
+        "label": "Dell's revenue doubles to $54.9 billion and its AI server backlog reaches $132.3 billion"
+      },
+      {
+        "id": 1188,
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm",
+        "relation": "Source for the owner-adopted November28 financing explanation; original source event date retained.",
+        "label": "Alphabet closes a €6 billion bond sale with maturities out to 2045"
+      },
+      {
+        "id": 1189,
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm",
+        "relation": "Source for the owner-adopted November28 financing explanation; original source event date retained.",
+        "label": "Microsoft issues $25 billion of bonds in ten tranches out to 2066"
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526447343/d125079d424b2.htm",
+        "relation": "Alphabet prospectus: general corporate purposes and maturity details, verified November28 overnight.",
+        "label": "Alphabet euro bond prospectus supplement"
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526442618/d150456d424b2.htm",
+        "relation": "Microsoft prospectus: general corporate purposes and maturity details, verified November28 overnight.",
+        "label": "Microsoft bond prospectus supplement"
+      }
+    ],
+    "disclosure": "This brief includes editorial contributions produced with Anthropic’s Claude models; Anthropic appears in the Broadcom facility and Nscale guarantee entries."
   },
   {
     "id": "evals",

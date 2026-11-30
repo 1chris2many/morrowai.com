@@ -1,7 +1,9 @@
 import {readFileSync} from 'node:fs';
+export const nov30Revision=JSON.parse(readFileSync(new URL('./theme-nov30-fixture.json',import.meta.url)));
+export function beforeNov30(value){const c=value&&nov30Revision.changes[value.id];return c&&JSON.stringify(value)===JSON.stringify(c.after)?c.before:value;}
 export const auditRevision=JSON.parse(readFileSync(new URL('./theme-audit-20261031-fixture.json',import.meta.url)));
 // Restore only an exact independently reviewed replacement; unexpected edits must still fail.
-export function beforeAuditRevision(value){const c=value&&auditRevision.changes[value.id];return c&&JSON.stringify(value)===JSON.stringify(c.after)?c.before:value;}
+export function beforeAuditRevision(value){value=beforeNov30(value);const c=value&&auditRevision.changes[value.id];return c&&JSON.stringify(value)===JSON.stringify(c.after)?c.before:value;}
 export const readerRevision=JSON.parse(readFileSync(new URL('./theme-reader-20261031-fixture.json',import.meta.url)));
 export function beforeReaderRewrite(value){value=beforeAuditRevision(value);const c=value&&readerRevision.changes[value.id];return c&&JSON.stringify(value)===JSON.stringify(c.after)?c.before:value;}
 export const oct31Revision=JSON.parse(readFileSync(new URL('./theme-oct31-fixture.json',import.meta.url)));

@@ -23,7 +23,8 @@ test('new edition refreshes Latest and chronological themes without stale headli
  c.url='https://example.com/synthetic-next-edition';
  const out=renderHome(home,next,perspectives),latest=section(out,'latest');
  assert.equal((latest.match(/data-digest-item-id=/g)||[]).length,1);assert.ok(latest.includes(c.summary));assert.ok(latest.includes(c.digestDate));
- assert.ok(section(out,'developing').includes((count+1)+' related stories'));
+ assert.equal(related(next,'safety-vs-capability').length,count+1); // New coverage does not reactivate an aged briefing.
+ if(section(out,'developing').includes('data-theme="safety-vs-capability"'))assert.ok(section(out,'developing').includes((count+1)+' related stories'));
  assert.equal(section(out,'about'),section(home,'about'));
 });
 test('single-story themes are not featured and new published Perspectives can grow the list',()=>{

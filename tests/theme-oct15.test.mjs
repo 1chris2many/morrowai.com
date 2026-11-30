@@ -67,7 +67,7 @@ test('new economics briefing distinguishes pricing structures and event dates',(
  assert.match(original[2].text,/Above that threshold/);
  assert.match(beforeOct21(b).meaning,/not measured savings between equivalent systems/);
  assert.match(beforeOct21(b).watch,/preserve the needed quality/);
- const queue=themeQueue(feed,reviewDay);
+ const queue=themeQueue(feed,reviewDay,briefs);
  assert.ok(!queue.candidates.some(c=>c.id===b.id));
  for(const id of [961,965,966,967,968])assert.ok(reviewedIds.includes(id));
  for(const id of [961,946,935]){
@@ -77,7 +77,7 @@ test('new economics briefing distinguishes pricing structures and event dates',(
 });
 test('triaged sources clear pending updates without claiming a new governance synthesis',()=>{
  for(const id of [962,963,964])assert.ok(reviewedIds.includes(id));
- const queue=themeQueue(feed,reviewDay);
+ const queue=themeQueue(feed,reviewDay,briefs);
  assert.deepEqual(queue.updates.find(b=>b.id===safety.id).items,[]);
  assert.deepEqual(queue.updates.find(b=>b.id==='ai-regulation').items,[]);
  const stale={version:1,briefs:{[safety.id]:{hash:'0818b97ff9aa5ffb0285fbd01dad86e57533f616dd302f95dd42cc7c93784cad'}}};

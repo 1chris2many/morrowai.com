@@ -16,7 +16,7 @@ test('every rewritten brief shows readers how each story connects to the theme',
  assert.ok(!out.includes(active[0].developments[0].relation));
 });
 test('a new development without a reader-facing why fails the build',()=>{
- const copy=structuredClone(briefs),b=copy.find(x=>x.id==='ai-market-leadership');delete b.developments[0].why;
+ const copy=structuredClone(briefs),b=copy.find(x=>x.id==='ai-infrastructure');delete b.developments[0].why;
  assert.throws(()=>validateBriefs(feed,copy),/reader-facing why/);
 });
 test('stories read oldest-first on the page and in narration',()=>{

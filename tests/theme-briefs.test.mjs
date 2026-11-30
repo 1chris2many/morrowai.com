@@ -24,7 +24,7 @@ test('substantive source-backed briefings are stable, HTML-first and escaped',()
  assert.equal((out.match(/<h3>Why it matters<\/h3>/g)||[]).length,live.length);
  assert.equal((out.match(/<h3>What to watch<\/h3>/g)||[]).length,live.length);
  const sources=[...live.flatMap(b=>b.developments),...Object.values(sourceHistory).flatMap(b=>b.developments)];
- assert.equal((out.match(/opens in a new tab/g)||[]).length,sources.reduce((n,d)=>n+1+Number(Boolean(d.primaryUrl)),0));
+ assert.equal((out.match(/opens in a new tab/g)||[]).length,sources.reduce((n,d)=>n+1+Number(Boolean(d.primaryUrl)),0)+live.reduce((n,b)=>n+(b.relatedSources?.length||0),0));
  assert.match(out,/real publishers’ editorial channels/);
  assert.match(out,/noindex,nofollow/);assert.doesNotMatch(renderThemes(home,feed),/noindex|nofollow" data-preview/);
  assert.match(out,/rel="canonical" href="https:\/\/usefulaiwerks.com\/themes.html"/);
@@ -42,7 +42,7 @@ test('new coverage changes related inventory, never analysis date or copy',()=>{
  assert.match(out,/news.html#new-coverage/);
  const escape=value=>value.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  for(const b of live)assert.ok(out.includes(escape(b.meaning)));
- assert.match(briefingCards(next),/themes.html#workplace-agents/);
+ assert.match(out,/id="workplace-agents"/); // The full historical brief remains available even after its homepage card ages out.
 });
 test('October 7 editorial additions preserve scope and untouched review dates',()=>{
  assert.equal(briefs.find(b=>b.id==='ai-regulation').reviewedAt,'2026-10-09');

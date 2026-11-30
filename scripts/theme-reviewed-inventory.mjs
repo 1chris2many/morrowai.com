@@ -133,3 +133,6 @@ reviewedIds.push(1073,1074,1076,1077);
 // not the existing retention/privacy conflict.1080/1082 concern copyright and
 // usage-policy boundaries; no new synthesis or review-date advance is warranted.
 reviewedIds.push(1078,1079,1080,1081,1082);
+
+// November30: infrastructure source matrix and morning three-card triage; no other briefing review dates advanced.
+reviewedIds.push(1211,1214,1203,1086,1202,1188,1189,1223,1224,1225);

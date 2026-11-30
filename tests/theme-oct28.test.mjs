@@ -27,6 +27,8 @@ test('triage closes current evidence while retaining distinct event dates and th
  assert.equal(infra.developments[0].date,'2026-10-28');assert.equal(safety.developments[0].date,'2026-10-26');assert.equal(safety.reviewedAt,'2026-10-28');
  assert.equal(robot.reviewedAt,'2026-10-20');assert.equal(lifecycle(robot,'2026-10-28').status,'watching');
  for(const id of[1038,1039,1040,1041,1042])assert.ok(reviewedIds.includes(id));
- const q=themeQueue(feed,'2026-10-28',briefs.map(beforeOct29));assert.equal(q.updates.flatMap(x=>x.items).length,0);assert.equal(q.candidates.length,0);assert.equal(q.unclassified.filter(x=>!reviewedIds.includes(x.id)).length,0);
+ //1034 was still held on October28; its later publication must not enter this historical triage snapshot.
+ const historicalFeed={...feed,items:feed.items.filter(i=>i.digestItemId!==1034)};
+ const q=themeQueue(historicalFeed,'2026-10-28',briefs.map(beforeOct29));assert.equal(q.updates.flatMap(x=>x.items).length,0);assert.equal(q.candidates.length,0);assert.equal(q.unclassified.filter(x=>!reviewedIds.includes(x.id)).length,0);
  assert.ok(!reviewedIds.includes(980));assert.ok(!reviewedIds.includes(1034));
 });

@@ -48,7 +48,7 @@ test('nine exact reviewed sources including earlier coverage connect to stable n
  validateBriefs(feed);
  const ids=[974,985,986,987,988,1014,1028,1063,1064];
  assert.deepEqual(new Set(related(feed,b.id).map(i=>i.digestItemId)),new Set(ids));
- assert.match(briefingCards(feed),/themes.html#ai-market-leadership/);
+ assert.match(readFileSync(new URL('../themes.html',import.meta.url),'utf8'),/id="ai-market-leadership"/); // Stable historical anchor, independent of homepage aging.
  for(const id of ids){
   const item=feed.items.find(i=>i.digestItemId===id);assert.ok(item.anchor);
   const next=structuredClone(feed);next.items=next.items.filter(i=>i.digestItemId!==id);
