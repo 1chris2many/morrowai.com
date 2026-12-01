@@ -1,18 +1,97 @@
 {
   "version": 1,
-  "digestDate": "2026-11-30",
+  "digestDate": "2026-12-01",
   "latestSavedDigest": "2026-12-01",
   "fresh": false,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 4,
+    "sourceCount": 3,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
-  "pending": 11,
+  "pending": 7,
   "items": [
+    {
+      "digestItemId": 1230,
+      "digestDate": "2026-12-01",
+      "title": "Amodei proposes AI legislation principles, including a waiting period before models improve their successors",
+      "summary": "Anthropic CEO Dario Amodei published an essay on November 30 setting out five principles for possible AI legislation, including required risk-assessment standards, rigorous testing and auditing, and preventing full recursive self-improvement, CNBC reported. He proposed a 'speed limit' barring frontier models from being used to improve future models for 60 to 90 days, and said Anthropic will test a 14-day waiting period. He also said Anthropic has delayed pretraining its next model until January to meet its safety and security goals.",
+      "whyItMatters": "A waiting period would turn concern about AI improving itself into a measurable rule: a fixed delay before a model could help build its successor, allowing time for testing. A voluntary pause binds only the company that adopts it. Anthropic's announced trial and training delay are commitments to check, rather than evidence that an industry-wide limit is in place.",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Models"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-01-anthropic-delays-its-next-model-s-training-as-amodei-calls-for-ai-speed-limit-laws",
+      "editorialNote": "Proposals and company plans as described in Amodei's essay, reported by CNBC. Disclosure: this article includes editorial contributions produced with Anthropic’s Claude models."
+    },
+    {
+      "digestItemId": 1228,
+      "digestDate": "2026-12-01",
+      "title": "Anthropic says its cryptography results don't break current encryption",
+      "summary": "After weekend speculation that Anthropic's AI had broken RSA-2048, Anthropic said on November 30 that its results have no practical consequences for today's security systems, The Verge reported. Outside cryptographers from institutions including Stanford, MIT and IBM Research said Anthropic had shared mathematical results concerning post-quantum cryptography with some members on November 16, and that these did not come close to compromising current NIST standards.",
+      "whyItMatters": "The episode shows how a disclosure process can itself cause alarm: a placeholder website for reviewing a possible cryptographic 'break' was read as proof of one. Setting up outside review before publishing a security result is the careful move, but leaving it unexplained invited the worst reading. The substance, per the reviewers, is research on post-quantum cryptography, not a current vulnerability.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "source": "The Verge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security",
+        "Research"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-01-anthropic-says-its-ai-hasn-t-broken-current-encryption-standards",
+      "editorialNote": "Statements from Anthropic and the review group as reported by The Verge. Disclosure: this article includes editorial contributions produced with Anthropic’s Claude models."
+    },
+    {
+      "digestItemId": 1229,
+      "digestDate": "2026-12-01",
+      "title": "Huang tells Congress Nvidia has complied with chip export controls",
+      "summary": "In a five-page statement released before closed-door House interviews on December 1, Nvidia CEO Jensen Huang said he believes Nvidia has complied with export-control laws and has not sold restricted chips to customers it believed would divert them to China, CNBC reported. He said Megaspeed had not diverted chips to his knowledge, and that he had not believed its executive Alice Huang was a Chinese intelligence asset or received a US defensive intelligence briefing about her.",
+      "whyItMatters": "These are Huang's statements about his knowledge and Nvidia's compliance, not findings that establish where the chips went. They put Nvidia's checks of customers and chip destinations at the center of the investigation. A separate public Senate hearing is scheduled for Thursday, December 3.",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-01-jensen-huang-tells-congress-he-never-believed-alice-huang-was-a-chinese-intelligence-asset",
+      "editorialNote": "From Huang's prepared statement as reported by CNBC."
+    },
+    {
+      "digestItemId": 1231,
+      "digestDate": "2026-12-01",
+      "title": "Nvidia and partners plan more than 200,000 GPUs for AI data centers in Israel through 2030",
+      "summary": "Nvidia said on November 30 that Crusoe, Highrise AI, Nebius and SDS AI are deploying AI data centers in Israel with more than 200,000 Nvidia Blackwell and Rubin GPUs, coming online in phases through 2030, for training and inference by Israeli startups, enterprises and researchers. Nebius says it has more than 200 megawatts of contracted capacity in Israel.",
+      "whyItMatters": "National buildouts like this one put frontier compute inside a country's borders, which matters for buyers who need data and workloads to stay local. The figures are planned capacity over four years, not installed systems, and the announcement doesn't say how the buildout is financed or powered, the questions that decide whether phased plans arrive on time.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "source": "NVIDIA Newsroom",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-01-nvidia-and-partners-plan-more-than-200-000-gpus-for-ai-data-centers-in-israel-through-2030",
+      "editorialNote": "Recovery coverage of a November 30 announcement; planned rollout, not installed capacity."
+    },
     {
       "digestItemId": 1223,
       "digestDate": "2026-11-30",
@@ -9678,8 +9757,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "delayed",
-  "notice": "2026-11-30 · 4 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-01T16:08:07.060Z",
-  "contentHash": "908f7a1d5b59be83587334fdfaaba5a8a6dd57e95b39d3d8569b1c9bb98772f0"
+  "publicationStatus": "partial",
+  "notice": "2026-12-01 · Partial edition · 4 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-01T16:09:26.303Z",
+  "contentHash": "c985bba5e150182cb367b9f7ae8c0f7f1ed5edb94cdc828f9511f9789f9ced50"
 }
