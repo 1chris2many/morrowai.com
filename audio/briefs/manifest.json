@@ -18,14 +18,6 @@
       "sha256": "a4d5a31e831ebd57ff633f0eb21847321bf167c7b5290c227fdef61bf7e2b947",
       "transcriptSha256": "acc2aa0624280856a490dc2d349e55f37e988b7932f053e10bdfdd0b72a24fa0"
     },
-    "ai-market-leadership": {
-      "hash": "1fe7b9e8cb4a5689498f647052eb7f76f47891f42c28fa1407e9578883cd509c",
-      "src": "audio/briefs/ai-market-leadership-1fe7b9e8cb4a5689.m4a",
-      "duration": 484.926,
-      "bytes": 8203884,
-      "sha256": "11e0aecd49a19c9ac3e943d44595338d5b49aa9cfa01c57ecc83a24b93631e49",
-      "transcriptSha256": "df1d5a890996cded8c6a076b67516e9c0740891feb6a0281a7c2d2a6824a879f"
-    },
     "ai-science": {
       "hash": "4672a772ba8f2c562c9fb6d08484bae01dba4a02d8833fd7e2e538576e7a88bb",
       "src": "audio/briefs/ai-science-4672a772ba8f2c56.m4a",
@@ -58,6 +50,14 @@
       "sha256": "53a60ac1757795b37b0139d0f03cb3e0a82efa20d69fef42fc46662452867ad5",
       "transcriptSha256": "10052255a37618b2cf03441a0b1bf3019acafd7d22348285ed54042233ead5b0"
     },
+    "ai-infrastructure": {
+      "hash": "8711afa48aff1658c794a3499582ea1af09422f10a0a3b01d5ffea0c725641de",
+      "src": "audio/briefs/ai-infrastructure-8711afa48aff1658.m4a",
+      "duration": 794.959,
+      "bytes": 13476745,
+      "sha256": "ea55c133ea81c648ce8cdd41ead52ff4a667846485ea65850c02a3138b24f78d",
+      "transcriptSha256": "a9395a455e2c461ff44684e6078409df41c8c06e51e1c4203bb0a7bebf78c605"
+    },
     "evals": {
       "hash": "498a99402840217c28bb9df995897640a4cf30c87a0fcc49f00b6de01a565873",
       "src": "audio/briefs/evals-498a99402840217c.m4a",
@@ -82,13 +82,13 @@
       "sha256": "e1f88c48ff79539e2e31da816123d90fca3b88a809664e7eae90e09fba45d671",
       "transcriptSha256": "03602eacb0b1b81bfb3ce1d493fadd478610453db7dbe1ee1a7ba5b4bf774e17"
     },
-    "ai-infrastructure": {
-      "hash": "8711afa48aff1658c794a3499582ea1af09422f10a0a3b01d5ffea0c725641de",
-      "src": "audio/briefs/ai-infrastructure-8711afa48aff1658.m4a",
-      "duration": 794.959,
-      "bytes": 13476745,
-      "sha256": "ea55c133ea81c648ce8cdd41ead52ff4a667846485ea65850c02a3138b24f78d",
-      "transcriptSha256": "a9395a455e2c461ff44684e6078409df41c8c06e51e1c4203bb0a7bebf78c605"
+    "ai-market-leadership": {
+      "hash": "13e14b32ebdc809259eeaa92dee02c4b2441a79db99a9a3d0d093e98f3d7caf1",
+      "src": "audio/briefs/ai-market-leadership-13e14b32ebdc8092.m4a",
+      "duration": 564.803,
+      "bytes": 9583094,
+      "sha256": "e63e55c35c23bfba5d9dde5b2caa5f8eae9bcefaa061376901ca591d76026172",
+      "transcriptSha256": "3761e0d2f5161c44d9a1fd7f492d2aa40162435b97a1199886d4fbd21937ae4d"
     }
   }
 }

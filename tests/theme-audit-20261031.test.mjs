@@ -1,9 +1,9 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {briefs} from '../scripts/theme-current.mjs';
-import {auditRevision,beforeAuditRevision} from './theme-name-history.mjs';
+import {auditRevision,beforeAuditRevision,beforeDec1} from './theme-name-history.mjs';
 import {audioHash} from '../scripts/brief-audio.mjs';
-const brief=id=>briefs.find(b=>b.id===id);
+const brief=id=>beforeDec1(briefs.find(b=>b.id===id));
 const development=(id,source)=>brief(id).developments.find(d=>d.id===source);
 
 test('audited copy normalization preserves unexpected factual edits as failures',()=>{

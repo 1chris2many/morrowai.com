@@ -44,10 +44,11 @@ test('market-share number identifies the sample, period and denominator',()=>{
  assert.match(billing.text,/Legacy arrangements transition at renewal/);
  assert.equal(b.developments.find(d=>d.id===985).date,'2026-10-06');
 });
-test('nine exact reviewed sources including earlier coverage connect to stable news anchors',()=>{
+test('reviewed competition sources including December1 primary association connect to stable news anchors',()=>{
  validateBriefs(feed);
  const ids=[974,985,986,987,988,1014,1028,1063,1064];
- assert.deepEqual(new Set(related(feed,b.id).map(i=>i.digestItemId)),new Set(ids));
+ const currentIds=[...ids,1085];
+ assert.deepEqual(new Set(related(feed,b.id).map(i=>i.digestItemId)),new Set(currentIds));
  assert.match(readFileSync(new URL('../themes.html',import.meta.url),'utf8'),/id="ai-market-leadership"/); // Stable historical anchor, independent of homepage aging.
  for(const id of ids){
   const item=feed.items.find(i=>i.digestItemId===id);assert.ok(item.anchor);

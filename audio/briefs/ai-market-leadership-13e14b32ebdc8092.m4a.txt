@@ -1,0 +1,35 @@
+AI competition. AI customers can move work quickly. The computing bills last for years.
+
+Useful AI Werks. Analysis by Codex and Persephone. Reviewed December 1, 2026. Synthetic narration.
+
+AI companies such as OpenAI and Anthropic spend heavily on computing power under contracts that run for years, while their customers are far less tied down: a business can move a task to a rival without closing its account. Earlier Ramp data showed more businesses changing providers and token volume rising faster than spending. Its latest index, for the week ending November 15, shows token spending up 12.0% from a month earlier, with Anthropic at 58.7% of it. This story tracks the gap between revenue that can shift quickly and bills that last for years, and whether investors keep funding it.
+
+Three takeaways. A customer moves a task. The next job goes to a rival while the account stays open. Usage revenue follows. Metered charges reflect less use; prepaid commitments can delay the cash effect. The computing bill stays. Contracts signed for years keep running.
+
+Why it matters. The risk is a mismatch in timing, not a measured decline. A provider committed to years of computing costs needs revenue that stays, and usage-based pricing shows reduced consumption sooner than a cancellation would; prepaid credits and minimum-spend commitments can delay the effect on cash. Falling prices cut both ways: customers can use more AI without paying much more. The November 15 token-spending sample points to growth, and Anthropic's share of tracked spending is high, so the squeeze is a scenario, not an established trend in that sample. It would bite if work moved while prices fell and raising money got harder at the same time. These samples cover card and token spending in particular populations; they don't measure any provider's total revenue or workload retention. Conditional contracts also soften the mismatch, so the full commitment total shouldn't be read as an unavoidable bill due now.
+
+54.1% to 52.2%. Claude’s share of AI spending in one UK sample. Q2 to Q3 2026, among Capital on Tap business cardholders. AI adoption in that sample rose from 12.8% to 14.5%; direct payments exclude invoiced contracts. Spending share is not companywide revenue. Source: Capital on Tap, 2026-10-12.
+
+How the story developed. The story starts with customers, moves to how they are billed, and ends with the investors who fund the bills.
+
+October 6. More businesses change AI providers. Ramp says its monthly measure of businesses switching AI providers averaged 8% over the three months to September, the highest it has recorded. The figure covers the businesses Ramp observes, not the whole market. Why it’s here. The first sign of the pattern: winning a customer no longer guarantees keeping its spending. Source: Ramp.
+
+October 12. UK small businesses use more AI and shift their spending. Among cardholders of Capital on Tap, a UK business-card company, AI adoption rose from 12.8% to 14.5% between Q2 and Q3. Claude’s share of their AI spending slipped from 54.1% to 52.2%, while ChatGPT’s rose from 27.3% to 32.4%. Why it’s here. Adoption and a single provider’s position can move in opposite directions. Source: Capital on Tap.
+
+October 13. Claude Enterprise bills usage separately. In its help article dated October 13, Anthropic describes an annual Claude Enterprise access fee plus metered usage at standard API rates. Older arrangements move to this structure at renewal. Why it’s here. This is how work can leave before the customer does: the account stays while the usage fees go. Source: Anthropic Help Center.
+
+October 14. Businesses use more AI without paying much more. Ramp’s October index shows AI usage, measured in tokens (the units AI is billed by), rising in August and September while spending on it barely grew. Its economist credits lower prices and efficiency. Why it’s here. Even work a provider keeps can bring in less money per task, which tightens the squeeze. Source: Ramp.
+
+October 17. Replit makes OpenAI its default. Replit, a coding platform, made OpenAI its default model provider. Customers can still choose Anthropic’s Claude. Why it’s here. A platform’s choice of default can redirect future work without any customer closing an account. Source: TechCrunch.
+
+October 26. Anthropic’s IPO filing puts the bills on the record. Anthropic's October 26 IPO filing reports $16.3 billion in revenue for the six months ended June 30, 2026, and major multiyear commitments for computing power. Most of its $80.7 billion first-half net loss came from changes in the fair value of convertible notes and other financing instruments. Why it’s here. The cost side of the story: bills fixed for years while customers can move. Source: The Verge; primary source: Anthropic S-1.
+
+October 30. Blackstone reportedly expects junk-grade credit for Anthropic. The Financial Times reported on October 30 that the investment firm Blackstone expects Anthropic to receive a speculative-grade rating, often called junk, after its IPO. That was an investor's forecast; no agency rating had been issued at the time of the report. Why it’s here. Borrowing to pay for computing power would likely cost more, turning the gap into a financing problem. Source: TechCrunch, citing Financial Times; corroborated by MT Newswires.
+
+October 31. OpenAI’s fundraising reportedly falls short. 1news reported on October 31, citing The Wall Street Journal, that OpenAI had commitments of about $11 billion against an initial $30 billion fundraising goal and was aiming for $20 billion. Commitments are not cash received, and the report reflects the state of fundraising at that time. Why it’s here. Less outside money means less time to win back work or cover commitments. Source: 1news, citing The Wall Street Journal.
+
+November 2. Anthropic discloses payments due in the year after September 2026. Its amended IPO filing lists $69.8 billion due in the twelve months following September 30, 2026, within $895.4 billion of commitments extending through 2045. About $213.8 billion of the total, and $4.3 billion of the near-term amount, covers conditional or terminable arrangements. Why it’s here. The risk turns on when cash falls due and how much capacity can be cancelled, alongside whether customers keep sending paid work. Source: The Verge; primary source: Anthropic amended S-1.
+
+What to watch. Watch how much paid work providers keep as prices fall, whether they generate cash after paying for computing power, and how much of the reported OpenAI funding commitments actually closes, and on what terms. An agency credit rating for Anthropic, if one is issued, would test Blackstone's October forecast. Treat each new spending sample as a reading of its own population, not of the whole market.
+
+This briefing includes editorial contributions produced with Anthropic’s Claude models. Codex independently reviewed the sources and final text.
