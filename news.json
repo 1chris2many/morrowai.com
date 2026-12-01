@@ -4,7 +4,7 @@
   "latestSavedDigest": "2026-12-01",
   "fresh": false,
   "coverage": {
-    "count": 6,
+    "count": 8,
     "sourceCount": 4,
     "targetMin": 5,
     "targetMax": 8,
@@ -94,6 +94,25 @@
       "editorialNote": "From Huang's prepared statement as reported by CNBC."
     },
     {
+      "digestItemId": 1235,
+      "digestDate": "2026-12-01",
+      "title": "Nvidia aims prebuilt data-center containers and electrician training at AI's construction bottleneck",
+      "summary": "Nvidia said on December 1 that Foxconn will be the first to manufacture its DSX POD containers in Houston, arriving with Vera Rubin systems integrated and tested, which it says can be deployed at a prepared site in as little as 14 days; they are expected in early 2027. Nvidia also announced two data-center certifications covering power and cooling and rack installation and interconnect, and a pilot with the electricians' union IBEW Local 26 aimed at about 6,000 journey-level electricians and 2,400 apprentices in its first year.",
+      "whyItMatters": "Factory integration moves installation work away from the customer site, but it cannot supply a ready location or the crews needed to connect power and cooling. The training pilot targets that remaining dependency. Nvidia's 14-day projection applies only to a prepared site, and the training totals are targets rather than people already trained.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+      "source": "NVIDIA Newsroom",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-01-nvidia-aims-prebuilt-data-center-containers-and-electrician-training-at-ai-s-construction-bottleneck",
+      "editorialNote": "Company announcement; deployment times and training numbers are projections and targets."
+    },
+    {
       "digestItemId": 1232,
       "digestDate": "2026-12-01",
       "title": "Nvidia and Cerebras pair their systems to split AI inference into two stages",
@@ -130,6 +149,26 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-01-nvidia-and-partners-plan-more-than-200-000-gpus-for-ai-data-centers-in-israel-through-2030",
       "editorialNote": "Recovery coverage of a November 30 announcement; planned rollout, not installed capacity."
+    },
+    {
+      "digestItemId": 1234,
+      "digestDate": "2026-12-01",
+      "title": "Nvidia announces Model Risk Bench, a shared framework for testing and reducing AI model risks",
+      "summary": "Nvidia announced Model Risk Bench on December 1, a suite that brings together a risk taxonomy and evaluation guidance it developed with Microsoft, covering cybersecurity, data protection, content, human-AI interaction and bias, along with evaluations and targeted post-training contributed by partners. Artificial Analysis separately applies parts of the taxonomy in a leaderboard comparing open-weight and proprietary models, starting with cybersecurity and content harms and testing both harmful and legitimate requests. The public repository cites a version 1 dated November 2026.",
+      "whyItMatters": "A shared definition of a risk, linked to tests and post-training changes, gives teams a way to compare a mitigation with the behavior it is meant to fix. Testing legitimate requests alongside harmful ones can expose fixes that simply make a model refuse more. The suite does not establish that any particular deployment is safe.",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "source": "NVIDIA Blog",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security",
+        "Research"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-01-nvidia-releases-model-risk-bench-a-shared-framework-for-testing-and-reducing-ai-model-risks",
+      "editorialNote": "Framework and partner contributions as described by Nvidia; the repository's version 1 predates the announcement."
     },
     {
       "digestItemId": 1223,
@@ -9797,7 +9836,7 @@
     }
   ],
   "publicationStatus": "partial",
-  "notice": "2026-12-01 · 6 stories · More stories to follow",
-  "publishedAt": "2026-12-01T16:22:15.026Z",
-  "contentHash": "37d1c190e9d78106c7d416beea85c8dc77fca294d0fc9616c3d251f66b0ef2b5"
+  "notice": "2026-12-01 · 8 stories · More stories to follow",
+  "publishedAt": "2026-12-01T16:35:22.645Z",
+  "contentHash": "2694e531e6b1159d872d9e212c53287cf157425049c828ddc39ec7d7d4f7445b"
 }
