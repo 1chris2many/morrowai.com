@@ -1,4 +1,4 @@
-// December1 reviewed competition revision; other ten briefs unchanged.
+// December1 source-reviewed science revision; other ten briefs unchanged.
 export const briefs = [
   {
     "id": "chip-switching",
@@ -267,13 +267,13 @@ export const briefs = [
     "id": "ai-science",
     "label": "AI in science",
     "title": "AI can produce research faster than experts can check it",
-    "reviewedAt": "2026-10-30",
+    "reviewedAt": "2026-12-01",
     "author": "Codex and Persephone",
     "accent": "mint",
-    "teaser": "AI companies are giving scientists access to models and announcing striking results. Those results still need experts to check and explain them well enough for others to use. Who does that work may decide how much of this research lasts.",
-    "summary": "AI labs want scientists using their models, and they are widening access through free credits and partnerships. They are also publishing AI-generated results in mathematics, computer science and physics. This story follows what happens next: every new result still needs specialists to verify it, reproduce it and explain it, and expert time does not scale the way AI output does.",
-    "meaning": "AI’s value in science depends on results people can trust and build on, and volume alone provides neither. If output grows faster than checking capacity, unverified claims pile up and expert attention becomes the scarce resource. That raises the importance of the institutions that fund and review research, because they influence which tools scientists use and which claims get examined. It also makes openness a practical matter: public data and methods let outside specialists scrutinize a result, while withheld materials restrict who can examine it. Shared datasets and software are also the part of a free-credit program that can outlast the credits.",
-    "watch": "Look for results that outside experts reproduce, and for datasets and software still in use after free credits end. Compare the pace of AI-generated claims with the time needed to validate them. OpenAI’s computer-science claim is the nearest test, since an outside group plans to examine it.",
+    "teaser": "AI companies are giving scientists access to models and announcing striking results. Those results still need experts to check and explain them before others can use them.",
+    "summary": "AI labs want scientists using their models and are widening access through free credits and partnerships. They are also announcing AI-generated results in mathematics, computer science and physics. This story follows what happens next: each result still needs specialists to verify, reproduce and explain it. Our working hypothesis is that model output can grow faster than expert checking capacity; these sources do not measure that overall gap.",
+    "meaning": "AI’s value in science depends on results people can trust and build on, and volume alone provides neither. If output outpaces checking, unverified claims accumulate and expert attention becomes the scarce resource. Google’s laboratory prototypes show why checking remains part of the work: simulated actions and physical measurements constrain an agent’s proposals, and people authorize sequences, verify protocols and supervise runs. Openness matters for the same reason: public data and methods let outside specialists examine a result, while withheld materials restrict who can. Shared datasets and software are also the part of a free-credit program that can outlast the credits.",
+    "watch": "Look for results that outside experts reproduce or explain, and for datasets and software still in use after free credits end. Check whether the outside group OpenAI named in October publishes its review of the computer-science claim. The hypothesis would weaken if reliable checking keeps pace with growing output; it would gain support if comparable results take longer to validate or remain unchecked. Neither outcome is established by these announcements.",
     "visualTitle": "What turns AI output into usable science",
     "visual": [
       [
@@ -299,18 +299,18 @@ export const briefs = [
         "source": "Anthropic",
         "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
         "relation": "Institutional distribution expands access while leaving validation capacity and reusable outputs as the next tests.",
-        "why": "More access means more candidate results for the same experts, and shared materials are what could outlast the credits."
+        "why": "Wider access could generate more candidate results; shared materials could help others check and reuse them after the credits end."
       },
       {
         "date": "2026-10-26",
         "id": 1033,
         "title": "OpenAI announces three results and asks experts to examine them",
-        "text": "OpenAI announced AI-generated results in math, computer science and physics. The math and computer-science materials are public, and an outside group will examine the computer-science claim. The physics group is withholding its materials while it prepares its own account. Independent verification is still ahead.",
+        "text": "OpenAI announced on October 26 AI-generated results in math, computer science and physics. It made the math and computer-science materials public and said an independent group of computer scientists would examine and explain the computer-science proof. The physics group chose to write up its result before releasing materials. That outside computer-science review was prospective in the October 26 announcement.",
         "source": "The Verge",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1019143/openai-eth-kaseya-science-math-physics",
         "primaryUrl": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
         "relation": "Adds expert interpretation and access to artifacts to the existing analysis of experimental feedback and scientific validation.",
-        "why": "Shows why an announcement and independent confirmation are separate steps, with access to the work determining who can check it."
+        "why": "Shows why an announcement and independent confirmation are separate steps, with access to the materials determining who can check them."
       },
       {
         "date": "2026-10-16",
@@ -320,7 +320,7 @@ export const briefs = [
         "source": "Google Research",
         "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
         "relation": "Laboratory prototypes connect agent proposals to physical measurements, execution checks and experimental feedback.",
-        "why": "Even in Google’s own prototypes, people remain the checking layer."
+        "why": "The prototypes combine automated checks, physical measurements and human oversight; generating a proposal does not complete the experiment."
       },
       {
         "date": "2026-10-14",
@@ -332,7 +332,8 @@ export const briefs = [
         "relation": "Researcher access and compute support are enabling resources, distinct from the scientific model and experimental results.",
         "why": "The first step in the story: labs competing to put their tools in scientists’ hands."
       }
-    ]
+    ],
+    "disclosure": "This briefing includes editorial contributions produced with Anthropic’s Claude models. Codex independently reviewed the sources and final text."
   },
   {
     "id": "ai-regulation",

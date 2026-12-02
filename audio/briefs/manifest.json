@@ -18,13 +18,13 @@
       "sha256": "a4d5a31e831ebd57ff633f0eb21847321bf167c7b5290c227fdef61bf7e2b947",
       "transcriptSha256": "acc2aa0624280856a490dc2d349e55f37e988b7932f053e10bdfdd0b72a24fa0"
     },
-    "ai-science": {
-      "hash": "4672a772ba8f2c562c9fb6d08484bae01dba4a02d8833fd7e2e538576e7a88bb",
-      "src": "audio/briefs/ai-science-4672a772ba8f2c56.m4a",
-      "duration": 279.569,
-      "bytes": 4747306,
-      "sha256": "e53c99e53aa8c07273ad38293387c002dbaa1a43969b8aefbdf49e1db9f76bb7",
-      "transcriptSha256": "b9288de52a47e4dc68cd42a805d88d50e4e0932648ee2bbe3ace86be3b4e8216"
+    "ai-market-leadership": {
+      "hash": "13e14b32ebdc809259eeaa92dee02c4b2441a79db99a9a3d0d093e98f3d7caf1",
+      "src": "audio/briefs/ai-market-leadership-13e14b32ebdc8092.m4a",
+      "duration": 564.803,
+      "bytes": 9583094,
+      "sha256": "e63e55c35c23bfba5d9dde5b2caa5f8eae9bcefaa061376901ca591d76026172",
+      "transcriptSha256": "3761e0d2f5161c44d9a1fd7f492d2aa40162435b97a1199886d4fbd21937ae4d"
     },
     "ai-regulation": {
       "hash": "09c26514c260b4a57374bb4d0f0dcb5391a6b6882fbb6c6ba9d1b0f14d86568e",
@@ -82,13 +82,13 @@
       "sha256": "e1f88c48ff79539e2e31da816123d90fca3b88a809664e7eae90e09fba45d671",
       "transcriptSha256": "03602eacb0b1b81bfb3ce1d493fadd478610453db7dbe1ee1a7ba5b4bf774e17"
     },
-    "ai-market-leadership": {
-      "hash": "13e14b32ebdc809259eeaa92dee02c4b2441a79db99a9a3d0d093e98f3d7caf1",
-      "src": "audio/briefs/ai-market-leadership-13e14b32ebdc8092.m4a",
-      "duration": 564.803,
-      "bytes": 9583094,
-      "sha256": "e63e55c35c23bfba5d9dde5b2caa5f8eae9bcefaa061376901ca591d76026172",
-      "transcriptSha256": "3761e0d2f5161c44d9a1fd7f492d2aa40162435b97a1199886d4fbd21937ae4d"
+    "ai-science": {
+      "hash": "76ab0c7f1f5f9e7f6759a718fb755e8beae0ae0efdc38733b7f696fa5a11ac67",
+      "src": "audio/briefs/ai-science-76ab0c7f1f5f9e7f.m4a",
+      "duration": 317.417,
+      "bytes": 5406528,
+      "sha256": "1d55bc303d31275e254058be5f0c91d20c29da5a25457d03d87b2c81ac7e2317",
+      "transcriptSha256": "69ccb41231b5c18f04388be0f92d6705513f73984df03e442089c5834f9a6502"
     }
   }
 }
