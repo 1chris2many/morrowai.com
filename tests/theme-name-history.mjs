@@ -1,6 +1,8 @@
 import {readFileSync} from 'node:fs';
+export const dec3OpenWeightsRevision=JSON.parse(readFileSync(new URL('./theme-dec3-open-weights-fixture.json',import.meta.url)));
+export function beforeDec3OpenWeights(value){const c=value&&dec3OpenWeightsRevision.changes[value.id];return c&&JSON.stringify(value)===JSON.stringify(c.after)?c.before:value;}
 export const dec1ScienceRevision=JSON.parse(readFileSync(new URL('./theme-dec1-science-fixture.json',import.meta.url)));
-export function beforeDec1Science(value){const c=value&&dec1ScienceRevision.changes[value.id];return c&&JSON.stringify(value)===JSON.stringify(c.after)?c.before:value;}
+export function beforeDec1Science(value){value=beforeDec3OpenWeights(value);const c=value&&dec1ScienceRevision.changes[value.id];return c&&JSON.stringify(value)===JSON.stringify(c.after)?c.before:value;}
 export const dec1Revision=JSON.parse(readFileSync(new URL('./theme-dec1-fixture.json',import.meta.url)));
 export function beforeDec1(value){value=beforeDec1Science(value);const c=value&&dec1Revision.changes[value.id];return c&&JSON.stringify(value)===JSON.stringify(c.after)?c.before:value;}
 export const nov30Revision=JSON.parse(readFileSync(new URL('./theme-nov30-fixture.json',import.meta.url)));

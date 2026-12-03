@@ -136,3 +136,6 @@ reviewedIds.push(1078,1079,1080,1081,1082);
 
 // November30: infrastructure source matrix and morning three-card triage; no other briefing review dates advanced.
 reviewedIds.push(1211,1214,1203,1086,1202,1188,1189,1223,1224,1225);
+
+// December3: Ergo1237 incorporated after source/copy review; other queued sources remain visible.
+reviewedIds.push(1237);

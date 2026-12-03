@@ -26,6 +26,14 @@
       "sha256": "e63e55c35c23bfba5d9dde5b2caa5f8eae9bcefaa061376901ca591d76026172",
       "transcriptSha256": "3761e0d2f5161c44d9a1fd7f492d2aa40162435b97a1199886d4fbd21937ae4d"
     },
+    "ai-science": {
+      "hash": "76ab0c7f1f5f9e7f6759a718fb755e8beae0ae0efdc38733b7f696fa5a11ac67",
+      "src": "audio/briefs/ai-science-76ab0c7f1f5f9e7f.m4a",
+      "duration": 317.417,
+      "bytes": 5406528,
+      "sha256": "1d55bc303d31275e254058be5f0c91d20c29da5a25457d03d87b2c81ac7e2317",
+      "transcriptSha256": "69ccb41231b5c18f04388be0f92d6705513f73984df03e442089c5834f9a6502"
+    },
     "ai-regulation": {
       "hash": "09c26514c260b4a57374bb4d0f0dcb5391a6b6882fbb6c6ba9d1b0f14d86568e",
       "src": "audio/briefs/ai-regulation-09c26514c260b4a5.m4a",
@@ -66,14 +74,6 @@
       "sha256": "e1b96f98089471d4dc08d3f29622049112841f1f82bb1a3ec28e9da53d0fa71e",
       "transcriptSha256": "1eb6c385536bbde57d4b1bc2b741c7479b23e281637b7693a36ce59dc849a5fb"
     },
-    "open-weights": {
-      "hash": "a8e89474f61a70f5f8cd73307511cad7736a5581c2d61bcc245dcfe4e0ecc7af",
-      "src": "audio/briefs/open-weights-a8e89474f61a70f5.m4a",
-      "duration": 277.99,
-      "bytes": 4709010,
-      "sha256": "8691a3f41ca84bb24d678da5477fd5d4292f9e3dc5194737ec5a1d9eebb53353",
-      "transcriptSha256": "a21dd279671c5054c4658ca2f6ea7468d77d6a9c835c9daa98e1c5937d219b82"
-    },
     "agent-economics": {
       "hash": "c92d28985d24f5beb5df0a4642e0cff1146a0056603ade9063891561dca2f62e",
       "src": "audio/briefs/agent-economics-c92d28985d24f5be.m4a",
@@ -82,13 +82,13 @@
       "sha256": "e1f88c48ff79539e2e31da816123d90fca3b88a809664e7eae90e09fba45d671",
       "transcriptSha256": "03602eacb0b1b81bfb3ce1d493fadd478610453db7dbe1ee1a7ba5b4bf774e17"
     },
-    "ai-science": {
-      "hash": "76ab0c7f1f5f9e7f6759a718fb755e8beae0ae0efdc38733b7f696fa5a11ac67",
-      "src": "audio/briefs/ai-science-76ab0c7f1f5f9e7f.m4a",
-      "duration": 317.417,
-      "bytes": 5406528,
-      "sha256": "1d55bc303d31275e254058be5f0c91d20c29da5a25457d03d87b2c81ac7e2317",
-      "transcriptSha256": "69ccb41231b5c18f04388be0f92d6705513f73984df03e442089c5834f9a6502"
+    "open-weights": {
+      "hash": "292a574171910401f7bcd6e15f5691ccdd03c6011399aff8b1a4971fb294dce0",
+      "src": "audio/briefs/open-weights-292a574171910401.m4a",
+      "duration": 411.133,
+      "bytes": 6983187,
+      "sha256": "76a685841d1e2ae4a309cc3e3777cd9d25ef5bcd85aae14d20cb63ac7c8a658d",
+      "transcriptSha256": "767e609c36dae310c0629d66680a79fc2fe3cca6d1ce16a936a99a59f5188a12"
     }
   }
 }
