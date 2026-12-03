@@ -4,8 +4,8 @@
   "latestSavedDigest": "2026-12-02",
   "fresh": false,
   "coverage": {
-    "count": 3,
-    "sourceCount": 2,
+    "count": 0,
+    "sourceCount": 0,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
@@ -9895,8 +9895,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "partial",
-  "notice": "2026-12-02 · Partial edition · 3 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-03T02:16:00.332Z",
-  "contentHash": "59d613179e47edb2eb75e8c26d8936557a55bbb762a41ef99710ef33a1d38fa3"
+  "publicationStatus": "delayed",
+  "notice": "2026-12-02 · 3 stories · Today’s edition is delayed",
+  "publishedAt": "2026-12-03T08:09:11.625Z",
+  "contentHash": "fd6db6380d1ffe194405ecd2983017dba92df01cc5763d93621b4a6cf19caf63"
 }
