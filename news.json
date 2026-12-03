@@ -1,18 +1,38 @@
 {
   "version": 1,
-  "digestDate": "2026-12-02",
+  "digestDate": "2026-12-03",
   "latestSavedDigest": "2026-12-03",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 1,
+    "sourceCount": 1,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
-  "pending": 10,
+  "pending": 8,
   "items": [
+    {
+      "digestItemId": 1241,
+      "digestDate": "2026-12-03",
+      "title": "Tech companies back a faster US move to post-quantum encryption after AI cryptography findings",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed December 2 US government guidance urging organizations to move to NIST's post-quantum cryptography standards. The National Cyber Director's office, NSA and CISA said recent AI findings affect some cryptography currently in use, while their assessment with the companies found no immediate and widespread threat to it.",
+      "whyItMatters": "The practical choice is when to pay the migration cost: the companies are urging infrastructure owners to move before a demonstrated widespread break. Coordinating that work across major platforms can reduce the risk that an organization upgrades its own systems while depending on services that still use older algorithms.",
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "source": "CISA; OpenAI",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-03-amazon-anthropic-apple-google-microsoft-openai-and-other-tech-giants-back-us-push-to-post-quantum-encryption",
+      "editorialNote": "Joint industry statement and US government guidance; the specific findings are not described. Disclosure: this article includes editorial contributions produced with Anthropic’s Claude models."
+    },
     {
       "digestItemId": 1237,
       "digestDate": "2026-12-02",
@@ -112,6 +132,27 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-01-anthropic-says-its-ai-hasn-t-broken-current-encryption-standards",
       "editorialNote": "Statements from Anthropic and the review group as reported by The Verge. Disclosure: this article includes editorial contributions produced with Anthropic’s Claude models."
+    },
+    {
+      "digestItemId": 1227,
+      "digestDate": "2026-12-01",
+      "title": "AWS and Anthropic make Claude available in customers' own data centers",
+      "summary": "AWS and Anthropic announced on December 2 that Claude inference is available inside customers' data centers through AWS AI Factories, which AWS deploys and operates. AWS says prompts and outputs stay within the customer's security perimeter and that model providers cannot access that content. Separately, Claude Managed Agents for Amazon Bedrock is now in preview, with session data held by AWS and access controlled through the customer's AWS permissions.",
+      "whyItMatters": "Putting inference in a customer's building allows AWS to serve workloads that cannot leave that perimeter while continuing to operate the underlying service. The customer supplies space and power, so moving the hardware on premises changes data location while AWS retains operational responsibility.",
+      "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+      "source": "Amazon",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Models",
+        "Hardware",
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-01-aws-now-lets-enterprises-run-anthropic-s-claude-in-their-own-data-centers",
+      "editorialNote": "AWS primary announcement: December 2, 2026. This replaces the source for an item saved in the December 1 edition, whose earlier report was subsequently removed. Security claims are AWS's. Disclosure: this article includes editorial contributions produced with Anthropic’s Claude models."
     },
     {
       "digestItemId": 1233,
@@ -9895,8 +9936,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "delayed",
-  "notice": "2026-12-02 · 3 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-03T14:54:12.592Z",
-  "contentHash": "91d3e22d341cd27a9fb7e808d4f9b77106fdc3c4f2d43fed54f450425f39fc8a"
+  "publicationStatus": "thin",
+  "notice": "2026-12-03 · Partial edition · 1 stories from 1 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-03T16:04:45.835Z",
+  "contentHash": "c79540d814600da4ed80c914ce9fa298161ecdb08026dab135948bda3ab205ff"
 }
