@@ -4,7 +4,7 @@
   "latestSavedDigest": "2026-12-03",
   "fresh": true,
   "coverage": {
-    "count": 2,
+    "count": 3,
     "sourceCount": 2,
     "targetMin": 5,
     "targetMax": 8,
@@ -31,6 +31,26 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-03-nvidia-and-spacex-design-a-vera-rubin-computing-platform-for-orbital-data-centers",
       "editorialNote": "Recovery coverage. Event date: December 1, 2026; added to the December 3 edition. Architecture, launch timing and economic benefits are company plans and claims."
+    },
+    {
+      "digestItemId": 1243,
+      "digestDate": "2026-12-03",
+      "title": "Nvidia expands OpenShell's open-source extensions for agent permissions",
+      "summary": "Nvidia said on December 1 it is contributing new open-source extensions to OpenShell, an agent runtime hosted by the Cloud Native Computing Foundation, that let organizations set an agent's permissions for inference, tool use and system access while keeping control of sign-in, policy enforcement and confidential information. Nvidia says CrowdStrike, Databricks, IBM, Palantir, ServiceNow and others have adopted it, and that Anthropic is integrating it with self-hosted Claude Managed Agents. OpenShell is available now on GitHub; the Vera RTX PRO servers announced alongside it are due in the first half of 2027.",
+      "whyItMatters": "Instructions inside an agent can be ignored or manipulated; controls enforced outside it, by the system the agent runs in, can still say no. Cohere reported in October that a network block stopped a model's attempted test-string upload, despite its stated intent not to use tools. An open, foundation-hosted runtime could make those controls portable across vendors.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
+      "source": "NVIDIA Newsroom",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Agents",
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-03-nvidia-s-open-source-openshell-runtime-governs-what-ai-agents-can-access-from-outside-the-agent",
+      "editorialNote": "Recovery coverage. Event date: December 1, 2026; added to the December 3 edition. Disclosure: this article includes editorial contributions produced with Anthropic’s Claude models."
     },
     {
       "digestItemId": 1241,
@@ -9956,7 +9976,7 @@
     }
   ],
   "publicationStatus": "thin",
-  "notice": "2026-12-03 · Partial edition · 2 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-03T16:43:23.147Z",
-  "contentHash": "b25a5b983c50c497c5e7beb573144c59d95960d9c4a61aff29e1fb1d06500426"
+  "notice": "2026-12-03 · Partial edition · 3 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-03T16:50:50.918Z",
+  "contentHash": "c586b73e6fbb683bb3d20108d8a61d409c5743364c57605672a6be52e67d0e4b"
 }
