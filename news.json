@@ -4,8 +4,8 @@
   "latestSavedDigest": "2026-12-03",
   "fresh": true,
   "coverage": {
-    "count": 1,
-    "sourceCount": 1,
+    "count": 2,
+    "sourceCount": 2,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
@@ -13,6 +13,25 @@
   },
   "pending": 8,
   "items": [
+    {
+      "digestItemId": 1242,
+      "digestDate": "2026-12-03",
+      "title": "Nvidia and SpaceX design a Vera Rubin computing platform for orbital data centers",
+      "summary": "Nvidia announced on December 1 Kyber Galaxy, a space-qualified version of its Vera Rubin NVL72 computing architecture designed with SpaceX, as a reference design for partners building orbital data centers. Nvidia says orbital systems can use solar power and radiative cooling to take on inference work from Earth and process satellite data closer to where it is collected; an Nvidia session recap puts launch in 2027. SpaceX CEO Elon Musk said space will be 'the most economically compelling place to put compute' once Starship enables full rocket reuse.",
+      "whyItMatters": "After the FCC's November 25 conditional authorization for SpaceX's Starmind constellation, this adds a proposed computing design for the satellites. Solar power could ease dependence on terrestrial grids and cooling-water supplies, but heat still has to leave through liquid loops and radiators; launch, radiation protection and servicing add costs. Whether that trade makes computing cheaper remains the companies' projection, with launch planned for 2027.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "source": "NVIDIA Newsroom",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-03-nvidia-and-spacex-design-a-vera-rubin-computing-platform-for-orbital-data-centers",
+      "editorialNote": "Recovery coverage. Event date: December 1, 2026; added to the December 3 edition. Architecture, launch timing and economic benefits are company plans and claims."
+    },
     {
       "digestItemId": 1241,
       "digestDate": "2026-12-03",
@@ -9937,7 +9956,7 @@
     }
   ],
   "publicationStatus": "thin",
-  "notice": "2026-12-03 · Partial edition · 1 stories from 1 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-03T16:04:45.835Z",
-  "contentHash": "c79540d814600da4ed80c914ce9fa298161ecdb08026dab135948bda3ab205ff"
+  "notice": "2026-12-03 · Partial edition · 2 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-03T16:43:23.147Z",
+  "contentHash": "b25a5b983c50c497c5e7beb573144c59d95960d9c4a61aff29e1fb1d06500426"
 }
