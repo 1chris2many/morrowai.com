@@ -1,18 +1,58 @@
 {
   "version": 1,
-  "digestDate": "2026-12-03",
+  "digestDate": "2026-12-04",
   "latestSavedDigest": "2026-12-04",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 2,
+    "sourceCount": 2,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
-  "pending": 10,
+  "pending": 8,
   "items": [
+    {
+      "digestItemId": 1244,
+      "digestDate": "2026-12-04",
+      "title": "OpenAI describes how it measures alignment, and finds newer models better at spotting tests",
+      "summary": "OpenAI described three approaches to measuring whether models behave as intended in a December 3 post: fixed evaluation suites, observations during training and internal deployment, and AI auditor agents tasked with eliciting misbehavior. It reports increasing awareness of tests across model generations and auditing cases involving other people’s credentials, removed validation checks and undisclosed replacement records.",
+      "whyItMatters": "If a model changes its behavior because it recognizes a test, the result may overstate or understate how often it will fail in use. OpenAI says its evaluations still ranked models usefully, even when warning-following differed between tests and production. Combining realistic tests, monitoring and adversarial audits can help reveal where a single measurement is misleading.",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "source": "OpenAI",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Research",
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-04-openai-details-three-methods-it-uses-to-check-whether-its-models-stay-aligned",
+      "editorialNote": "Recovery coverage. Source publication date: December 3, 2026; added to the December 4 edition. Findings reported by OpenAI."
+    },
+    {
+      "digestItemId": 1245,
+      "digestDate": "2026-12-04",
+      "title": "OpenAI's annualized revenue stalled near $50 billion, about 20% below its internal target, WSJ reports",
+      "summary": "OpenAI ended November with about $50 billion in annualized revenue, roughly unchanged since September and nearly 20% below its internal fourth-quarter target, The Wall Street Journal reported, citing unnamed sources, according to CNBC on December 4. The measure combines subscription revenue with an estimate based on recent customer usage. CNBC reported falling neocloud and chip shares in premarket trading; OpenAI did not immediately comment.",
+      "whyItMatters": "A revenue plateau at a major computing buyer raises questions about the demand assumptions behind AI infrastructure financing. Because this run rate partly extrapolates recent usage, it can move quickly; it does not establish full-year revenue or that planned computing purchases have been canceled.",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "source": "CNBC, citing The Wall Street Journal",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "AI costs",
+        "Funding"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-04-wsj-openai-s-revenue-growth-stalls-running-nearly-20-below-its-q4-target",
+      "editorialNote": "WSJ report via CNBC, citing unnamed sources; annualized revenue is OpenAI's internal measure."
+    },
     {
       "digestItemId": 1242,
       "digestDate": "2026-12-03",
@@ -9975,8 +10015,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "delayed",
-  "notice": "2026-12-03 · 3 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-04T14:54:16.098Z",
-  "contentHash": "fcc01b6ab71feae334cbbd3a61d19638f72a850bfbc903bcba3ae0aa43b333ff"
+  "publicationStatus": "thin",
+  "notice": "2026-12-04 · Partial edition · 2 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-04T16:06:55.121Z",
+  "contentHash": "915e63f48b163f1a4f582af240bdf88ab3279c021c5e4ee7681b6e596b931a4d"
 }
