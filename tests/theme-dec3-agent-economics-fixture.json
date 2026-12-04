@@ -1,0 +1,189 @@
+{
+  "changes": {
+    "agent-economics": {
+      "before": {
+        "id": "agent-economics",
+        "label": "AI operating costs",
+        "title": "Model prices are only part of what AI costs to run",
+        "reviewedAt": "2026-10-29",
+        "author": "Codex and Persephone",
+        "accent": "blue",
+        "teaser": "AI price lists show the cost per token, but a working product also pays for search, waiting time and the labor of connecting parts. Voice AI company Deepgram’s planned purchase of Daily is a bet that customers will pay to have that assembly done for them.",
+        "summary": "Most AI cost comparisons look at the price of a token, the unit models are billed by. Companies running AI in real products pay for much more: extra services such as web search, waiting time, and the engineering needed to connect separate parts. This story tracks where those costs show up. The latest case is voice AI, where Deepgram is buying Daily to offer more of the assembled system in one place.",
+        "meaning": "As model calls get cheaper, engineering and operating costs can become a larger share of the bill. Buyers comparing only model prices can pick the cheaper option on paper and pay more in practice. Providers, meanwhile, get a new product to sell: taking the integration work off a customer’s hands. Open, swappable parts let a customer change suppliers, but the customer still has to connect them and fix what breaks between them. In a voice system, for instance, a transcript can keep the words and lose the tone or uncertainty that should change the response. Our inference is that a provider who maintains those connections can earn a place even when customers stay free to choose other models.",
+        "watch": "Compare the full bill, including retries, maintenance and human correction, with the cost of assembling the parts yourself. Watch whether Deepgram keeps its promise of open provider choice once its wider platform arrives. It has published no measured customer savings.",
+        "visualTitle": "Follow the cost past the model price",
+        "visual": [
+          [
+            "Price the extras",
+            "Search, retrieval and waiting time are billed or borne separately"
+          ],
+          [
+            "Connect the parts",
+            "Information can get lost between components"
+          ],
+          [
+            "Count the finished work",
+            "Include setup, retries and correction in the cost"
+          ]
+        ],
+        "timelineIntro": "Each October development adds a cost that a token price leaves out: extra services, then idle time, then speed, then integration.",
+        "developments": [
+          {
+            "date": "2026-10-29",
+            "id": 1048,
+            "title": "Deepgram is buying the company behind Pipecat",
+            "text": "Voice AI company Deepgram is acquiring Daily, creator of the open-source Pipecat voice framework. It introduced a protocol to carry audio context between components and promises to keep Pipecat open. Its wider platform is still to come.",
+            "source": "Deepgram",
+            "url": "https://deepgram.com/blog/daily-pipecat-deepgram",
+            "relation": "Extends the existing timing-and-cost explanation to information lost at handoffs and the work of connecting a live voice system.",
+            "why": "The latest test of the theme: will customers pay for assembly as well as for models?"
+          },
+          {
+            "date": "2026-10-22",
+            "id": 1030,
+            "title": "Liquid sells speed for live decisions",
+            "text": "Liquid AI says RIPL, its engine for running models, produces complete responses in under 50 milliseconds on tested real-time workloads. The figures are its own.",
+            "source": "Liquid AI",
+            "url": "https://www.liquid.ai/blog/low-latency",
+            "relation": "Adds the opportunity cost of missing a live decision deadline to the existing analysis of billed task cost; figures remain vendor-reported.",
+            "why": "A low model price is little help if a response arrives too late for the task."
+          },
+          {
+            "date": "2026-10-22",
+            "id": 1025,
+            "title": "AWS stops charging while customers score results",
+            "text": "AWS’s SageMaker AI training now bills for tokens processed, with no capacity reservation. The meter stops while a customer’s own code grades the model’s output.",
+            "source": "AWS",
+            "url": "https://aws.amazon.com/blogs/machine-learning/announcing-new-ways-to-customize-models-with-sagemaker-ai-without-managing-gpus/",
+            "relation": "Personally read October22 primary announcement; separates training consumption from evaluator waiting, changing who bears idle-capacity cost.",
+            "why": "Waiting time is a real cost, and this changes who pays for it."
+          },
+          {
+            "date": "2026-10-17",
+            "id": 982,
+            "title": "DeepSeek charges separately for search",
+            "text": "DeepSeek priced its Search and Fetch tools at $0.75 per 1,000 calls. A temporary waiver for some coding tools was scheduled to end October 31.",
+            "source": "DeepSeek",
+            "url": "https://api-docs.deepseek.com/news/news261017/",
+            "relation": "Separately priced search and retrieval calls directly extend the briefing’s analysis of total task cost and expiring promotions.",
+            "why": "The first hidden cost: a task can pay for more than tokens."
+          }
+        ]
+      },
+      "after": {
+        "id": "agent-economics",
+        "label": "AI operating costs",
+        "title": "Model prices are only part of what AI costs to run",
+        "reviewedAt": "2026-12-03",
+        "author": "Codex and Persephone",
+        "accent": "blue",
+        "teaser": "Token prices, model routing and billing for outcomes describe different parts of the bill. The number to watch is what a completed, accepted piece of work costs.",
+        "summary": "Most AI cost comparisons look at the price of a token, the unit models are billed by. Companies running AI in real products pay for much more: extra services such as web search, waiting time, and the engineering needed to connect separate parts. This story tracks where those costs show up. In November two more pieces arrived. Spending per token is falling in buyers' data, and one model maker reports that its price cuts are large enough to dent its revenue growth. And providers have started switching work between expensive and cheaper models themselves, so the price on the list is no longer the price of the job.",
+        "meaning": "Ramp's early-November snapshot shows buyers getting more tokens for their money. Among businesses in Ramp's Token Spend Management sample, token volume rose 29.0% and spending rose 10.5% between the weeks ending October 4 and November 1. By our arithmetic, that's roughly 14% less spent per token. That figure is an observed average: it can reflect price cuts or changes in which models and kinds of tokens customers used, so it isn't a like-for-like price change. Actual price cuts show up separately in Anthropic's prospectus. Its revenue still grew from its June to its September quarter, but price reductions and contractual discounts offset about $600 million of the usage-driven increase. Routing adds a new decision on top. Google's Orchestrator switches between its frontier Carbon model and the cheaper Hydrogen within the same session, so the provider decides how much of the work runs on which model. Our inference is that the comparison that matters keeps moving away from the price list and toward what a completed, accepted task costs, including retries and the human time spent fixing it. None of the sources here measure that independently. Two developments from late November and December offer different measures. Amazon now quotes a cost per task for its Ergo model, $1.41 and 14.3 minutes on its own AI SWE benchmark, and Sierra charges customers per outcome, such as a problem resolved, rather than per token. Amazon’s figure is a vendor benchmark, not an independent measure of customers’ accepted results. Our inference is that billing for an outcome gives Sierra a reason to limit its model and retry costs per result. Its announcement does not establish customers’ total costs or every contract term.",
+        "watch": "Look for anyone publishing cost per accepted result measured on real customer work, not cost per token or benchmark success, and say who measured it. Watch whether routing products show which model handled each step, so customers can check the saving. In subsequent Anthropic filings, watch how large the price-cut offset is compared with usage growth. Ramp's figures describe one product's sample, not all business AI spending.",
+        "visualTitle": "Follow the cost past the model price",
+        "visual": [
+          [
+            "Price the extras",
+            "Search, retrieval and waiting time are billed or borne separately"
+          ],
+          [
+            "Watch who routes",
+            "When the provider switches models, it also shapes the cost"
+          ],
+          [
+            "Count the finished work",
+            "Include setup, retries and correction in the cost"
+          ]
+        ],
+        "timelineIntro": "October added costs a token price leaves out; November added falling spend per token and provider-side model switching. Sierra’s November 23 announcement reiterated billing for outcomes; Amazon’s December 1 release added a benchmark cost per task.",
+        "developments": [
+          {
+            "id": 1237,
+            "date": "2026-12-01",
+            "title": "Amazon quotes a cost per task for Ergo",
+            "text": "Amazon says its open-weight Ergo model averages 14.3 minutes and $1.41 per task on its AI SWE benchmark, about 10% cheaper than Kimi K3.1 Pro, and is priced at $1 per million input and $3 per million output tokens on Bedrock.",
+            "source": "Amazon",
+            "url": "https://www.aboutamazon.com/amazon-ergo",
+            "relation": "A vendor reporting cost per task rather than per token, on its own benchmark and hosting.",
+            "why": "Shows the metric shifting toward completed work, though not yet measured on customers’ accepted results."
+          },
+          {
+            "id": 1194,
+            "date": "2026-11-23",
+            "title": "Sierra charges per outcome, not per token",
+            "text": "Sierra, raising $1.75 billion at a $30 billion valuation, says it charges customers for outcomes such as a problem resolved or a loan originated, rather than for usage or tokens. Its revenue figures are company-reported annual recurring revenue.",
+            "source": "Sierra",
+            "url": "https://sierra.ai/blog/series-f-30b",
+            "relation": "Billing for outcomes rather than tokens changes the seller’s incentive to manage model and retry costs; this is our interpretation, not a claim about every contract term.",
+            "why": "The billing unit is a business result, while customers still need to measure their total cost of achieving it."
+          },
+          {
+            "date": "2026-11-12",
+            "id": 1135,
+            "title": "Google routes between models inside one session",
+            "text": "Google announced Gemini 4 Hydrogen on November 12, priced at $1.50 per million input tokens and $7.50 per million output tokens. Its Antigravity Orchestrator switches dynamically between models such as Hydrogen and the frontier Carbon within a session. On Terminal-Bench 4.0, Google says it reached near-Carbon success rates while using 24% less quota on average and finishing 19% faster.",
+            "source": "Google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+            "relation": "Adds provider-side model switching: the vendor's product decides how much of a task runs on the cheaper model. Benchmark figures are Google's own and are not a cost per accepted result. Announced November 12; added to our digest November 13.",
+            "why": "When the provider picks the model, the price list stops being the price of the job."
+          },
+          {
+            "date": "2026-11-12",
+            "id": 1130,
+            "title": "Spend per token falls in buyer data, and a model maker reports price cuts",
+            "text": "Ramp's AI Index, as reviewed November 12, compares the weeks ending October 4 and November 1, 2026 in its Token Spend Management sample: token volume rose 29.0% and spending rose 10.5%. Separately, Anthropic's November 10 prospectus reports that between its June and September 2026 quarters, revenue grew on higher usage, but price reductions and contractual discounts offset about $600 million of that increase.",
+            "source": "Ramp AI Index; Anthropic prospectus, p. 165",
+            "url": "https://ramp.com/data/ai-index",
+            "relation": "Two separate vantage points, not combined. Ramp's is an observed average spend per token in one product's sample, which also reflects shifts in model and token mix. Anthropic's is one seller's own account of actual price cuts and discounts.",
+            "why": "Buyers get more for their money, and usage becomes a weaker guide to a provider's revenue.",
+            "dateKind": "source-review",
+            "primaryUrl": "https://ipo.anthropic.com/documents/us/prospectus.pdf"
+          },
+          {
+            "date": "2026-10-29",
+            "id": 1048,
+            "title": "Deepgram is buying the company behind Pipecat",
+            "text": "Voice AI company Deepgram announced it was acquiring Daily, creator of the open-source Pipecat voice framework. It introduced a protocol to carry audio context between components and promises to keep Pipecat open. Its announcement described a wider platform as forthcoming.",
+            "source": "Deepgram",
+            "url": "https://deepgram.com/blog/daily-pipecat-deepgram",
+            "relation": "Extends the existing timing-and-cost explanation to information lost at handoffs and the work of connecting a live voice system.",
+            "why": "Combining the voice stack makes integration work part of the product being sold."
+          },
+          {
+            "date": "2026-10-22",
+            "id": 1030,
+            "title": "Liquid sells speed for live decisions",
+            "text": "Liquid AI says RIPL, its engine for running models, produces complete responses in under 50 milliseconds on tested real-time workloads. The figures are its own.",
+            "source": "Liquid AI",
+            "url": "https://www.liquid.ai/blog/low-latency",
+            "relation": "Adds the opportunity cost of missing a live decision deadline to the existing analysis of billed task cost; figures remain vendor-reported.",
+            "why": "A low model price is little help if a response arrives too late for the task."
+          },
+          {
+            "date": "2026-10-22",
+            "id": 1025,
+            "title": "AWS stops charging while customers score results",
+            "text": "AWS announced token-based billing for SageMaker AI serverless training sessions, with no capacity reservation. The meter stops while a customer’s own reward function grades a batch in the customer’s environment.",
+            "source": "AWS",
+            "url": "https://aws.amazon.com/blogs/machine-learning/announcing-new-ways-to-customize-models-with-sagemaker-ai-without-managing-gpus/",
+            "relation": "Personally read October22 primary announcement; separates training consumption from evaluator waiting, changing who bears idle-capacity cost.",
+            "why": "Waiting time is a real cost, and this changes who pays for it."
+          },
+          {
+            "date": "2026-10-17",
+            "id": 982,
+            "title": "DeepSeek charges separately for search",
+            "text": "DeepSeek priced its Search and Fetch tools at $0.75 per 1,000 calls. A temporary waiver for some coding tools was scheduled to end October 31.",
+            "source": "DeepSeek",
+            "url": "https://api-docs.deepseek.com/news/news261017/",
+            "relation": "Separately priced search and retrieval calls directly extend the briefing’s analysis of total task cost and expiring promotions.",
+            "why": "The first hidden cost: a task can pay for more than tokens."
+          }
+        ],
+        "disclosure": "This briefing includes editorial contributions produced with Anthropic’s Claude models; Anthropic appears in one timeline entry. Codex independently reviewed the sources and final text."
+      }
+    }
+  }
+}

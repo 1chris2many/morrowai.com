@@ -139,3 +139,6 @@ reviewedIds.push(1211,1214,1203,1086,1202,1188,1189,1223,1224,1225);
 
 // December3: Ergo1237 incorporated after source/copy review; other queued sources remain visible.
 reviewedIds.push(1237);
+
+// December3: Sierra1194 incorporated after source/copy review; Ergo1237 already reviewed.
+reviewedIds.push(1194);
