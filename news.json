@@ -4,12 +4,12 @@
   "latestSavedDigest": "2026-12-04",
   "fresh": true,
   "coverage": {
-    "count": 4,
-    "sourceCount": 4,
+    "count": 5,
+    "sourceCount": 5,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": false
+    "healthy": true
   },
   "pending": 8,
   "items": [
@@ -36,6 +36,31 @@
       "reviewed": true,
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-04-ai-companies-helped-draft-new-principles-convened-by-king-charles-they-are-not-rules"
+    },
+    {
+      "digestItemId": 1248,
+      "digestDate": "2026-12-04",
+      "title": "Microsoft Clarity finds purchases in about one in 500 shopping-agent sessions",
+      "summary": "Microsoft's Clarity service reports that about one in 500 detected agent sessions contained a purchase in a selected cohort of 979 commerce projects spanning 1,047 domains, studied November 18–30. Agent sessions rose 23% in November 24–30 against the November 18–23 daily average, compared with 16% for human sessions. Purchase detection can include human handoffs, so these sessions do not establish how many transactions agents completed independently.",
+      "whyItMatters": "Retailers can gain an agent-mediated research channel before they see substantial automated checkout: a visit can inform a purchase that a person completes later. This sample cannot establish agents' share of holiday sales or compare their conversion with humans, whose purchase rate Microsoft did not publish.",
+      "editorialNote": "Recovery coverage. Microsoft study published December 3, 2026; added December 4. Microsoft supplies Clarity and Copilot. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models.",
+      "url": "https://clarity.microsoft.com/blog/ai-agents-black-friday-cyber-monday/",
+      "source": "Microsoft Clarity",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "themes": [
+        {
+          "id": "agentic-commerce",
+          "name": "Agentic commerce"
+        }
+      ],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-04-ai-shopping-agents-browsed-far-more-than-they-bought-over-black-friday-weekend-microsoft-data-shows"
     },
     {
       "digestItemId": 1244,
@@ -10064,8 +10089,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "thin",
-  "notice": "2026-12-04 · Partial edition · 4 stories from 4 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-04T16:53:18.560Z",
-  "contentHash": "bd1998de9ccf39decfc79b50e6aaf9d85c96fbddd487bee87fdc85fcaf6e38af"
+  "publicationStatus": "current",
+  "notice": "2026-12-04 · 5 stories",
+  "publishedAt": "2026-12-04T17:08:59.133Z",
+  "contentHash": "81b4e108933b72a9bfd3d9cccc84e20b8384ab153f3b55c3b535a9aa9773909b"
 }
