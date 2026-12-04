@@ -145,3 +145,6 @@ reviewedIds.push(1194);
 
 // December4: personally reviewed safety mechanisms and their limits; only these incorporated IDs advance.
 reviewedIds.push(1204,1234,1243,1244);
+
+// December4 independent source review: incorporated remaining owner-final briefing evidence.
+reviewedIds.push(1201);

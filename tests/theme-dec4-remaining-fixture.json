@@ -1,0 +1,172 @@
+{
+  "at": "2026-12-04T16:32:42.491Z",
+  "reviewer": "codex",
+  "owner": "persephone",
+  "changes": {
+    "workplace-agents": {
+      "before": {
+        "id": "workplace-agents",
+        "label": "Agents at work",
+        "title": "One business rule can now guide many AI agents. So can one mistake.",
+        "reviewedAt": "2026-10-26",
+        "author": "Codex and Persephone",
+        "accent": "lilac",
+        "teaser": "Companies are starting to give AI agents shared definitions and records, so each task begins with more context. That saves repeated explaining. It also means one wrong definition can spread into every decision that uses it.",
+        "summary": "An AI agent is only as useful as what it knows about your business. A growing set of products now gives agents shared context: company definitions, past service notes, system logs and rules for which sources to trust. This story follows that shift and its catch. Once context is shared, a mistake reaches every task that relies on it, the same way a good rule does.",
+        "meaning": "Explaining the same context again and again is one of the hidden costs of using agents at work, so sharing it once could make them far more useful. This also favors companies that already hold operational records. An established software vendor has them on hand, while a separate assistant would have to connect to them and reconcile them first. The catch is upkeep. Someone has to own the shared knowledge, find where a wrong rule affected decisions and fix it. Whether this pays off depends on the time saved after that upkeep is counted.",
+        "watch": "Look for faster recovery in real business processes, and for tools that can trace a bad rule back through the decisions it touched. Count setup, review and upkeep together. IBM has not reported an independent recovery-time result, and Sakana is still building its update mechanisms.",
+        "visualTitle": "A shared rule carries both value and risk",
+        "visual": [
+          [
+            "Define it once",
+            "Agents get a common business meaning"
+          ],
+          [
+            "Reuse it across tasks",
+            "People explain less and connect less by hand"
+          ],
+          [
+            "Trace and correct it",
+            "Find every decision a mistaken rule affected"
+          ]
+        ],
+        "timelineIntro": "Each of these October products reuses a different kind of context, moving from one technician’s notes to company-wide rules and operating records.",
+        "developments": [
+          {
+            "date": "2026-10-23",
+            "id": 1031,
+            "title": "IBM puts troubleshooting agents beside transaction records",
+            "text": "IBM’s Sterling Agent Hub adds agents for troubleshooting and root-cause analysis to its software for exchanging data between businesses. Actions stay limited by permissions and policies.",
+            "source": "IBM",
+            "url": "https://community.ibm.com/community/user/blogs/baan-slavens/2026/10/23/ibm-sterlingagenthub",
+            "primaryUrl": "https://www.ibm.com/products/sterling-agent-hub",
+            "relation": "Existing operational records reduce context assembly; the possible incumbent advantage is analysis, not a measured commercial result.",
+            "why": "Existing records give an established vendor a head start over a separate assistant."
+          },
+          {
+            "date": "2026-10-23",
+            "id": 1024,
+            "title": "Sakana builds shared definitions into its agent platform",
+            "text": "Aquarium, from Japanese AI company Sakana, connects enterprise data, definitions and business rules for multiple agents, with access permissions and human approval. Sakana is still building ways to keep those definitions updated.",
+            "source": "Sakana AI",
+            "url": "https://sakana.ai/aquarium-release/",
+            "relation": "Personally read Japanese primary announcement; shared definitions extend the reusable-expertise mechanism and its risk of propagating errors.",
+            "why": "The clearest case of the theme: one shared meaning for many agents, with updates still unsolved."
+          },
+          {
+            "date": "2026-10-23",
+            "id": 1020,
+            "title": "AWS lets teams set approved sources in advance",
+            "text": "Amazon Bedrock Web Search can now filter results to as many as 100 allowed or 100 blocked domains. The announcement does not measure answer quality or time saved.",
+            "source": "AWS",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/bedrock-web-search-domain-user-location/",
+            "relation": "Reusable source-selection configuration connects advance human decisions and continuing maintenance to the workplace attention constraint.",
+            "why": "Source rules set once now apply to every search an agent runs."
+          },
+          {
+            "date": "2026-10-22",
+            "id": 1018,
+            "title": "TK Elevator saves field knowledge for the next visit",
+            "text": "Microsoft’s case study describes agents preparing service briefings from equipment data, manuals and history. After each visit, a voice agent records the technician’s debrief. Technicians still do the repair, and the account gives no net time saved.",
+            "source": "Microsoft",
+            "url": "https://news.microsoft.com/source/emea/features/data-and-ai-agents-give-a-lift-to-tk-elevator-service-technicians/",
+            "relation": "Reusable technician debriefs connect knowledge capture and correction to the existing analysis of repeated human supervision.",
+            "why": "Shows the simplest version: what one person learned becomes the next task’s starting point."
+          }
+        ]
+      },
+      "after": {
+        "id": "workplace-agents",
+        "label": "Agents at work",
+        "title": "One business rule can now guide many AI agents. So can one mistake.",
+        "reviewedAt": "2026-12-04",
+        "author": "Codex and Persephone",
+        "accent": "lilac",
+        "teaser": "Products now give AI agents shared business context, and the newest put agents inside the documents people already edit. One good rule can guide many agents; so can one mistake, which makes review and traceability the work that matters.",
+        "summary": "An AI agent is only as useful as what it knows about your business. A growing set of products now gives agents shared context: company definitions, past service notes, system logs and rules for which sources to trust. This story follows that shift and its catch. Once context is shared, a mistake reaches every task that relies on it, the same way a good rule does. In late November, AWS announced tools for agents to edit shared documents with tracked changes, a visible cursor and each employee’s own project context. Anthropic introduced an agent that can approve routine code changes under a policy the team writes in the repository.",
+        "meaning": "Explaining the same context again and again is one of the hidden costs of using agents at work, so sharing it once could make them far more useful. This also favors companies that already hold operational records. An established software vendor has them on hand, while a separate assistant would have to connect to them and reconcile them first. The catch is upkeep. Someone has to own the shared knowledge, find where a wrong rule affected decisions and fix it. Whether this pays off depends on the time saved after that upkeep is counted. The newer products address part of that problem by making agent work reviewable. AWS describes tracked changes and a visible cursor to show what an agent changed in a file; a written approval policy, observe-only mode and separate agents for fixing and approving make an automated sign-off checkable. Neither announcement establishes net time saved after review and upkeep.",
+        "watch": "Look for faster recovery in real business processes, and for tools that trace a bad rule or a bad approval back through the decisions it touched. Count setup, review and upkeep together. AWS scheduled Docs preview for December and Sheets and Slides for January 2027; Anthropic’s approval agent is in beta. Those stages leave wider effectiveness to be established.",
+        "visualTitle": "A shared rule carries both value and risk",
+        "visual": [
+          [
+            "Define it once",
+            "Agents get a common business meaning"
+          ],
+          [
+            "Reuse it across tasks",
+            "People explain less and connect less by hand"
+          ],
+          [
+            "Trace and correct it",
+            "Find every decision a mistaken rule affected"
+          ]
+        ],
+        "timelineIntro": "October brought shared definitions, approved sources and saved field knowledge; late-November announcements extended that approach into documents and code review, with changes made easier to inspect.",
+        "developments": [
+          {
+            "id": 1223,
+            "date": "2026-11-30",
+            "title": "AWS announces agents for shared documents",
+            "text": "AWS announced Quick Docs, Sheets and Slides: agents would edit, comment and track changes using an employee’s project context. Docs preview is scheduled for December; Sheets and Slides for January 2027.",
+            "source": "Amazon",
+            "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+            "relation": "Personal and shared context delivered inside the file, with changes kept reviewable.",
+            "why": "Visible edits can help people catch a mistake carried through shared context."
+          },
+          {
+            "id": 1201,
+            "date": "2026-11-23",
+            "title": "Anthropic lets an agent approve routine code changes",
+            "text": "Anthropic’s Claude Ship adds beta agents: PR Steward fixes failing checks and is designed not to approve or merge, and a separate Claude Approvals agent approves changes against a policy the team writes in natural language in the repository. Anthropic suggests starting in observe-only mode.",
+            "source": "Anthropic",
+            "url": "https://claude.com/resources/articles/introducing-claude-ship",
+            "relation": "A written rule guiding many automated approvals: the brief’s promise and risk in one product.",
+            "why": "The fixer and approver have separate roles; teams still need to test whether their approval policy works."
+          },
+          {
+            "date": "2026-10-23",
+            "id": 1031,
+            "title": "IBM puts troubleshooting agents beside transaction records",
+            "text": "IBM’s Sterling Agent Hub adds agents for troubleshooting and root-cause analysis to its software for exchanging data between businesses. Actions stay limited by permissions and policies.",
+            "source": "IBM",
+            "url": "https://community.ibm.com/community/user/blogs/baan-slavens/2026/10/23/ibm-sterlingagenthub",
+            "primaryUrl": "https://www.ibm.com/products/sterling-agent-hub",
+            "relation": "Existing operational records reduce context assembly; the possible incumbent advantage is analysis, not a measured commercial result.",
+            "why": "Holding the existing records could give an established vendor a head start over a separate assistant."
+          },
+          {
+            "date": "2026-10-23",
+            "id": 1024,
+            "title": "Sakana builds shared definitions into its agent platform",
+            "text": "Aquarium, from Japanese AI company Sakana, connects enterprise data, definitions and business rules for multiple agents, with access permissions and human approval. Sakana also describes work underway to incorporate operational corrections and judgments into ongoing updates.",
+            "source": "Sakana AI",
+            "url": "https://sakana.ai/aquarium-release/",
+            "relation": "Reusable definitions link the benefit of shared context to the need to trace and correct mistakes.",
+            "why": "One shared meaning can serve many agents; keeping it aligned with changing operations remains essential."
+          },
+          {
+            "date": "2026-10-23",
+            "id": 1020,
+            "title": "AWS lets teams set approved sources in advance",
+            "text": "Amazon Bedrock Web Search added filtering for results to as many as 100 allowed or 100 blocked domains. The announcement does not measure answer quality or time saved.",
+            "source": "AWS",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/bedrock-web-search-domain-user-location/",
+            "relation": "Reusable source-selection configuration connects advance human decisions and continuing maintenance to the workplace attention constraint.",
+            "why": "Configured source rules can apply across an agent’s searches."
+          },
+          {
+            "date": "2026-10-22",
+            "id": 1018,
+            "title": "TK Elevator saves field knowledge for the next visit",
+            "text": "Microsoft’s case study describes agents preparing service briefings from equipment data, manuals and history. After each visit, a voice agent records the technician’s debrief. Technicians still do the repair, and the account gives no net time saved.",
+            "source": "Microsoft",
+            "url": "https://news.microsoft.com/source/emea/features/data-and-ai-agents-give-a-lift-to-tk-elevator-service-technicians/",
+            "relation": "Reusable technician debriefs connect knowledge capture and correction to the existing analysis of repeated human supervision.",
+            "why": "Shows the simplest version: what one person learned becomes the next task’s starting point."
+          }
+        ],
+        "disclosure": "Disclosure: this article includes editorial contributions produced with Anthropic’s Claude models. Codex independently reviewed the sources and final text."
+      }
+    }
+  }
+}

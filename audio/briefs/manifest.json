@@ -42,13 +42,13 @@
       "sha256": "7bf2724e311f52c3ffdf4c4089d018e23298927746e297d41a141043813c477c",
       "transcriptSha256": "30dae3165d7c7799540792f458cc30386a89b92f91d93e9afe37a61f82b83b8a"
     },
-    "workplace-agents": {
-      "hash": "c95c228d7204a28f6685a50f88832f4f0cc4779f30bdec92872b6d1629380ef3",
-      "src": "audio/briefs/workplace-agents-c95c228d7204a28f.m4a",
-      "duration": 272.417,
-      "bytes": 4619718,
-      "sha256": "53a60ac1757795b37b0139d0f03cb3e0a82efa20d69fef42fc46662452867ad5",
-      "transcriptSha256": "10052255a37618b2cf03441a0b1bf3019acafd7d22348285ed54042233ead5b0"
+    "safety-vs-capability": {
+      "hash": "56da6616b49123760ad5436cb2721ca7fbb792b28f7a50a990ca4c980695aed7",
+      "src": "audio/briefs/safety-vs-capability-56da6616b4912376.m4a",
+      "duration": 488.595,
+      "bytes": 8311206,
+      "sha256": "75b44cee23a4fd0855dfecff4b3d84e27af636b2ab84337296060e8ebed87106",
+      "transcriptSha256": "fe4af9266187474538b2b727e6b03826af8351e3a4fc684105a4b605fc293dca"
     },
     "ai-infrastructure": {
       "hash": "8711afa48aff1658c794a3499582ea1af09422f10a0a3b01d5ffea0c725641de",
@@ -82,13 +82,13 @@
       "sha256": "c790afe4ec7790959afee5cbb72c094db7d0e27a32b2a10df5fa186a75898e48",
       "transcriptSha256": "fc8de66c40e7f3e54fb7bc139e23dd011eb6135e3185e814cf4c0d34fcbd1c78"
     },
-    "safety-vs-capability": {
-      "hash": "56da6616b49123760ad5436cb2721ca7fbb792b28f7a50a990ca4c980695aed7",
-      "src": "audio/briefs/safety-vs-capability-56da6616b4912376.m4a",
-      "duration": 488.595,
-      "bytes": 8311206,
-      "sha256": "75b44cee23a4fd0855dfecff4b3d84e27af636b2ab84337296060e8ebed87106",
-      "transcriptSha256": "fe4af9266187474538b2b727e6b03826af8351e3a4fc684105a4b605fc293dca"
+    "workplace-agents": {
+      "hash": "4331712425969e78d8bd95f78ed105f2ccccde482197f7606f49134aedea69a5",
+      "src": "audio/briefs/workplace-agents-4331712425969e78.m4a",
+      "duration": 408.718,
+      "bytes": 6943335,
+      "sha256": "a59b00c76d090c0c16f8b26e2796cac1ec4a539b953648c63167277a869e33f7",
+      "transcriptSha256": "2be0f4ec3c6db66673a1f5d0b65fb6554bfbaa4bb104b685ba27f773c0cd1287"
     }
   }
 }
