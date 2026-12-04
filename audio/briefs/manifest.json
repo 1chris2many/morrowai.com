@@ -42,14 +42,6 @@
       "sha256": "7bf2724e311f52c3ffdf4c4089d018e23298927746e297d41a141043813c477c",
       "transcriptSha256": "30dae3165d7c7799540792f458cc30386a89b92f91d93e9afe37a61f82b83b8a"
     },
-    "safety-vs-capability": {
-      "hash": "51d97a98c49b1a8aa8d7f145cafdca040ce928fd1dd71de8eae18b21805a8d9b",
-      "src": "audio/briefs/safety-vs-capability-51d97a98c49b1a8a.m4a",
-      "duration": 322.479,
-      "bytes": 5481322,
-      "sha256": "5de869f876df148c83b4e161fb336a61f048d6a569403fa8a2d55add40965bc9",
-      "transcriptSha256": "016c8c5826979859048912f1d35308b76008f7116d5256037e24135b5d1f6104"
-    },
     "workplace-agents": {
       "hash": "c95c228d7204a28f6685a50f88832f4f0cc4779f30bdec92872b6d1629380ef3",
       "src": "audio/briefs/workplace-agents-c95c228d7204a28f.m4a",
@@ -89,6 +81,14 @@
       "bytes": 10172963,
       "sha256": "c790afe4ec7790959afee5cbb72c094db7d0e27a32b2a10df5fa186a75898e48",
       "transcriptSha256": "fc8de66c40e7f3e54fb7bc139e23dd011eb6135e3185e814cf4c0d34fcbd1c78"
+    },
+    "safety-vs-capability": {
+      "hash": "56da6616b49123760ad5436cb2721ca7fbb792b28f7a50a990ca4c980695aed7",
+      "src": "audio/briefs/safety-vs-capability-56da6616b4912376.m4a",
+      "duration": 488.595,
+      "bytes": 8311206,
+      "sha256": "75b44cee23a4fd0855dfecff4b3d84e27af636b2ab84337296060e8ebed87106",
+      "transcriptSha256": "fe4af9266187474538b2b727e6b03826af8351e3a4fc684105a4b605fc293dca"
     }
   }
 }

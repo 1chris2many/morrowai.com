@@ -142,3 +142,6 @@ reviewedIds.push(1237);
 
 // December3: Sierra1194 incorporated after source/copy review; Ergo1237 already reviewed.
 reviewedIds.push(1194);
+
+// December4: personally reviewed safety mechanisms and their limits; only these incorporated IDs advance.
+reviewedIds.push(1204,1234,1243,1244);
