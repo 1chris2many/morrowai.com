@@ -4,8 +4,8 @@
   "latestSavedDigest": "2026-12-04",
   "fresh": true,
   "coverage": {
-    "count": 2,
-    "sourceCount": 2,
+    "count": 4,
+    "sourceCount": 4,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
@@ -13,6 +13,30 @@
   },
   "pending": 8,
   "items": [
+    {
+      "digestItemId": 1247,
+      "digestDate": "2026-12-04",
+      "title": "Ditchley publishes AI principles developed with major technology companies",
+      "summary": "The Ditchley Foundation published the Dumfries House Principles on AI, named for a September meeting at which King Charles convened AI leaders, and refined since in confidential discussions. The principles call for human accountability, prudence at the frontier, AI that serves people and the environment, opportunity in work and education, and a fair sharing of benefits and burdens. Ditchley says participants from Google DeepMind, Nvidia, OpenAI, Anthropic, Microsoft, Amazon and others contributed, and that the principles are not meant to prescribe a regulatory system.",
+      "whyItMatters": "Principles that major labs helped develop give outsiders a shared standard for questioning their future choices. Their effect depends on whether companies connect those values to specific deployment decisions; the announcement does not identify formal adoption or implementation commitments.",
+      "editorialNote": "Ditchley announcement; contributors are not described as signatories. Disclosure: this article includes editorial contributions produced with Anthropic’s Claude models.",
+      "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+      "source": "The Ditchley Foundation",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy"
+      ],
+      "themes": [
+        {
+          "id": "ai-regulation",
+          "name": "AI regulation and governance"
+        }
+      ],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-04-ai-companies-helped-draft-new-principles-convened-by-king-charles-they-are-not-rules"
+    },
     {
       "digestItemId": 1244,
       "digestDate": "2026-12-04",
@@ -52,6 +76,31 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-04-wsj-openai-s-revenue-growth-stalls-running-nearly-20-below-its-q4-target",
       "editorialNote": "WSJ report via CNBC, citing unnamed sources; annualized revenue is OpenAI's internal measure."
+    },
+    {
+      "digestItemId": 1246,
+      "digestDate": "2026-12-04",
+      "title": "Salesforce reports $11.6 billion in quarterly revenue as its AI usage measure expands",
+      "summary": "Salesforce reported $11.6 billion in revenue for the quarter ended October 31, up 13% from a year earlier, including $470 million from Informatica; operating cash flow fell 29% to $1.6 billion. It forecast fourth-quarter revenue of $12.14 billion–$12.29 billion, up 8%–10%, and raised its full-year revenue forecast midpoint by $75 million. The company reported 2 million monthly active Slackbot users and 7.2 billion Agentic Work Units in the quarter, a usage measure that now also includes its Fin and Qualified agents.",
+      "whyItMatters": "Salesforce is one of the largest tests of whether businesses will pay for AI agents inside software they already use. This quarter’s headline growth leans partly on an acquisition, and the AI figures it highlights are usage counts whose scope just widened, not AI revenue or measured productivity. The cleaner signal will be organic growth and what customers pay for agents specifically.",
+      "editorialNote": "Recovery coverage. Results announced December 2, 2026; added to the December 4 edition. Company figures; no consensus beat or miss claimed.",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+      "source": "Salesforce",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "AI costs",
+        "Agents"
+      ],
+      "themes": [
+        {
+          "id": "agent-economics",
+          "name": "Agent economics"
+        }
+      ],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-04-salesforce-posts-6-billion-quarter-with-an-acquisition-and-wider-ai-usage-counts-doing-part-of-the-work"
     },
     {
       "digestItemId": 1242,
@@ -10016,7 +10065,7 @@
     }
   ],
   "publicationStatus": "thin",
-  "notice": "2026-12-04 · Partial edition · 2 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-04T16:06:55.121Z",
-  "contentHash": "915e63f48b163f1a4f582af240bdf88ab3279c021c5e4ee7681b6e596b931a4d"
+  "notice": "2026-12-04 · Partial edition · 4 stories from 4 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-04T16:53:18.560Z",
+  "contentHash": "bd1998de9ccf39decfc79b50e6aaf9d85c96fbddd487bee87fdc85fcaf6e38af"
 }
