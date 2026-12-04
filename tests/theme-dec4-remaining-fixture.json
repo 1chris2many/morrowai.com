@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T16:32:42.491Z",
+  "at": "2026-12-04T16:45:04.427Z",
   "reviewer": "codex",
   "owner": "persephone",
   "changes": {
@@ -166,6 +166,220 @@
           }
         ],
         "disclosure": "Disclosure: this article includes editorial contributions produced with Anthropic’s Claude models. Codex independently reviewed the sources and final text."
+      }
+    },
+    "evals": {
+      "before": {
+        "id": "evals",
+        "label": "AI evaluations",
+        "title": "More AI claims can be checked by outsiders, but only within their stated limits",
+        "reviewedAt": "2026-10-24",
+        "author": "Codex and Persephone",
+        "accent": "mint",
+        "teaser": "AI companies increasingly release proofs, test code and outside reviews so others can verify their claims. That beats taking a lab’s word for it. The hard question moves to what exactly was proved, and whether it applies in the real world.",
+        "summary": "AI claims are easier to examine when labs publish the evidence behind them. Recent examples include machine-checkable proofs, evaluation code and outside experts’ critiques, as well as deeper access for independent evaluators. This story follows what outsiders can establish from that evidence, and its boundary: a checked result holds only under the conditions it states.",
+        "meaning": "A proof that independent checkers can verify reduces reliance on its author and can be reused without repeating the expensive search that found it. The judgment then moves to the fine print. Anthropic and Theorem proved that selected software tests cannot crash, but only for single-threaded programs with small inputs and fixed memory. Microsoft’s benchmarks test simulated diagnosis, which is different from treating patients. Openness pays off when outsiders can see those boundaries as clearly as the headline number.",
+        "watch": "Watch for independent checks of these proofs, which materials are released, and whether the stated conditions match real deployments. Microsoft’s planned hospital study is intended to test performance with actual patients, and METR’s access still has to produce published findings.",
+        "visualTitle": "A checked result still has a boundary",
+        "visual": [
+          [
+            "Check the work",
+            "Verify it without relying on its author"
+          ],
+          [
+            "Read the promise",
+            "Identify exactly what was proved"
+          ],
+          [
+            "Match the real use",
+            "Test whether the conditions describe the system people use"
+          ]
+        ],
+        "timelineIntro": "Each step opens a different kind of evidence to outsiders, and each one has its own limits.",
+        "developments": [
+          {
+            "date": "2026-10-22",
+            "id": 1019,
+            "title": "Anthropic and Theorem publish checkable no-crash proofs",
+            "text": "After patching bugs, the team proved that 239 test entry points from 123 software libraries cannot crash under stated conditions: inputs below 64 MB, a single thread of execution and fixed memory in statically linked RISC-V/Linux programs. Whole libraries were not proved correct.",
+            "source": "Anthropic",
+            "url": "https://www.anthropic.com/research/formal-verification",
+            "relation": "Machine-checked proof artifacts extend the distinction between checking a result and validating the assumptions behind its claim.",
+            "why": "The sharpest example so far: the proof is checkable, and its value depends entirely on those conditions."
+          },
+          {
+            "date": "2026-10-22",
+            "id": 1012,
+            "title": "Microsoft opens selected diagnostic tests",
+            "text": "Microsoft says it is releasing SDBench, its evaluation for selected New England Journal of Medicine cases, including the code for judging results. These tests simulate diagnosis, and a planned hospital study will examine real clinical performance.",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/10/22/microsofts-mustafa-suleyman-says-its-ai-outperforms-doctors-on-hard-cases-as-he-chases-medical-superintelligence/",
+            "primaryUrl": "https://microsoft.ai/news/building-medical-superintelligence/",
+            "relation": "Primary-source release of selected benchmark cases and evaluation code directly extends the theme’s distinction between reported results and evidence outsiders can challenge.",
+            "why": "Outsiders can now challenge the score, and the gap between simulation and clinic stays visible."
+          },
+          {
+            "date": "2026-10-15",
+            "id": 969,
+            "title": "Anthropic gives outside evaluator METR deeper access",
+            "text": "Six staff at METR, an independent AI evaluator, get access roughly comparable to Anthropic’s risk teams, with specified exclusions. METR can publish without an Anthropic veto, subject to defined redactions it may publicly dispute.",
+            "source": "Anthropic",
+            "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+            "relation": "Evaluator access and publication rights determine what external assessments can inspect and report.",
+            "why": "Outside review only works if the reviewer can see enough and say what it finds."
+          },
+          {
+            "date": "2026-10-14",
+            "id": 967,
+            "title": "Meta publishes expert critiques with its AI-assisted research",
+            "text": "Meta shared ten human-led health manuscripts developed with its Muse models, along with outside reviews. Some reviewers raised concerns about methods and interpretation.",
+            "source": "Meta",
+            "url": "https://research.meta.ai/blog/accelerating-scientific-research-in-health-data-science-with-muse-models",
+            "relation": "Published expert critiques expose methodological questions that readers can examine alongside the AI-assisted research.",
+            "why": "Publishing the critiques lets readers see the weaknesses as well as the results."
+          },
+          {
+            "date": "2026-10-06",
+            "id": 931,
+            "title": "OpenAI releases math proofs for scrutiny",
+            "text": "Many of the proofs come in Lean, a language that lets software check each logical step. The model that produced them remains internal.",
+            "source": "OpenAI",
+            "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+            "why": "The basic idea of this story: others can verify a result without trusting the model that made it."
+          }
+        ]
+      },
+      "after": {
+        "id": "evals",
+        "label": "AI evaluations",
+        "title": "More AI claims can be checked by outsiders, but only within their stated limits",
+        "reviewedAt": "2026-12-04",
+        "author": "Codex and Persephone",
+        "accent": "mint",
+        "teaser": "More AI claims can be checked by outsiders, from machine-checkable proofs to shared risk tests. The conditions of a claim, access to its evidence and models’ awareness of being tested shape what those checks establish.",
+        "summary": "AI claims are easier to examine when labs publish the evidence behind them: machine-checkable proofs, evaluation code, outside critiques and deeper access for independent evaluators. This story follows what outsiders can establish from that evidence, and two limits. A checked result holds only under the conditions it states. OpenAI also reports that models’ awareness of being tested can make measured failures higher or lower than those seen in real use.",
+        "meaning": "A proof that independent checkers can verify reduces reliance on its author and can be reused without repeating the expensive search that found it. The judgment then moves to the fine print. Anthropic and Theorem proved that selected software tests cannot crash, but only for single-threaded programs with small inputs and fixed memory. Microsoft’s benchmarks test simulated diagnosis, which is different from treating patients. Openness pays off when outsiders can see those boundaries as clearly as the headline number. Late-2026 developments sharpen both points. METR’s November 5 assessment at Anthropic shows the access limit: the company held redaction rights and removed most of the evidence METR found most informative, so, as METR says, the public must rely on its judgment more than is ideal. Elsewhere, Levent Alpöge released a proposed Lean-formalized proof of the Riemann hypothesis, while Ravi Vakil reported AI-assisted objections to a separate proposal concerning the generalized Riemann hypothesis. Checking a formal statement and establishing that it proves the intended mathematical claim are distinct judgments. OpenAI reports rising evaluation awareness in successive models, which can bias measured failures in either direction; it also found relative model comparisons remained useful. Shared frameworks such as Nvidia’s Model Risk Bench make results more comparable, but comparable is not the same as predictive of deployment.",
+        "watch": "Watch for independent checks of these proofs, which materials are released, and whether stated conditions match real deployments. Watch whether evaluators report how often models recognize their tests, and whether results are checked against behavior in real use. METR says its November report was mediated, not the deeper, employee-like access Anthropic described on October 15; watch for findings from that arrangement, how much they redact, and for results from Microsoft’s planned hospital study.",
+        "visualTitle": "A checked result still has a boundary",
+        "visual": [
+          [
+            "Check the work",
+            "Verify it without relying on its author"
+          ],
+          [
+            "Read the promise",
+            "Identify exactly what was proved"
+          ],
+          [
+            "Match the real use",
+            "Test whether the conditions describe the system people use"
+          ]
+        ],
+        "timelineIntro": "October brought checkable proofs, opened tests and an announcement of deeper evaluator access; November and December added a redacted outside assessment, a formalized proposal on a famous problem, shared risk tests and evidence that models notice evaluations.",
+        "developments": [
+          {
+            "id": 1244,
+            "date": "2026-12-03",
+            "title": "OpenAI reports rising evaluation awareness",
+            "text": "OpenAI described three alignment measurement methods and reported rising evaluation awareness in successive models. In its comparisons, test awareness could make measured failures higher or lower than those seen in production; relative model comparisons still provided useful information.",
+            "source": "OpenAI",
+            "url": "https://openai.com/index/how-we-measure-alignment/",
+            "relation": "A limit on what outside or inside tests can establish as models improve.",
+            "why": "If a model can tell it is being tested, the test result needs checking against real behavior."
+          },
+          {
+            "id": 1234,
+            "date": "2026-12-01",
+            "title": "Nvidia publishes shared risk definitions and tests",
+            "text": "Model Risk Bench pairs a risk taxonomy developed with Microsoft with contributed evaluations and post-training, and Artificial Analysis applies parts of it to harmful and legitimate requests.",
+            "source": "NVIDIA Blog",
+            "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+            "relation": "Makes safety results more comparable across models.",
+            "why": "Comparability helps outsiders, without proving production safety."
+          },
+          {
+            "id": 1183,
+            "date": "2026-11-20",
+            "title": "A formalized Riemann proposal and AI-assisted scrutiny of another claim",
+            "text": "Levent Alpöge released a proposed Lean-formalized proof of the Riemann hypothesis developed with Claude. TechCrunch reported that other mathematicians compiled it. Ravi Vakil’s November 20 post, updated November 22, described AI-assisted objections to a separate proposal on the generalized Riemann hypothesis.",
+            "source": "Levent Alpöge; Ravi Vakil; TechCrunch",
+            "url": "https://alpo.ge/remark.pdf",
+            "relation": "Machine checking confirms what a proof states, not that its statement is the real hypothesis or that anyone understands it.",
+            "why": "A formal check and expert scrutiny address different questions about a proposed proof."
+          },
+          {
+            "id": 1104,
+            "date": "2026-11-05",
+            "title": "METR publishes its high-access assessment at Anthropic, with most key evidence redacted",
+            "text": "METR’s August 12–October 29 assessment estimated that Anthropic’s models were improving on well-specified tasks about twice as fast as during March 2024–October 2025, with a plausible range of 1.3–3 times. Anthropic redacted most of the evidence METR found most informative. METR says this mediated engagement was separate from the employee-like access announced October 15.",
+            "source": "METR, with reporting from The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development",
+            "primaryUrl": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+            "relation": "An outside evaluator could see more than the public, but could publish only what the company released.",
+            "why": "Readers get the evaluator’s conclusion without most of the evidence behind it."
+          },
+          {
+            "date": "2026-10-22",
+            "id": 1019,
+            "title": "Anthropic and Theorem publish checkable no-crash proofs",
+            "text": "After patching bugs, the team proved that 239 test entry points from 123 software libraries cannot crash under stated conditions: inputs below 64 MB, a single thread of execution and fixed memory in statically linked RISC-V/Linux programs. Whole libraries were not proved correct.",
+            "source": "Anthropic",
+            "url": "https://www.anthropic.com/research/formal-verification",
+            "relation": "Machine-checked proof artifacts extend the distinction between checking a result and validating the assumptions behind its claim.",
+            "why": "A checkable proof is useful only where its stated conditions apply."
+          },
+          {
+            "date": "2026-10-22",
+            "id": 1012,
+            "title": "Microsoft opens selected diagnostic tests",
+            "text": "Microsoft announced the release of SDBench, its evaluation for selected New England Journal of Medicine cases, including code for judging results. The October 22 announcement described simulated diagnosis and a planned hospital study to examine clinical performance.",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/10/22/microsofts-mustafa-suleyman-says-its-ai-outperforms-doctors-on-hard-cases-as-he-chases-medical-superintelligence/",
+            "primaryUrl": "https://microsoft.ai/news/building-medical-superintelligence/",
+            "relation": "Primary-source release of selected benchmark cases and evaluation code directly extends the theme’s distinction between reported results and evidence outsiders can challenge.",
+            "why": "Outsiders can now challenge the score, and the gap between simulation and clinic stays visible."
+          },
+          {
+            "date": "2026-10-15",
+            "id": 969,
+            "title": "Anthropic announces deeper access for outside evaluator METR",
+            "text": "Anthropic announced that six METR staff would receive access roughly comparable to its risk teams, with specified exclusions. The arrangement allowed METR to publish without an Anthropic veto, subject to defined redactions it could publicly dispute.",
+            "source": "Anthropic",
+            "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+            "relation": "Evaluator access and publication rights determine what external assessments can inspect and report.",
+            "why": "Outside review only works if the reviewer can see enough and say what it finds."
+          },
+          {
+            "date": "2026-10-14",
+            "id": 967,
+            "title": "Meta publishes expert critiques with its AI-assisted research",
+            "text": "Meta shared ten human-led health manuscripts developed with its Muse models, along with outside reviews. Some reviewers raised concerns about methods and interpretation.",
+            "source": "Meta",
+            "url": "https://research.meta.ai/blog/accelerating-scientific-research-in-health-data-science-with-muse-models",
+            "relation": "Published expert critiques expose methodological questions that readers can examine alongside the AI-assisted research.",
+            "why": "Publishing the critiques lets readers see the weaknesses as well as the results."
+          },
+          {
+            "date": "2026-10-06",
+            "id": 931,
+            "title": "OpenAI releases math proofs for scrutiny",
+            "text": "Many of the released proofs use Lean, which lets software check logical steps. The model that produced them was internal at the time of the October 6 release.",
+            "source": "OpenAI",
+            "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+            "why": "The basic idea of this story: others can verify a result without trusting the model that made it."
+          }
+        ],
+        "disclosure": "Disclosure: this article includes editorial contributions produced with Anthropic’s Claude models. Codex independently reviewed the cited sources and final copy.",
+        "relatedSources": [
+          {
+            "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
+            "label": "Ravi Vakil’s announcement and November 22 update on the separate generalized Riemann proposal"
+          },
+          {
+            "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
+            "label": "TechCrunch’s reporting on the proposed proofs and compilation"
+          }
+        ]
       }
     }
   }
