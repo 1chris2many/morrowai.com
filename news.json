@@ -4,8 +4,8 @@
   "latestSavedDigest": "2026-12-05",
   "fresh": false,
   "coverage": {
-    "count": 1,
-    "sourceCount": 1,
+    "count": 2,
+    "sourceCount": 2,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
@@ -32,6 +32,25 @@
       "reviewed": true,
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-05-chrome-sets-a-march-2027-cutoff-for-certificate-authorities-using-the-p-256-curve-firefox-is-also-moving-away-from-it"
+    },
+    {
+      "digestItemId": 1252,
+      "digestDate": "2026-12-05",
+      "title": "FBI urges automatic containment as AI-assisted intrusions accelerate",
+      "summary": "The FBI’s December 5 advisory describes attacks using ARTEX and other AI frameworks to automate work from reconnaissance through data theft. It says campaigns have targeted government, law enforcement and other critical sectors worldwide since at least October. Warning signs include rapid retries, immediate use of newly obtained credentials and accounts created within seconds.",
+      "whyItMatters": "The FBI says attackers combine lower-level misconfigurations to reach administrative control, so fixing isolated flaws in severity order can leave a route to critical systems open. It recommends preparing containment actions, such as revoking compromised credentials and isolating systems, to run automatically, with staff reviewing afterward. That makes the scope of automated containment an advance design decision: a mistaken trigger could otherwise interrupt legitimate access.",
+      "editorialNote": "FBI advisory published December 5, 2026. It does not confirm the separately reported breaches at named U.S. agencies.",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+      "source": "FBI (IC3)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-05-fbi-warns-ai-run-intrusions-are-moving-faster-than-human-defenders-and-urges-automatic-containment"
     },
     {
       "digestItemId": 1247,
@@ -10134,8 +10153,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "recovery",
-  "notice": "2026-12-05 · Recovery edition · 1 stories about earlier developments · Additional reviewed stories pending. Original event dates appear on each card; current-day coverage remains unverified.",
-  "publishedAt": "2026-12-05T16:10:34.724Z",
-  "contentHash": "ede06b5207698d0c85bf5b569305a580168dae77c33ec6ad9e0009df92b21f33"
+  "publicationStatus": "partial",
+  "notice": "2026-12-05 · Partial edition · 2 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-05T16:35:33.988Z",
+  "contentHash": "14dbaf0fc77ced6f4bcc6926d186c9b82e90f292d8a74ead2fe10a3ffeca3640"
 }
