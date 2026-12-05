@@ -11,7 +11,7 @@
     "minSources": 3,
     "healthy": false
   },
-  "pending": 9,
+  "pending": 10,
   "items": [
     {
       "digestItemId": 1247,
@@ -10116,6 +10116,6 @@
   ],
   "publicationStatus": "delayed",
   "notice": "2026-12-04 · 6 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-05T14:54:19.548Z",
-  "contentHash": "8e0c0f91a1320a47e448e20354dbdf9abb18dde2cfd3ee3c50ca52c215a061ba"
+  "publishedAt": "2026-12-05T16:09:19.801Z",
+  "contentHash": "ec15cc5588905db1cecfeeed06002e033019c2b329e9e340f3e2b925c9df13f0"
 }
