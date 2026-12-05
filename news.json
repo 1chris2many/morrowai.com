@@ -4,8 +4,8 @@
   "latestSavedDigest": "2026-12-04",
   "fresh": true,
   "coverage": {
-    "count": 5,
-    "sourceCount": 5,
+    "count": 6,
+    "sourceCount": 6,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
@@ -61,6 +61,31 @@
       "reviewed": true,
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-04-ai-shopping-agents-browsed-far-more-than-they-bought-over-black-friday-weekend-microsoft-data-shows"
+    },
+    {
+      "digestItemId": 1249,
+      "digestDate": "2026-12-04",
+      "title": "Nvidia delays quarterly filing after finding financial-reporting control weaknesses",
+      "summary": "Nvidia says its quarterly report for the period ended October 25 will be late as it investigates executive conflicts of interest and possible export-control violations. The company identified material weaknesses in reporting controls and withdrew reliance on its FY2026 conclusions about financial-reporting controls, PwC’s opinion on those controls, and its FY2026 and first-two-quarter disclosure-control conclusions. It says the weaknesses did not misstate previously issued financial statements and intends to file within the extension period.",
+      "whyItMatters": "The filing identifies a breakdown in how potential conflicts and hotline reports reached the people responsible for financial reporting. That weakens the assurance around disclosures investors use to judge the business, even though Nvidia has not announced an earnings restatement. The next report and remediation details will show what the investigation changes in its accounting, export disclosures and controls.",
+      "editorialNote": "Company filing dated December 4, 2026. Possible legal violations remain under investigation. Disclosure: this article includes editorial contributions produced with Anthropic’s Claude models.",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf",
+      "source": "Nvidia SEC filing (Form 12b-25)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Hardware",
+        "Policy"
+      ],
+      "themes": [
+        {
+          "id": "ai-infrastructure",
+          "name": "AI infrastructure"
+        }
+      ],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-04-nvidia-delays-its-quarterly-report-and-says-investors-can-no-longer-rely-on-its-past-internal-control-conclusions"
     },
     {
       "digestItemId": 1244,
@@ -10090,7 +10115,7 @@
     }
   ],
   "publicationStatus": "current",
-  "notice": "2026-12-04 · 5 stories",
-  "publishedAt": "2026-12-04T17:08:59.133Z",
-  "contentHash": "81b4e108933b72a9bfd3d9cccc84e20b8384ab153f3b55c3b535a9aa9773909b"
+  "notice": "2026-12-04 · 6 stories",
+  "publishedAt": "2026-12-05T00:26:42.518Z",
+  "contentHash": "d2263c39de57ace75b03ea3619f1946098d3cfa9290363d43acc9175a11426c2"
 }
