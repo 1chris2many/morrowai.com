@@ -1,7 +1,7 @@
 {
   "version": 1,
   "digestDate": "2026-12-05",
-  "latestSavedDigest": "2026-12-05",
+  "latestSavedDigest": "2026-12-06",
   "fresh": false,
   "coverage": {
     "count": 0,
@@ -11,7 +11,7 @@
     "minSources": 3,
     "healthy": false
   },
-  "pending": 9,
+  "pending": 13,
   "items": [
     {
       "digestItemId": 1253,
@@ -10175,6 +10175,6 @@
   ],
   "publicationStatus": "delayed",
   "notice": "2026-12-05 · 3 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-06T08:09:22.104Z",
-  "contentHash": "41b51f6cf107080c86b7dffe00be9fa71ad18d2dd4c52302491180947e5888ce"
+  "publishedAt": "2026-12-06T14:54:23.085Z",
+  "contentHash": "b246a5a6d1993d66c13d3a1358881e4c5e0e8724f17ab4531dfa2f2fce5892c7"
 }
