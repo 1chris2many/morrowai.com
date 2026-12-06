@@ -1,18 +1,37 @@
 {
   "version": 1,
-  "digestDate": "2026-12-05",
+  "digestDate": "2026-12-06",
   "latestSavedDigest": "2026-12-06",
   "fresh": false,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 1,
+    "sourceCount": 1,
     "targetMin": 3,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
-  "pending": 12,
+  "pending": 11,
   "items": [
+    {
+      "digestItemId": 1258,
+      "digestDate": "2026-12-06",
+      "title": "AI coding startup Cognition raises more than $3 billion at a $78 billion valuation",
+      "summary": "Cognition said on December 3 that it raised more than $3 billion at a $78 billion valuation, with Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir leading the round. The Devin maker says its annualized revenue run rate rose from nearly $900 million in September to more than $1.4 billion. It says about 20% of Devin sessions now involve security work, one of the areas it plans to expand with the new funding.",
+      "whyItMatters": "The valuation is less than roughly 56 times Cognition's stated annualized run rate, placing a large price on future growth. Its push into ongoing software maintenance and security widens the work it can sell, but the reported run rate and session mix do not establish customer savings or Cognition's profitability.",
+      "editorialNote": "Recovery of a December 3 company announcement. Revenue run rate and usage figures are company claims, not audited results.",
+      "url": "https://cognition.com/blog/cognition-at-78b",
+      "source": "Cognition",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Funding"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-06-ai-coding-startup-cognition-raises-more-than-3-billion-at-a-78-billion-valuation"
+    },
     {
       "digestItemId": 1253,
       "digestDate": "2026-12-05",
@@ -10173,8 +10192,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "delayed",
-  "notice": "2026-12-05 · 3 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-06T16:03:11.185Z",
-  "contentHash": "55fccf17b4d2dd77eb1d7f02ffd0a94ca89bc8bc0617371dbbf940d6b011c1c7"
+  "publicationStatus": "partial",
+  "notice": "2026-12-06 · Partial edition · 1 stories from 1 source publishers. Target: 3–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-06T16:07:12.810Z",
+  "contentHash": "ae9da7036e752cffcdf8dc3e52155e0ad8770fb005926d757a954de765d57d7f"
 }
