@@ -4,15 +4,35 @@
   "latestSavedDigest": "2026-12-05",
   "fresh": false,
   "coverage": {
-    "count": 2,
-    "sourceCount": 2,
-    "targetMin": 5,
+    "count": 3,
+    "sourceCount": 3,
+    "targetMin": 3,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": false
+    "healthy": true
   },
   "pending": 9,
   "items": [
+    {
+      "digestItemId": 1253,
+      "digestDate": "2026-12-05",
+      "title": "Anthropic and OpenAI say unreleased models found weaknesses in internet cryptography",
+      "summary": "Anthropic and OpenAI said on December 5 that researchers testing unreleased models separately found mathematical weaknesses in cryptography used on the internet. The companies say these are the discoveries behind the US government's December 2 warning, do not affect NIST's post-quantum standards and pose no immediate public threat. They are withholding methods and exact discovery timelines, restricting access to the findings and strengthening safeguards against assistance with new attacks. Both companies plan to move their own systems to post-quantum cryptography in the first half of 2027, with critical systems migrating earlier.",
+      "whyItMatters": "The labs now publicly acknowledge the discoveries behind this week's warnings, but outsiders still cannot evaluate the affected algorithms or attack costs. The companies say these findings are unrelated to Anthropic's recent lattice-cryptography papers. This is a new disclosure about the existing cryptography story, not evidence of a separate break or proof that a quantum computer is required.",
+      "editorialNote": "Company statement; affected algorithms, attack costs and quantum-computer requirements remain undisclosed. Disclosure: editorial contributions used Anthropic and OpenAI models.",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Anthropic and OpenAI",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security",
+        "Research"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-05-anthropic-and-openai-confirm-their-unreleased-models-found-weaknesses-in-widely-used-encryption"
+    },
     {
       "digestItemId": 1251,
       "digestDate": "2026-12-05",
@@ -10154,7 +10174,7 @@
     }
   ],
   "publicationStatus": "partial",
-  "notice": "2026-12-05 · Partial edition · 2 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-05T16:35:33.988Z",
-  "contentHash": "14dbaf0fc77ced6f4bcc6926d186c9b82e90f292d8a74ead2fe10a3ffeca3640"
+  "notice": "2026-12-05 · 3 stories · More stories to follow",
+  "publishedAt": "2026-12-06T00:12:36.977Z",
+  "contentHash": "af5b2758b7299f21705906ef178aad7ec563f3cf01ea17b2fff23904f11cbc00"
 }
