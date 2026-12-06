@@ -4,8 +4,8 @@
   "latestSavedDigest": "2026-12-06",
   "fresh": false,
   "coverage": {
-    "count": 1,
-    "sourceCount": 1,
+    "count": 2,
+    "sourceCount": 2,
     "targetMin": 3,
     "targetMax": 8,
     "minSources": 3,
@@ -31,6 +31,26 @@
       "reviewed": true,
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-06-ai-coding-startup-cognition-raises-more-than-3-billion-at-a-78-billion-valuation"
+    },
+    {
+      "digestItemId": 1259,
+      "digestDate": "2026-12-06",
+      "title": "Solidigm drops its proposed $45 billion chip plant near Utica",
+      "summary": "Solidigm, the US subsidiary of SK Hynix, will not proceed with a proposed $45 billion chip plant in Marcy, New York, WAER reported on December 4. A spokesperson for Governor Kathy Hochul confirmed the decision and blamed the Trump administration for failing to support the investment; Solidigm had not detailed its reasons. Oneida County officials said they would continue seeking another manufacturer for the site.",
+      "whyItMatters": "Local officials are trying to secure a replacement before a federal chip-manufacturing startup tax credit expires at month-end. That creates a gap between having a site ready and having a company committed to build: the site can remain attractive while the financing terms available to a new tenant change.",
+      "editorialNote": "Recovery coverage. December 4 report by WAER, carried by WAMC. The reason for Solidigm's withdrawal remains unconfirmed in this source.",
+      "url": "https://www.wamc.org/2026-12-04/solidigm-wont-build-chip-plant-near-utica",
+      "source": "WAER via WAMC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Hardware",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-06-solidigm-drops-its-proposed-45-billion-chip-plant-near-utica"
     },
     {
       "digestItemId": 1253,
@@ -10193,7 +10213,7 @@
     }
   ],
   "publicationStatus": "partial",
-  "notice": "2026-12-06 · Partial edition · 1 stories from 1 source publishers. Target: 3–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-06T16:07:12.810Z",
-  "contentHash": "ae9da7036e752cffcdf8dc3e52155e0ad8770fb005926d757a954de765d57d7f"
+  "notice": "2026-12-06 · Partial edition · 2 stories from 2 source publishers. Target: 3–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-06T16:13:09.666Z",
+  "contentHash": "8dc7f14697ebe1f78f710245b09b7a785c8006cf736c2a44589d350429cfc1a5"
 }
