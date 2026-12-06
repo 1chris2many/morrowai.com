@@ -4,14 +4,14 @@
   "latestSavedDigest": "2026-12-06",
   "fresh": false,
   "coverage": {
-    "count": 2,
-    "sourceCount": 2,
+    "count": 3,
+    "sourceCount": 3,
     "targetMin": 3,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": false
+    "healthy": true
   },
-  "pending": 12,
+  "pending": 11,
   "items": [
     {
       "digestItemId": 1258,
@@ -51,6 +51,25 @@
       "reviewed": true,
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-06-solidigm-drops-its-proposed-45-billion-chip-plant-near-utica"
+    },
+    {
+      "digestItemId": 1260,
+      "digestDate": "2026-12-06",
+      "title": "TSMC breaks ground on its fifth Arizona chip plant and clarifies its $265 billion US plan",
+      "summary": "TSMC broke ground on its fifth chip fabrication plant in Phoenix on December 4, with major customers and President Trump attending. After Trump put the investment total at $365 billion, TSMC told Taiwan's Central News Agency its announced US plan remained $265 billion, including the $100 billion added in July. AMD chief Lisa Su and Broadcom chief Hock Tan both used the ceremony to ask TSMC for more wafers.",
+      "whyItMatters": "Counting July's commitment twice would overstate how much fresh capital is being directed to US manufacturing. The customer requests put demand beside the buildout's lag: even TSMC's second Arizona plant targets volume production in the second half of 2027, according to the company.",
+      "editorialNote": "Recovery coverage. December 4 ceremony and company clarification, reported by CNA on December 5 in Taiwan. The $365 billion figure was Trump's; TSMC confirmed $265 billion.",
+      "url": "https://focustaiwan.tw/business/202612050002",
+      "source": "Focus Taiwan (CNA)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-06-tsmc-breaks-ground-on-its-fifth-arizona-chip-plant-and-clarifies-its-265-billion-us-plan"
     },
     {
       "digestItemId": 1253,
@@ -10213,7 +10232,7 @@
     }
   ],
   "publicationStatus": "partial",
-  "notice": "2026-12-06 · Partial edition · 2 stories from 2 source publishers. Target: 3–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-06T16:35:31.668Z",
-  "contentHash": "a1ea7833f3a16d5848a9b58fa05c05017c894d85ebd4d1e81ff86adc8c326127"
+  "notice": "2026-12-06 · 3 stories · More stories to follow",
+  "publishedAt": "2026-12-06T16:36:27.454Z",
+  "contentHash": "569426beee776c21bb7e3ce5a05b2c2124ac36e88c3355f4a524257848664add"
 }
