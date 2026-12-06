@@ -4,12 +4,12 @@
   "latestSavedDigest": "2026-12-05",
   "fresh": false,
   "coverage": {
-    "count": 3,
-    "sourceCount": 3,
+    "count": 0,
+    "sourceCount": 0,
     "targetMin": 3,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": true
+    "healthy": false
   },
   "pending": 9,
   "items": [
@@ -10173,8 +10173,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "partial",
-  "notice": "2026-12-05 · 3 stories · More stories to follow",
-  "publishedAt": "2026-12-06T00:12:36.977Z",
-  "contentHash": "af5b2758b7299f21705906ef178aad7ec563f3cf01ea17b2fff23904f11cbc00"
+  "publicationStatus": "delayed",
+  "notice": "2026-12-05 · 3 stories · Today’s edition is delayed",
+  "publishedAt": "2026-12-06T08:09:22.104Z",
+  "contentHash": "41b51f6cf107080c86b7dffe00be9fa71ad18d2dd4c52302491180947e5888ce"
 }
