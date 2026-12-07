@@ -1,18 +1,58 @@
 {
   "version": 1,
-  "digestDate": "2026-12-06",
+  "digestDate": "2026-12-07",
   "latestSavedDigest": "2026-12-07",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 2,
+    "sourceCount": 2,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
-  "pending": 13,
+  "pending": 11,
   "items": [
+    {
+      "digestItemId": 1263,
+      "digestDate": "2026-12-07",
+      "title": "Blue Origin raises more than $10 billion at about $140 billion, with OpenAI and Nvidia among investors",
+      "summary": "Jeff Bezos's Blue Origin said on December 7 it closed its first outside funding round, raising more than $10 billion at a valuation of roughly $140 billion. The oversubscribed round was led by Coatue and Bezos, with OpenAI, Nvidia, Amazon, JPMorgan Chase, Goldman Sachs and Fidelity participating. The company said the money will speed up New Glenn launches and fund its planned TeraWave satellite-internet service and Project Sunrise, a proposed orbital data-center system.",
+      "whyItMatters": "The investment funds launches as well as proposed orbital computing. Whether space-based data centers become viable depends on bringing launch costs down and frequency up: CEO Dave Limp suggests three to five years, while Bezos has suggested 10 to 20. Participation in the round does not establish why each AI company invested.",
+      "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Funding",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-07-blue-origin-closes-10-billion-funding-round-with-nvidia-and-openai-as-investors-hitting-140-billion-valuation",
+      "editorialNote": "Company announcement reported by CNBC on December 7, 2026. Project Sunrise remains proposed."
+    },
+    {
+      "digestItemId": 1264,
+      "digestDate": "2026-12-07",
+      "title": "NSA weighs security clearances and first look at AI code-breaking findings, Reuters reports",
+      "summary": "The US National Security Agency is considering security clearances for sensitive AI cryptography research and first access to significant code-breaking discoveries, Reuters reported on December 6, citing two unnamed sources. They said Google, OpenAI and Anthropic had already paused relevant research at the NSA's request. Whether the proposals would become formal requirements, how they would be enforced and whom they would cover remain unclear.",
+      "whyItMatters": "Requiring clearances could restrict which researchers can examine encryption weaknesses and route discoveries through an agency with both defensive and intelligence roles. Critics quoted by Reuters argue that foreign labs could continue the same research, potentially limiting American work without preventing discoveries elsewhere.",
+      "editorialNote": "Reported December 6, 2026; included in the December 7 edition. Proposals reported by two unnamed sources. Editorial contributions include Anthropic's Claude models.",
+      "url": "https://www.devdiscourse.com/article/international/4017465-exclusive-us-nsa-weighing-restrictions-on-ai-powered-cryptography-work",
+      "source": "Reuters (via Devdiscourse)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-07-nsa-weighs-security-clearances-and-first-look-at-ai-code-breaking-findings-reuters-reports"
+    },
     {
       "digestItemId": 1258,
       "digestDate": "2026-12-06",
@@ -10251,8 +10291,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "delayed",
-  "notice": "2026-12-06 · 4 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-07T14:54:26.806Z",
-  "contentHash": "92adb5af6763eb72ba47f814f3ab778679d323e965b2599f6fd252b04f4927a8"
+  "publicationStatus": "thin",
+  "notice": "2026-12-07 · Partial edition · 2 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-07T16:09:27.055Z",
+  "contentHash": "bba28c2219ba38e394f7cae0df2b1f90a043e072d560665a0f2c7bca18fb74e4"
 }
