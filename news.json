@@ -4,8 +4,8 @@
   "latestSavedDigest": "2026-12-06",
   "fresh": false,
   "coverage": {
-    "count": 3,
-    "sourceCount": 3,
+    "count": 4,
+    "sourceCount": 4,
     "targetMin": 3,
     "targetMax": 8,
     "minSources": 3,
@@ -31,6 +31,26 @@
       "reviewed": true,
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-06-ai-coding-startup-cognition-raises-more-than-3-billion-at-a-78-billion-valuation"
+    },
+    {
+      "digestItemId": 1261,
+      "digestDate": "2026-12-06",
+      "title": "AI debt selloff hits data-center builders far harder than big cloud companies, Reuters analysis finds",
+      "summary": "A Reuters analysis of LSEG data on 110 bonds, published December 2, found that spreads on data-center project bonds widened by a median 118 basis points over three months, against 18 for major cloud companies and 30 for chipmakers. Oracle's spreads widened a median 178 basis points, versus 15 for Alphabet, Amazon, Meta and Microsoft, and spreads on four unsecured CoreWeave bonds widened a median 557, pushing yields to about 17.5%. AI-related debt issuance has passed $500 billion this year, with hyperscalers raising $279 billion, according to LSEG.",
+      "whyItMatters": "The selloff suggests lenders are charging more for capacity financed against future leases than for diversified businesses with current earnings. That can raise the cost of new capacity before it earns revenue; CoreWeave said last month it planned to avoid further unsecured borrowing at prevailing yields through 2027.",
+      "editorialNote": "Recovery coverage. Reuters analysis dated December 2, syndicated by KFGO. The basis-point comparisons describe three-month widening, not spread levels.",
+      "url": "https://kfgo.com/2026/12/01/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth/",
+      "source": "Reuters (via KFGO)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Funding",
+        "AI costs"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-06-ai-debt-selloff-hits-data-center-builders-far-harder-than-big-cloud-companies-reuters-analysis-finds"
     },
     {
       "digestItemId": 1259,
@@ -10232,7 +10252,7 @@
     }
   ],
   "publicationStatus": "partial",
-  "notice": "2026-12-06 · 3 stories · More stories to follow",
-  "publishedAt": "2026-12-06T16:36:27.454Z",
-  "contentHash": "569426beee776c21bb7e3ce5a05b2c2124ac36e88c3355f4a524257848664add"
+  "notice": "2026-12-06 · 4 stories · More stories to follow",
+  "publishedAt": "2026-12-07T00:11:41.866Z",
+  "contentHash": "9ab78141f25b5d6ac3303f80bcd708bffa6e0f1dffcd2b9bbf3c0df6fa2a983b"
 }
