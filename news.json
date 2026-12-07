@@ -4,8 +4,8 @@
   "latestSavedDigest": "2026-12-07",
   "fresh": true,
   "coverage": {
-    "count": 2,
-    "sourceCount": 2,
+    "count": 4,
+    "sourceCount": 4,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
@@ -32,6 +32,45 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-07-blue-origin-closes-10-billion-funding-round-with-nvidia-and-openai-as-investors-hitting-140-billion-valuation",
       "editorialNote": "Company announcement reported by CNBC on December 7, 2026. Project Sunrise remains proposed."
+    },
+    {
+      "digestItemId": 1265,
+      "digestDate": "2026-12-07",
+      "title": "CoreWeave prices $3 billion equity offering and says existing backlog funding is covered through 2027",
+      "summary": "CoreWeave said on December 7 that it priced a $3 billion sale of shares and pre-funded warrants, accompanied by warrants to buy another 50 million shares at $95; Jane Street will buy the securities, with closing expected December 9. The company also reported $650 million from at-the-market share sales, more than $1.5 billion in expected customer prepayment and a separately priced $4.3 billion loan at SOFR plus three percentage points. It says this meets its expected parent-level capital needs for existing backlog through 2027, while its 2026 guidance is unchanged.",
+      "whyItMatters": "Equity, advance customer cash and loans backed by contracted workloads can reduce reliance on unsecured borrowing, while bringing dilution and obligations tied to customers. The funding claim covers existing orders; CoreWeave says further parent-level capital raised next year would support additional growth.",
+      "editorialNote": "Company financing announcement. The equity offering has not closed; the incremental customer prepayment remains expected.",
+      "url": "https://wf.coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
+      "source": "CoreWeave",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Funding",
+        "AI costs"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-07-coreweave-prices-3-billion-equity-offering-and-says-existing-backlog-funding-is-covered-through-2027"
+    },
+    {
+      "digestItemId": 1266,
+      "digestDate": "2026-12-07",
+      "title": "Meta's Muse agent launches in the EU",
+      "summary": "Meta made Muse, its personal AI agent, available to adults in the EU on December 7 through iOS, Android and the web, with Meta's AI glasses to follow in the coming months. Meta says the EU version launches with local connector partners alongside global apps, and that it is working with local retailers to make their websites easier for Muse to use. Meta says Muse asks before important actions such as sending an email or making a purchase, runs in its own virtual computer in the cloud, and cannot see users' passwords or payment details.",
+      "whyItMatters": "The EU expansion makes local retailer connections a practical constraint on Muse's growth. Reaching more users creates potential shopping demand, while completing bookings and purchases depends on services the agent can operate and actions users approve. Meta's work with local partners aims to close that gap.",
+      "editorialNote": "Meta announcement; control and security claims are the company's.",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "source": "Meta",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Agents"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-07-meta-s-muse-agent-launches-in-the-eu"
     },
     {
       "digestItemId": 1264,
@@ -10292,7 +10331,7 @@
     }
   ],
   "publicationStatus": "thin",
-  "notice": "2026-12-07 · Partial edition · 2 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-07T16:09:27.055Z",
-  "contentHash": "bba28c2219ba38e394f7cae0df2b1f90a043e072d560665a0f2c7bca18fb74e4"
+  "notice": "2026-12-07 · Partial edition · 4 stories from 4 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-07T16:38:43.695Z",
+  "contentHash": "36a64b8cfb105fb9fe4d71a24e612e2c567361f958f8e4735bed2e825f46297c"
 }
