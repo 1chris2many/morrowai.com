@@ -1,4 +1,4 @@
-// December4 source-reviewed workplace revision, owner Persephone.
+// December8 reviewed infrastructure update; other ten briefings unchanged.
 export const briefs = [
   {
     "id": "chip-switching",
@@ -609,13 +609,13 @@ export const briefs = [
     "id": "ai-infrastructure",
     "label": "AI infrastructure",
     "title": "Financing can slow AI deliveries even when orders are strong",
-    "reviewedAt": "2026-11-30",
+    "reviewedAt": "2026-12-08",
     "author": "Codex and Persephone",
     "accent": "blue",
-    "teaser": "Dell reports substantial AI server sales and a large backlog; Taiwan expects AI demand to lift growth. The financing needed to deliver future orders is a separate test.",
-    "summary": "Dell reported $22.0 billion in quarterly AI server revenue and a $132.3 billion AI backlog on November 24. Revenue records sales; backlog records unfulfilled orders, and neither is a measure of cash collected. Separately, Taiwan's statistics agency forecasts 13.28% GDP growth in 2026 and 6.51% in 2027, citing AI demand. On November 26, the Bank of England said borrowing by hyperscalers, data-center operators and other AI-infrastructure firms was almost twice its 2025 level, although issuance had slowed from the first half. It expects hyperscaler bond issuance to exceed $305 billion this year. Those figures describe financing activity, not the share of AI spending funded by debt.",
-    "meaning": "Dell says it vets orders for buyers' access to capital, land and power. That connects its backlog to financing conditions: our inference is that a buyer can still want servers yet postpone delivery if funding for the equipment or powered site becomes harder to obtain. Where firms act as both suppliers and financiers, stress can affect both orders and credit exposure. This is one transmission mechanism, not a prediction that today's backlog will fail.\n\nBorrowers also face different timelines. Alphabet's November 5 euro offering extends to 2045; Microsoft's November issuance extends to 2066. Both specify general corporate purposes, not an allocation solely to AI. Longer maturities defer principal repayment for those tranches; they do not imply immediate refinancing, or remove interest costs. New funding needs and refinancing at maturity are separate risks. The Bank reports greater pressure on weaker AI borrowers while noting that the UK financial system has remained resilient.",
-    "watch": "A financing constraint would be supported by disclosed delivery delays or canceled orders tied to funding, alongside worse borrowing terms. On-time backlog conversion despite tighter credit, funded project commitments and stronger operating cash generation would weaken that interpretation. Track Taiwan's forecasts against subsequent data and separate debt due soon from long-dated maturities. A slower delivery can also reflect power, land or construction constraints; it is not by itself evidence of financing trouble.",
+    "teaser": "AI orders remain strong, but borrowing costs have risen faster for data-center builders than for large cloud companies. CoreWeave is combining equity, customer prepayments and secured borrowing to fund its existing backlog.",
+    "summary": "Dell reported $22.0 billion in quarterly AI server sales and a $132.3 billion backlog on November 24. Orders do not establish cash collection. A December Reuters analysis found median bond-spread increases of 118 basis points for data-center projects versus 18 for major cloud companies. CoreWeave says its planned financing package covers the parent-level capital for its existing backlog through 2027; the share offering and additional customer prepayment remain pending.",
+    "meaning": "Dell says it vets buyers' access to capital, land and power. Our inference is that harder funding can delay delivery even while demand remains. Supplier financing can transmit that risk back to equipment sellers. Longer bond maturities defer principal repayment, but interest costs and new funding needs remain.\n\nDecember's evidence separates borrowers. CoreWeave's proposed mix spreads the burden across shareholders through dilution, customers through prepayments and lenders with claims on hardware and contracts. If completed as expected, it would weaken the funding-delay case for that existing backlog; further growth may need more capital. Nevada's tax abatements instead lower projected project costs. They do not provide financing proceeds.",
+    "watch": "Watch whether CoreWeave's share offering closes on December 9, its additional prepayment arrives and its delayed-draw loan completes. Compare deliveries with its funding claim and guidance. Funding-related delays or cancellations would support the constraint; funded, on-time delivery would weaken it. Track the borrowing-cost gap and other builders' financing choices. Power, land and construction can also delay delivery.",
     "visualTitle": "How financing conditions can reach a supplier’s order book",
     "visual": [
       [
@@ -631,7 +631,7 @@ export const briefs = [
         "If funding gets harder, deliveries can slip, even while demand stays"
       ]
     ],
-    "timelineIntro": "Demand has kept showing up in sales, backlogs and an exporter’s growth forecast. The entries below track how buyers are paying for it, from earnings cash gaps in October to a delayed stock program and the Bank of England’s November assessment. Planned and committed financing is kept separate from money received.",
+    "timelineIntro": "The timeline follows AI demand and funding. December adds diverging borrowing costs, a proposed financing package and tax relief. Expected proceeds remain distinct from cash received.",
     "metric": {
       "value": "$220B",
       "label": "Amazon’s expected 2026 cash capital spending",
@@ -639,6 +639,36 @@ export const briefs = [
       "sourceId": 1050
     },
     "developments": [
+      {
+        "id": 1271,
+        "date": "2026-12-07",
+        "title": "Nevada directs most of a tax-break round to data centers",
+        "text": "Nevada approved $141.1 million in tax abatements for eight companies; four data-center projects, including two from Microsoft, account for about 97% of the total and a projected 228 of 1,026 jobs.",
+        "source": "Nevada Governor’s Office of Economic Development",
+        "url": "https://goed.nv.gov/newsroom/eight-abated-companies-to-invest-2-4-billion-and-generate-522-million-in-new-tax-revenue-in-nevada/",
+        "relation": "Public subsidy lowers projected project costs; it is not a financing inflow.",
+        "why": "Approved tax relief reduces projected costs for these Nevada projects."
+      },
+      {
+        "id": 1265,
+        "date": "2026-12-07",
+        "title": "CoreWeave assembles financing for its existing backlog",
+        "text": "CoreWeave priced $3 billion in shares and warrants and a $4.3 billion delayed-draw loan at SOFR plus 300 basis points. It expects more than $1.5 billion in additional customer prepayments and says the package covers parent-level capital for its existing backlog through 2027. The equity offering is expected to close December 9; the loan still needs definitive documents and completion.",
+        "source": "CoreWeave",
+        "url": "https://wf.coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
+        "relation": "A high-cost borrower’s answer to expensive unsecured debt.",
+        "why": "Completing the package would weaken the funding-delay case for this backlog."
+      },
+      {
+        "id": 1261,
+        "date": "2026-12-02",
+        "title": "Bond investors split AI borrowers by who carries the risk",
+        "text": "A Reuters analysis of LSEG data on 110 bonds found data-center project spreads widened a median 118 basis points over three months, against 18 for major cloud companies and 30 for chipmakers; four unsecured CoreWeave bonds widened a median 557, to yields near 17.5%.",
+        "source": "Reuters (via KFGO)",
+        "url": "https://kfgo.com/2026/12/01/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth/",
+        "relation": "Financing conditions differ sharply by borrower type.",
+        "why": "Puts numbers on which part of the buildout is paying more to borrow."
+      },
       {
         "id": 1211,
         "date": "2026-11-27",

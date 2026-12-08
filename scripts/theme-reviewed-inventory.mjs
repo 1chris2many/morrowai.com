@@ -151,3 +151,6 @@ reviewedIds.push(1201);
 
 // December4 independent source review: incorporated remaining owner-final briefing evidence.
 reviewedIds.push(1183,1104);
+
+// December8: source-reviewed financing developments1261/1265/1271 incorporated;1270 is siting transparency, no financing inference.
+reviewedIds.push(1261,1265,1270,1271);

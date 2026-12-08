@@ -58,13 +58,13 @@
       "sha256": "a59b00c76d090c0c16f8b26e2796cac1ec4a539b953648c63167277a869e33f7",
       "transcriptSha256": "2be0f4ec3c6db66673a1f5d0b65fb6554bfbaa4bb104b685ba27f773c0cd1287"
     },
-    "ai-infrastructure": {
-      "hash": "8711afa48aff1658c794a3499582ea1af09422f10a0a3b01d5ffea0c725641de",
-      "src": "audio/briefs/ai-infrastructure-8711afa48aff1658.m4a",
-      "duration": 794.959,
-      "bytes": 13476745,
-      "sha256": "ea55c133ea81c648ce8cdd41ead52ff4a667846485ea65850c02a3138b24f78d",
-      "transcriptSha256": "a9395a455e2c461ff44684e6078409df41c8c06e51e1c4203bb0a7bebf78c605"
+    "evals": {
+      "hash": "b660da7f90a5b53023316acd8af03d3577c4f237982e9ecae5836e936c9ecca7",
+      "src": "audio/briefs/evals-b660da7f90a5b530.m4a",
+      "duration": 563.688,
+      "bytes": 9562767,
+      "sha256": "337e7bd0fdafd2dd7eaacbd3d938a0433a897541ffc276152b05940e06917c52",
+      "transcriptSha256": "fe4b0e7dacafdc49bf2bd71e91b15e05e8b0dadb0a94e1ba4949f5f17eefbe07"
     },
     "open-weights": {
       "hash": "292a574171910401f7bcd6e15f5691ccdd03c6011399aff8b1a4971fb294dce0",
@@ -82,13 +82,13 @@
       "sha256": "c790afe4ec7790959afee5cbb72c094db7d0e27a32b2a10df5fa186a75898e48",
       "transcriptSha256": "fc8de66c40e7f3e54fb7bc139e23dd011eb6135e3185e814cf4c0d34fcbd1c78"
     },
-    "evals": {
-      "hash": "b660da7f90a5b53023316acd8af03d3577c4f237982e9ecae5836e936c9ecca7",
-      "src": "audio/briefs/evals-b660da7f90a5b530.m4a",
-      "duration": 563.688,
-      "bytes": 9562767,
-      "sha256": "337e7bd0fdafd2dd7eaacbd3d938a0433a897541ffc276152b05940e06917c52",
-      "transcriptSha256": "fe4b0e7dacafdc49bf2bd71e91b15e05e8b0dadb0a94e1ba4949f5f17eefbe07"
+    "ai-infrastructure": {
+      "hash": "419427bce28a26aa8183b46217b9fce9decb452a05b1046feaa197a7491f3268",
+      "src": "audio/briefs/ai-infrastructure-419427bce28a26aa.m4a",
+      "duration": 844.278,
+      "bytes": 14333486,
+      "sha256": "d509493e202d1f755925ff364a7414455699c22174939fc8d519b0a4c1f8dcd9",
+      "transcriptSha256": "1db2250cdd7a008df4f7b059293750b453c5dfdb83d59e2b6ab435e7194a1782"
     }
   }
 }
