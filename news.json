@@ -4,12 +4,12 @@
   "latestSavedDigest": "2026-12-07",
   "fresh": true,
   "coverage": {
-    "count": 4,
-    "sourceCount": 4,
+    "count": 5,
+    "sourceCount": 5,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": false
+    "healthy": true
   },
   "pending": 11,
   "items": [
@@ -91,6 +91,25 @@
       "reviewed": true,
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-07-nsa-weighs-security-clearances-and-first-look-at-ai-code-breaking-findings-reuters-reports"
+    },
+    {
+      "digestItemId": 1267,
+      "digestDate": "2026-12-07",
+      "title": "OpenAI, Microsoft, Nvidia and Notion pledge standards to let users move AI context between agents",
+      "summary": "OpenAI, Microsoft, Nvidia and Notion are listed as collaborators on a December 7 letter committing to adopt, extend and develop standards for reusing context across AI agents, including knowledge bases, instructions, skills, plugins and documents. The letter names MCP, AGENTS.md, Agent Skills and Agent Plugins as existing foundations. It says conversation histories, memories, personalization and other internal states may reasonably remain private within an agent or platform.",
+      "whyItMatters": "Reusing the same instructions and knowledge base across agents could reduce the work of rebuilding those materials when changing tools. The letter leaves histories and memories potentially platform-specific, so portability of documents and skills would not necessarily let users carry over everything an agent has learned about them. It sets no implementation timetable or new standard, leaving those benefits dependent on future adoption.",
+      "editorialNote": "Industry letter; commitments only, with no implementation timetable.",
+      "url": "https://interoperable-context.org/letter",
+      "source": "Interoperable Context",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Agents"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-07-openai-microsoft-nvidia-and-notion-pledge-standards-to-let-users-move-ai-context-between-agents"
     },
     {
       "digestItemId": 1258,
@@ -10330,8 +10349,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "thin",
-  "notice": "2026-12-07 · Partial edition · 4 stories from 4 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-07T16:38:43.695Z",
-  "contentHash": "36a64b8cfb105fb9fe4d71a24e612e2c567361f958f8e4735bed2e825f46297c"
+  "publicationStatus": "current",
+  "notice": "2026-12-07 · 5 stories",
+  "publishedAt": "2026-12-08T00:08:06.961Z",
+  "contentHash": "88a208ba1a827c095d708fc8d22ac49f4b105168cbfb6f6802c4d92f026856fc"
 }
