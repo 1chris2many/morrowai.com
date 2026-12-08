@@ -1,18 +1,57 @@
 {
   "version": 1,
-  "digestDate": "2026-12-07",
+  "digestDate": "2026-12-08",
   "latestSavedDigest": "2026-12-08",
   "fresh": false,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 2,
+    "sourceCount": 2,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
-  "pending": 15,
+  "pending": 14,
   "items": [
+    {
+      "digestItemId": 1270,
+      "digestDate": "2026-12-08",
+      "title": "Meta says it is dropping the confidentiality agreements it required of local officials reviewing its data centers",
+      "summary": "Meta said it is moving to end the non-disclosure agreements it required state and local officials to sign for its planned AI data centers, The Verge reported, citing Meta's statement to The New York Times. Meta said it has taken steps over recent weeks to terminate active agreements and will keep assessing existing ones, adding that local officials should be able to answer questions from the people they represent. OpenAI, Microsoft and Amazon previously ended similar requirements after public backlash.",
+      "whyItMatters": "The agreements limited what local officials could tell residents about data centers planned near them. Meta now joins OpenAI, Microsoft and Amazon in moving away from the practice; its statement leaves the status of remaining agreements unclear.",
+      "url": "https://www.theverge.com/tech/1051867/meta-drops-ndas-for-ai-data-center-projects",
+      "source": "The Verge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-08-meta-ends-nda-requirement-for-local-officials-reviewing-its-ai-data-center-projects",
+      "editorialNote": "Meta statement as reported by The Verge; NYT original not read."
+    },
+    {
+      "digestItemId": 1271,
+      "digestDate": "2026-12-08",
+      "title": "Nevada approves $141 million in tax breaks, 97% for four data-center projects including two from Microsoft",
+      "summary": "Nevada said on December 7 that it approved $141.1 million in tax abatements for eight companies, with about $137 million going to four data-center projects: Microsoft's two projects in Lyon and Storey counties, Wok in Churchill County and Colovore in Washoe County. The four account for a projected 228 of the 1,026 jobs expected over five years. Microsoft's approvals total $56 million, with projected capital equipment investment of $700 million across its two projects during their first two years of operation.",
+      "whyItMatters": "This round concentrates tax relief in capital-heavy projects with a relatively small share of projected employment: about 97% of the approved breaks and 22% of the new jobs. Microsoft's Nevada plans were set out in applications in September; the new event is the state's approval. Investment and job figures remain projections.",
+      "editorialNote": "December 7 approval announcement. Percentages calculated from the state release; the jobs comparison is not a cost-per-job estimate.",
+      "url": "https://goed.nv.gov/newsroom/eight-abated-companies-to-invest-2-4-billion-and-generate-522-million-in-new-tax-revenue-in-nevada/",
+      "source": "Nevada Governor's Office of Economic Development",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "AI costs",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-08-nevada-approves-141-million-in-tax-breaks-97-for-four-data-center-projects-including-two-from-microsoft"
+    },
     {
       "digestItemId": 1263,
       "digestDate": "2026-12-07",
@@ -10349,8 +10388,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "delayed",
-  "notice": "2026-12-07 · 5 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-08T14:54:30.982Z",
-  "contentHash": "5fcf8e36d16cd70067e451e69e0156d046c0b9ea7c5036aff28d28800360e0ce"
+  "publicationStatus": "partial",
+  "notice": "2026-12-08 · Partial edition · 2 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-08T16:08:26.157Z",
+  "contentHash": "93405c1c4c49e9cfad6503796f6e91ed1ce6767b67890b6102e7a358e2b43df9"
 }
