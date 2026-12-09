@@ -4,8 +4,8 @@
   "latestSavedDigest": "2026-12-09",
   "fresh": false,
   "coverage": {
-    "count": 2,
-    "sourceCount": 2,
+    "count": 3,
+    "sourceCount": 3,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
@@ -13,6 +13,25 @@
   },
   "pending": 14,
   "items": [
+    {
+      "digestItemId": 1279,
+      "digestDate": "2026-12-09",
+      "title": "Google starts rolling out its Gemini agent for work, with 'mini' agents that get their own identities",
+      "summary": "Google began expanding its Gemini agent on December 9, starting with new self-service Workspace Business customers; existing eligible Business and Enterprise accounts follow over the coming weeks. The agent performs multi-step work across connected applications, while specialized “minis” are entering preview; team minis get separate identities and access only to material explicitly shared with them. Creation of team minis is disabled by default for enterprises until administrators enable it; Education, Enterprise Starter and personal Google One accounts are excluded from the initial rollout.",
+      "whyItMatters": "Giving a shared agent its own account makes its access and edits separable from the employee who requested the work. That could let teams reuse one agent across people without handing it any one person’s whole inbox, but it moves responsibility to deciding what to share and who owns the agent’s actions.",
+      "editorialNote": "Google announcements; availability is phased.",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "source": "Google Cloud",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Agents"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-09-google-starts-rolling-out-its-gemini-agent-for-work-with-mini-agents-that-get-their-own-identities"
+    },
     {
       "digestItemId": 1277,
       "digestDate": "2026-12-09",
@@ -10489,7 +10508,7 @@
     }
   ],
   "publicationStatus": "partial",
-  "notice": "2026-12-09 · Partial edition · 2 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-09T16:12:46.256Z",
-  "contentHash": "5be6e113958724d2c28962cf332ddf2c3c074761543543412204e53ffa9aa93c"
+  "notice": "2026-12-09 · Partial edition · 3 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-09T16:35:13.790Z",
+  "contentHash": "5db33b8283e5dcec618d27afb69b230343d36d4363b917dece63c0f112916fca"
 }
