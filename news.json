@@ -4,14 +4,14 @@
   "latestSavedDigest": "2026-12-08",
   "fresh": false,
   "coverage": {
-    "count": 3,
-    "sourceCount": 3,
+    "count": 4,
+    "sourceCount": 4,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
-  "pending": 12,
+  "pending": 13,
   "items": [
     {
       "digestItemId": 1270,
@@ -71,6 +71,26 @@
       "reviewed": true,
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-08-nvidia-lawyer-disclosed-confidential-mellanox-condition-against-moving-technology-to-the-us"
+    },
+    {
+      "digestItemId": 1273,
+      "digestDate": "2026-12-08",
+      "title": "Tencent, Alibaba and ByteDance shift part of their Nvidia budgets to Chinese chips, Reuters reports",
+      "summary": "Tencent, Alibaba and ByteDance are revising their 2027 Nvidia chip and computing budgets toward domestic alternatives, Reuters reported on December 2, citing four people familiar with the matter. Tencent is considering shifting as much as half of its Nvidia budget, two sources said; one source put its original plan at at least 30 billion yuan ($4.2 billion). The amounts remain undecided as the companies assess enforcement of tighter US rules on overseas computing access.",
+      "whyItMatters": "Restrictions on overseas Nvidia computing remove a route around export controls and redirect potential spending toward domestic suppliers. But constrained local manufacturing means that moving budgets need not produce replacement capacity quickly, leaving model-development plans exposed to supply delays.",
+      "editorialNote": "Recovery coverage. Reuters report dated December 2, via The Edge Malaysia; spending plans remain conditional.",
+      "url": "https://theedgemalaysia.com/node/828196",
+      "source": "Reuters (via The Edge Malaysia)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-08-tencent-alibaba-and-bytedance-shift-part-of-their-nvidia-budgets-to-chinese-chips-reuters-reports"
     },
     {
       "digestItemId": 1263,
@@ -10409,7 +10429,7 @@
     }
   ],
   "publicationStatus": "partial",
-  "notice": "2026-12-08 · Partial edition · 3 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-08T16:39:42.383Z",
-  "contentHash": "508a57227a9399fa695da9b1e2eab076a1e468e18fee1c6ca982e71aef4b894e"
+  "notice": "2026-12-08 · Partial edition · 4 stories from 4 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-09T00:09:32.097Z",
+  "contentHash": "56fe034a70834bfb2ec2d9ad0479908b07cf8a0a793b7b23c6e40cfc6bf6cb23"
 }
