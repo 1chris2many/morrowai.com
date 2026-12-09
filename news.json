@@ -1,18 +1,58 @@
 {
   "version": 1,
-  "digestDate": "2026-12-08",
+  "digestDate": "2026-12-09",
   "latestSavedDigest": "2026-12-09",
   "fresh": false,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 2,
+    "sourceCount": 2,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
-  "pending": 15,
+  "pending": 14,
   "items": [
+    {
+      "digestItemId": 1277,
+      "digestDate": "2026-12-09",
+      "title": "Microsoft calls for mandatory government testing of frontier AI models before release",
+      "summary": "Microsoft published a policy paper on December 8, \"AI Safety Can't Wait,\" arguing that voluntary measures are no longer enough and that government testing of the most advanced AI models should be required by law before release. It recommends that governments set safety standards, set graduated limits on autonomous AI research, and give themselves authority in advance to impose stronger measures, up to restricting access to computing power. It also urges risk-based know-your-customer checks for anyone obtaining frontier-scale computing, a distinct identity and accountable owner for every AI agent, an external safety brake for high-consequence systems, and mandatory reporting of defined critical incidents.",
+      "whyItMatters": "One of the largest AI providers is asking for binding rules that would apply to its own products and its cloud. Its know-your-customer proposal would have cloud providers, chip sellers and resellers keep checking who ultimately controls frontier computing, including through intermediaries and remote access, after access is granted. These are Microsoft’s recommendations, not law.",
+      "editorialNote": "Microsoft policy paper; the proposals are recommendations to governments.",
+      "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf",
+      "source": "Microsoft",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-09-microsoft-calls-for-mandatory-government-testing-of-frontier-ai-models-before-release"
+    },
+    {
+      "digestItemId": 1278,
+      "digestDate": "2026-12-09",
+      "title": "Prosecutors charge a man they say worked for Megaspeed in a scheme to divert Nvidia-equipped servers to China",
+      "summary": "Federal prosecutors in Manhattan unsealed a superseding indictment on December 8 charging Shuwei \"Sam\" Shao, who they allege worked on behalf of Singapore-based Megaspeed, alongside Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang. Liaw and Chang were first charged in March with conspiring to divert about $2.5 billion of a US manufacturer's servers with Nvidia GPUs to China without a license. The new indictment alleges that after the server maker put Megaspeed on a compliance hold in or around February 2025, Shao conspired with them to get around its checks and place orders on behalf of Megaspeed and its customers in China. All three counts are conspiracy charges.",
+      "whyItMatters": "The indictment ties the earlier diversion case to Megaspeed, the company at the center of Nvidia’s China scrutiny, and describes how a supplier’s compliance hold was allegedly bypassed through intermediaries. Nvidia and Megaspeed are not defendants. The charges are allegations, and the defendants have not been convicted.",
+      "editorialNote": "Superseding indictment; allegations only.",
+      "url": "https://www.justice.gov/usao-sdny/media/1476081/dl",
+      "source": "US Attorney’s Office, Southern District of New York (indictment)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-09-prosecutors-charge-a-man-they-say-worked-for-megaspeed-in-a-scheme-to-divert-nvidia-equipped-servers-to-china"
+    },
     {
       "digestItemId": 1274,
       "digestDate": "2026-12-08",
@@ -10448,8 +10488,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "delayed",
-  "notice": "2026-12-08 · 5 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-09T14:54:34.184Z",
-  "contentHash": "5f7351217db2da010cbf396ab8071aca0459b6e586dd828e48bcaab186cd1d89"
+  "publicationStatus": "partial",
+  "notice": "2026-12-09 · Partial edition · 2 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-09T16:12:46.256Z",
+  "contentHash": "5be6e113958724d2c28962cf332ddf2c3c074761543543412204e53ffa9aa93c"
 }
