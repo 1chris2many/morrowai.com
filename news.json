@@ -11,7 +11,7 @@
     "minSources": 3,
     "healthy": true
   },
-  "pending": 13,
+  "pending": 12,
   "items": [
     {
       "digestItemId": 1274,
@@ -10450,6 +10450,6 @@
   ],
   "publicationStatus": "partial",
   "notice": "2026-12-08 · 5 stories · More stories to follow",
-  "publishedAt": "2026-12-09T00:11:58.551Z",
-  "contentHash": "2489ee4a1a5809fe4baebd415bd583d92f0bde16703bb633e438691fa11dc6d8"
+  "publishedAt": "2026-12-09T00:13:54.896Z",
+  "contentHash": "111c9fcaacfc26ab560dd22f2846fdc23be5fe61e5afe8ef9bf2d4d7d50a0f2e"
 }
