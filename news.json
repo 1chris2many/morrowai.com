@@ -4,15 +4,35 @@
   "latestSavedDigest": "2026-12-08",
   "fresh": false,
   "coverage": {
-    "count": 4,
-    "sourceCount": 4,
+    "count": 5,
+    "sourceCount": 5,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": false
+    "healthy": true
   },
   "pending": 13,
   "items": [
+    {
+      "digestItemId": 1274,
+      "digestDate": "2026-12-08",
+      "title": "Meta cuts prices on its small Muse Ember model and drops the long-context premium",
+      "summary": "Meta released Muse Ember 1.1 on December 8, a small model aimed at the high-volume subtasks AI agents hand off, such as finding files, running tests and summarizing material. It is free on Meta's API and Muse Code through December 15. After that, Meta lists it at $0.07 per million input tokens and $0.35 per million output tokens, which it says is 30% below the previous version, with cached input at $0.002 per million and no extra charge for long prompts.",
+      "whyItMatters": "Lower cache-read prices reduce the recurring cost of reusing a codebase or document across many small-model calls. That gives multi-model agents more room to delegate bounded work, but routing, retries and checking results still determine whether lower token prices translate into lower total cost.",
+      "editorialNote": "Meta announcement. Vercel also confirms free gateway access through December 15.",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "source": "Meta",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Models",
+        "Agents"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-08-meta-cuts-prices-on-its-small-muse-ember-model-and-drops-the-long-context-premium"
+    },
     {
       "digestItemId": 1270,
       "digestDate": "2026-12-08",
@@ -10429,7 +10449,7 @@
     }
   ],
   "publicationStatus": "partial",
-  "notice": "2026-12-08 · Partial edition · 4 stories from 4 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-09T00:09:32.097Z",
-  "contentHash": "56fe034a70834bfb2ec2d9ad0479908b07cf8a0a793b7b23c6e40cfc6bf6cb23"
+  "notice": "2026-12-08 · 5 stories · More stories to follow",
+  "publishedAt": "2026-12-09T00:11:58.551Z",
+  "contentHash": "2489ee4a1a5809fe4baebd415bd583d92f0bde16703bb633e438691fa11dc6d8"
 }
