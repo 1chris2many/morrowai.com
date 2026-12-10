@@ -1,4 +1,4 @@
-// December9 source-reviewed Nvidia and CoreWeave updates; ten other briefs unchanged.
+// December10 independently reviewed evaluation-source additions; ten other briefs unchanged.
 export const briefs = [
   {
     "id": "chip-switching",
@@ -818,13 +818,13 @@ export const briefs = [
     "id": "evals",
     "label": "AI evaluations",
     "title": "More AI claims can be checked by outsiders, but only within their stated limits",
-    "reviewedAt": "2026-12-04",
+    "reviewedAt": "2026-12-10",
     "author": "Codex and Persephone",
     "accent": "mint",
     "teaser": "More AI claims can be checked by outsiders, from machine-checkable proofs to shared risk tests. The conditions of a claim, access to its evidence and models’ awareness of being tested shape what those checks establish.",
     "summary": "AI claims are easier to examine when labs publish the evidence behind them: machine-checkable proofs, evaluation code, outside critiques and deeper access for independent evaluators. This story follows what outsiders can establish from that evidence, and two limits. A checked result holds only under the conditions it states. OpenAI also reports that models’ awareness of being tested can make measured failures higher or lower than those seen in real use.",
-    "meaning": "A proof that independent checkers can verify reduces reliance on its author and can be reused without repeating the expensive search that found it. The judgment then moves to the fine print. Anthropic and Theorem proved that selected software tests cannot crash, but only for single-threaded programs with small inputs and fixed memory. Microsoft’s benchmarks test simulated diagnosis, which is different from treating patients. Openness pays off when outsiders can see those boundaries as clearly as the headline number. Late-2026 developments sharpen both points. METR’s November 5 assessment at Anthropic shows the access limit: the company held redaction rights and removed most of the evidence METR found most informative, so, as METR says, the public must rely on its judgment more than is ideal. Elsewhere, Levent Alpöge released a proposed Lean-formalized proof of the Riemann hypothesis, while Ravi Vakil reported AI-assisted objections to a separate proposal concerning the generalized Riemann hypothesis. Checking a formal statement and establishing that it proves the intended mathematical claim are distinct judgments. OpenAI reports rising evaluation awareness in successive models, which can bias measured failures in either direction; it also found relative model comparisons remained useful. Shared frameworks such as Nvidia’s Model Risk Bench make results more comparable, but comparable is not the same as predictive of deployment.",
-    "watch": "Watch for independent checks of these proofs, which materials are released, and whether stated conditions match real deployments. Watch whether evaluators report how often models recognize their tests, and whether results are checked against behavior in real use. METR says its November report was mediated, not the deeper, employee-like access Anthropic described on October 15; watch for findings from that arrangement, how much they redact, and for results from Microsoft’s planned hospital study.",
+    "meaning": "A proof that independent checkers can verify reduces reliance on its author and can be reused without repeating the expensive search that found it. The judgment then moves to the fine print. Anthropic and Theorem proved that selected software tests cannot crash, but only for single-threaded programs with small inputs and fixed memory. Microsoft’s benchmarks test simulated diagnosis, which is different from treating patients. Openness pays off when outsiders can see those boundaries as clearly as the headline number. Late-2026 developments sharpen both points. METR’s November 5 assessment at Anthropic shows the access limit: the company held redaction rights and removed most of the evidence METR found most informative, so, as METR says, the public must rely on its judgment more than is ideal. Elsewhere, Levent Alpöge released a proposed Lean-formalized proof of the Riemann hypothesis, while Ravi Vakil reported AI-assisted objections to a separate proposal concerning the generalized Riemann hypothesis. Checking a formal statement and establishing that it proves the intended mathematical claim are distinct judgments. OpenAI reports rising evaluation awareness in successive models, which can bias measured failures in either direction; it also found relative model comparisons remained useful. Shared frameworks such as Nvidia’s Model Risk Bench make results more comparable, but comparable is not the same as predictive of deployment.\n\nDecember added two views on what outsiders should be able to check. The UK AI Security Institute's draft practices ask developers to make safety claims precise enough to be proven false and to give independent experts access to the evidence, including for training runs and internal deployments. Anthropic and OpenAI, meanwhile, published internal training measurements. Anthropic argues that limiting pretraining loss alone would miss progress from reinforcement learning and recommends several measures and independent evaluators.",
+    "watch": "Watch for independent checks of these proofs, which materials are released, and whether stated conditions match real deployments. Watch whether evaluators report how often models recognize their tests, and whether results are checked against behavior in real use. METR says its November report was mediated, not the deeper, employee-like access Anthropic described on October 15; watch for findings from that arrangement, how much they redact, and for results from Microsoft’s planned hospital study. Watch whether any developer adopts AISI's practices or publishes the R&D-acceleration measures they describe, and whether evaluators gain access to internal models.",
     "visualTitle": "A checked result still has a boundary",
     "visual": [
       [
@@ -842,6 +842,26 @@ export const briefs = [
     ],
     "timelineIntro": "October brought checkable proofs, opened tests and an announcement of deeper evaluator access; November and December added a redacted outside assessment, a formalized proposal on a famous problem, shared risk tests and evidence that models notice evaluations.",
     "developments": [
+      {
+        "id": 1286,
+        "date": "2026-12-10",
+        "title": "UK AISI drafts practices for monitoring and risk documentation",
+        "source": "UK AI Security Institute",
+        "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+        "text": "AISI released three discussion drafts on internal monitoring, transparency about AI research acceleration and risk documentation before high-stakes activities. It asks developers to provide independently checkable evidence for precise safety claims; the drafts are not safety certification.",
+        "relation": "Extends the evidence-access question to training runs and internal deployments, before public release.",
+        "why": "Independent review depends on access to evidence held inside the developer."
+      },
+      {
+        "id": 1283,
+        "date": "2026-12-04",
+        "title": "Anthropic shares pretraining loss data and argues one metric can't set limits",
+        "source": "Anthropic",
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "text": "Jared Kaplan published Anthropic’s pretraining loss curve and argued that loss alone misses reinforcement-learning gains and could shift progress into what a cap does not measure. He recommends combining metrics with independent evaluators who can test internal models.",
+        "relation": "Shows that publishing a metric does not establish that it measures all relevant capability gains.",
+        "why": "A narrow limit can redirect progress toward abilities the measure misses."
+      },
       {
         "id": 1244,
         "date": "2026-12-03",

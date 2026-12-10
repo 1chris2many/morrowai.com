@@ -1,6 +1,8 @@
 import {readFileSync} from 'node:fs';
+export const dec10EvalsRevision=JSON.parse(readFileSync(new URL('./theme-dec10-evals-fixture.json',import.meta.url)));
+export function beforeDec10Evals(value){const c=value&&dec10EvalsRevision.changes[value.id];return c&&JSON.stringify(value)===JSON.stringify(c.after)?c.before:value;}
 export const dec9InfrastructureRevision=JSON.parse(readFileSync(new URL('./theme-dec9-infrastructure-fixture.json',import.meta.url)));
-export function beforeDec9Infrastructure(value){const c=value&&dec9InfrastructureRevision.changes[value.id];return c&&JSON.stringify(value)===JSON.stringify(c.after)?c.before:value;}
+export function beforeDec9Infrastructure(value){value=beforeDec10Evals(value);const c=value&&dec9InfrastructureRevision.changes[value.id];return c&&JSON.stringify(value)===JSON.stringify(c.after)?c.before:value;}
 export const dec8InfrastructureRevision=JSON.parse(readFileSync(new URL('./theme-dec8-infrastructure-fixture.json',import.meta.url)));
 export function beforeDec8Infrastructure(value){value=beforeDec9Infrastructure(value);const c=value&&dec8InfrastructureRevision.changes[value.id];return c&&JSON.stringify(value)===JSON.stringify(c.after)?c.before:value;}
 export const dec4RemainingRevision=JSON.parse(readFileSync(new URL('./theme-dec4-remaining-fixture.json',import.meta.url)));

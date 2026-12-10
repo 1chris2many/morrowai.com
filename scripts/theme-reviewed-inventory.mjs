@@ -161,3 +161,6 @@ reviewedIds.push(1280);
 
 // December9 CoreWeave closing source reviewed and incorporated.
 reviewedIds.push(1281);
+
+// December10 source review:1283/1286 incorporated into evals;1284 no infrastructure financing change. Safety1285 and Kimi remain pending owner choice.
+reviewedIds.push(1283,1284,1286);

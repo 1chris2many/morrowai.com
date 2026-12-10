@@ -58,13 +58,13 @@
       "sha256": "a59b00c76d090c0c16f8b26e2796cac1ec4a539b953648c63167277a869e33f7",
       "transcriptSha256": "2be0f4ec3c6db66673a1f5d0b65fb6554bfbaa4bb104b685ba27f773c0cd1287"
     },
-    "evals": {
-      "hash": "b660da7f90a5b53023316acd8af03d3577c4f237982e9ecae5836e936c9ecca7",
-      "src": "audio/briefs/evals-b660da7f90a5b530.m4a",
-      "duration": 563.688,
-      "bytes": 9562767,
-      "sha256": "337e7bd0fdafd2dd7eaacbd3d938a0433a897541ffc276152b05940e06917c52",
-      "transcriptSha256": "fe4b0e7dacafdc49bf2bd71e91b15e05e8b0dadb0a94e1ba4949f5f17eefbe07"
+    "ai-infrastructure": {
+      "hash": "1c3e57c005eca0cb532de01ec776a54f48e07d593038408a7b1e9d476373dee7",
+      "src": "audio/briefs/ai-infrastructure-1c3e57c005eca0cb.m4a",
+      "duration": 826.166,
+      "bytes": 14038826,
+      "sha256": "a418e79880d9bd7990e0e6eaba8efa57844c48c495ce7b4d7f1be0b8094e37c2",
+      "transcriptSha256": "cbd6820bec372aba1926929e338d8776a764f43fe216d62dddfcb3359b979c58"
     },
     "open-weights": {
       "hash": "292a574171910401f7bcd6e15f5691ccdd03c6011399aff8b1a4971fb294dce0",
@@ -82,13 +82,13 @@
       "sha256": "c790afe4ec7790959afee5cbb72c094db7d0e27a32b2a10df5fa186a75898e48",
       "transcriptSha256": "fc8de66c40e7f3e54fb7bc139e23dd011eb6135e3185e814cf4c0d34fcbd1c78"
     },
-    "ai-infrastructure": {
-      "hash": "1c3e57c005eca0cb532de01ec776a54f48e07d593038408a7b1e9d476373dee7",
-      "src": "audio/briefs/ai-infrastructure-1c3e57c005eca0cb.m4a",
-      "duration": 826.166,
-      "bytes": 14038826,
-      "sha256": "a418e79880d9bd7990e0e6eaba8efa57844c48c495ce7b4d7f1be0b8094e37c2",
-      "transcriptSha256": "cbd6820bec372aba1926929e338d8776a764f43fe216d62dddfcb3359b979c58"
+    "evals": {
+      "hash": "11ae46d09ab536a26666231cc02f3b71eac0e9e615eea1a4b42a5e2182b7a2da",
+      "src": "audio/briefs/evals-11ae46d09ab536a2.m4a",
+      "duration": 705.655,
+      "bytes": 11961793,
+      "sha256": "db6e68fc196917e8567101b20d5f91bcbf92a6f86c1268fa8228a28894215d4f",
+      "transcriptSha256": "cc3b9186bf3c581f0a52dc7b13990f59006a3a2785929d6a1efa426f2f5a0342"
     }
   }
 }
