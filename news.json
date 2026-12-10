@@ -4,15 +4,35 @@
   "latestSavedDigest": "2026-12-09",
   "fresh": false,
   "coverage": {
-    "count": 4,
-    "sourceCount": 4,
+    "count": 5,
+    "sourceCount": 5,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": false
+    "healthy": true
   },
   "pending": 14,
   "items": [
+    {
+      "digestItemId": 1281,
+      "digestDate": "2026-12-09",
+      "title": "CoreWeave closes its share offering, raising about $2.96 billion",
+      "summary": "CoreWeave said in a December 9 filing that its offering of 7 million shares and 43 million pre-funded warrants, each sold with a detachable warrant at a combined $60, closed that day, with net proceeds of about $2.96 billion after underwriting discounts and estimated expenses. The 50 million detachable warrants can be exercised at $95 a share until December 2031. The offering was one part of the financing package CoreWeave announced on December 7; the filing does not address the $4.3 billion delayed-draw loan or the expected customer prepayment of more than $1.5 billion.",
+      "whyItMatters": "The closing turns the equity portion of CoreWeave's backlog-funding plan into cash received. Completing the rest of the planned package would further support the company's claim that it covers parent-level capital for its existing backlog through 2027.",
+      "editorialNote": "CoreWeave Form 8-K; covers the equity offering only.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
+      "source": "CoreWeave SEC filing (Form 8-K)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Funding",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-09-coreweave-closes-its-share-offering-raising-about-2-96-billion"
+    },
     {
       "digestItemId": 1279,
       "digestDate": "2026-12-09",
@@ -10528,7 +10548,7 @@
     }
   ],
   "publicationStatus": "partial",
-  "notice": "2026-12-09 · Partial edition · 4 stories from 4 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-10T00:18:22.423Z",
-  "contentHash": "4ac71172d0de57bc857858ffddf8dcf3de6fcfd04edc8a165622dbe637fdc5b5"
+  "notice": "2026-12-09 · 5 stories · More stories to follow",
+  "publishedAt": "2026-12-10T00:30:04.211Z",
+  "contentHash": "81047b8ae5b3debf2bafed11b33dd7a46575f224283e2a96f268c81d698b65c5"
 }
