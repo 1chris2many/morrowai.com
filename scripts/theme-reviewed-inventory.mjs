@@ -158,3 +158,6 @@ reviewedIds.push(1261,1265,1270,1271);
 // December9: actual delayed Nvidia10-Q read and incorporated in infrastructure.
 // Exact card1280, owner4200; checkpoint-2026-12-09-1600/source-review.json.
 reviewedIds.push(1280);
+
+// December9 CoreWeave closing source reviewed and incorporated.
+reviewedIds.push(1281);

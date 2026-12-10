@@ -1,4 +1,4 @@
-// Prior source notes and anchors retained; December9 moves three older infrastructure milestones out of current narration.
+// Historical source notes preserved; December9 archive move reviewed against actual sources.
 export const sourceHistory = {
   "ai-market-leadership": {
     "reviewedAt": "2026-10-31",
@@ -235,7 +235,7 @@ export const sourceHistory = {
     ]
   },
   "ai-infrastructure": {
-    "reviewedAt": "2026-10-31",
+    "reviewedAt": "2026-12-09",
     "developments": [
       {
         "id": 1055,
@@ -361,6 +361,17 @@ export const sourceHistory = {
         "relation": "The reported receipt of convertible financing shows supplier risk already exists, before the later guarantee talks.",
         "why": "This is money a chip supplier has already lent, rather than financing that has only been proposed or promised.",
         "feedUrl": "https://fortune.com/2026/09/21/nscale-35-billion-ipo-nvidia-going-concern/"
+      },
+      {
+        "id": 1265,
+        "date": "2026-12-07",
+        "title": "CoreWeave assembles financing for its existing backlog",
+        "text": "CoreWeave priced $3 billion in shares and warrants and a $4.3 billion delayed-draw loan at SOFR plus 300 basis points. It expects more than $1.5 billion in additional customer prepayments and says the package covers parent-level capital for its existing backlog through 2027. The equity offering is expected to close December 9; the loan still needs definitive documents and completion.",
+        "source": "CoreWeave",
+        "url": "https://wf.coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
+        "relation": "A high-cost borrower’s answer to expensive unsecured debt.",
+        "why": "Completing the package would weaken the funding-delay case for this backlog.",
+        "feedUrl": "https://wf.coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027"
       }
     ]
   },
