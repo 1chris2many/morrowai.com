@@ -154,3 +154,7 @@ reviewedIds.push(1183,1104);
 
 // December8: source-reviewed financing developments1261/1265/1271 incorporated;1270 is siting transparency, no financing inference.
 reviewedIds.push(1261,1265,1270,1271);
+
+// December9: actual delayed Nvidia10-Q read and incorporated in infrastructure.
+// Exact card1280, owner4200; checkpoint-2026-12-09-1600/source-review.json.
+reviewedIds.push(1280);
