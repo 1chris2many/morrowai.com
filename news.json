@@ -1,18 +1,97 @@
 {
   "version": 1,
-  "digestDate": "2026-12-09",
+  "digestDate": "2026-12-10",
   "latestSavedDigest": "2026-12-10",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 4,
+    "sourceCount": 3,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
-  "pending": 18,
+  "pending": 14,
   "items": [
+    {
+      "digestItemId": 1283,
+      "digestDate": "2026-12-10",
+      "title": "Anthropic shares its pretraining loss data and argues loss alone can't set limits on AI progress",
+      "summary": "Anthropic chief science officer Jared Kaplan published the company’s pretraining loss curve on December 4, answering OpenAI chief scientist Jakub Pachocki’s proposal that labs adopt common limits based on loss and other measures. Kaplan supported shared measures for pacing AI progress but argued that loss alone misses gains from reinforcement learning, can be made to look worse without weakening a model, and if capped alone would push labs toward more reinforcement learning.",
+      "whyItMatters": "Two leading labs are publishing internal measurements to argue in public about how frontier progress could be paced. Kaplan’s point is that a limit on one number invites labs to move progress where the number can’t see, so he proposes several metrics and independent evaluators who can test internal models. The post proposes measures; it does not announce an implemented cap.",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Anthropic (published by Jared Kaplan, Co-founder and Chief Science Officer)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Models",
+        "Research"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-10-anthropic-publishes-its-ai-training-data-debates-openai-s-plan-for-capability-limits",
+      "editorialNote": "Anthropic research post by its chief science officer; the curves use different datasets and are not directly comparable between labs. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
+    },
+    {
+      "digestItemId": 1282,
+      "digestDate": "2026-12-10",
+      "title": "MI6 chief warns AI risks are 'potentially catastrophic' and urges leaders to act now",
+      "summary": "Blaise Metreweli, chief of Britain’s foreign intelligence service MI6, told the Doha Forum on December 5 that leaders should “act now” on AI. She warned of a coming period of complex cyber disruption and called the risks “potentially catastrophic.” She said MI6 is tracking possible uses of AI to help develop chemical or biological weapons, and that no single country can make the technology safe because a model released anywhere can create risks everywhere.",
+      "whyItMatters": "A serving Western intelligence chief is now saying publicly what US agencies signaled with their cryptography and intrusion warnings earlier that week: AI risk is a security problem that crosses borders. She did not set out specific measures in the remarks reported here.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai",
+      "source": "Al Jazeera (Al Jazeera Staff, AFP and AP)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-10-mi6-chief-warns-ai-poses-potentially-catastrophic-risks-calls-for-global-action",
+      "editorialNote": "Al Jazeera report of public remarks."
+    },
+    {
+      "digestItemId": 1285,
+      "digestDate": "2026-12-10",
+      "title": "OpenAI adds warnings, closed chats and 24-hour pauses for conversations fixated on violence",
+      "summary": "OpenAI said on December 9 it is gradually rolling out ChatGPT interventions, developed with violence-prevention group Moonshot, for conversations showing persistent, concerning interest in violence: in-chat warnings, ending a conversation, and, when concerning use continues across conversations, pausing the account for 24 hours. Parents with linked teen accounts may be notified. OpenAI estimates that about 60% of accounts that previously qualified for review by its safety experts would have received one of these interventions earlier, and that during the rollout accounts with the protections sent 43% fewer messages indicating a risk of harm to others.",
+      "whyItMatters": "This targets the space between an ordinary refusal and banning an account, where earlier signs of risk have often gone unaddressed. The 60% and 43% figures are OpenAI's own retrospective and rollout estimates, not independent results, and the interventions apply only to conversations OpenAI's systems flag.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "source": "OpenAI",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-10-openai-adds-in-chat-warnings-and-account-pauses-to-catch-signs-of-violence-earlier",
+      "editorialNote": "OpenAI announcement; effectiveness figures are the company's estimates."
+    },
+    {
+      "digestItemId": 1284,
+      "digestDate": "2026-12-10",
+      "title": "OpenAI estimates a typical ChatGPT query uses 0.33 watt-hours of electricity",
+      "summary": "OpenAI published estimates on December 9 of the electricity and water used to answer ChatGPT and Codex requests, based on real queries and data-center records from July 2026. A typical (median) query used 0.33 watt-hours of electricity and 0.002 milliliters of water at the data center. Separately, at US sites only, generating the electricity for a median query consumed 0.91 milliliters of water; OpenAI says these medians are calculated separately and should not be added. Averages are far higher, such as 2.9 watt-hours of electricity, because a small share of long, demanding jobs uses much more.",
+      "whyItMatters": "Local fights over data centers often turn on water and power, and estimates of per-query use have varied widely. These are OpenAI’s own figures for a sample of queries from one month. They exclude training, API traffic, building data centers and making chips, so they cannot measure a site’s total effect on a community. The gap between median and average shows heavy jobs drive much of the per-query footprint.",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "source": "OpenAI",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Research",
+        "AI costs"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-10-openai-details-how-much-water-and-electricity-a-chatgpt-query-actually-uses",
+      "editorialNote": "OpenAI's own estimate; not independently audited."
+    },
     {
       "digestItemId": 1281,
       "digestDate": "2026-12-09",
@@ -10547,8 +10626,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "delayed",
-  "notice": "2026-12-09 · 5 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-10T14:54:38.078Z",
-  "contentHash": "6e500936dc763261471c85e1391059243dfe80354eeff728450ea6ce9a8d5763"
+  "publicationStatus": "thin",
+  "notice": "2026-12-10 · Partial edition · 4 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-10T16:08:34.543Z",
+  "contentHash": "17518bf9f63bf05048b077660b285c8bc6bfd1a5939d84ade33c235b0d8d47ae"
 }
