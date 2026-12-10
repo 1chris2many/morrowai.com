@@ -1,6 +1,4 @@
-// Earlier source notes preserved verbatim from 4c3f649 before the reader rewrite.
-// feedUrl pins the reviewed news record; a separately checked source may differ (CDC 913).
-// History is rendered on the page only; it does not enter current analysis or narration.
+// Prior source notes and anchors retained; December9 moves three older infrastructure milestones out of current narration.
 export const sourceHistory = {
   "ai-market-leadership": {
     "reviewedAt": "2026-10-31",
@@ -329,6 +327,40 @@ export const sourceHistory = {
         "source": "NVIDIA",
         "url": "https://blogs.nvidia.com/blog/coreweave-agentic-ai-vera-rubin/",
         "feedUrl": "https://blogs.nvidia.com/blog/coreweave-agentic-ai-vera-rubin/"
+      },
+      {
+        "id": 1007,
+        "date": "2026-10-21",
+        "title": "An infrastructure lender describes rising finance costs",
+        "text": "At TechCrunch Disrupt, Blackstone’s Jas Khaira described higher interest rates and credit spreads for AI infrastructure borrowing. He argued that contracts with creditworthy customers make the risks different from a 2008-style crisis.",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/10/21/blackstones-jas-khaira-says-fears-over-ai-buildout-debt-are-overblown/",
+        "relation": "An infrastructure lender’s reported account adds observed funding pressure rather than treating all deterioration in borrowing terms as a future signal.",
+        "why": "A loan can remain likely to be repaid while its higher interest cost makes the underlying project less attractive.",
+        "feedUrl": "https://techcrunch.com/2026/10/21/blackstones-jas-khaira-says-fears-over-ai-buildout-debt-are-overblown/"
+      },
+      {
+        "id": 907,
+        "date": "2026-10-01",
+        "title": "Broadcom agrees to an Anthropic financing facility",
+        "text": "Reuters reports that Broadcom agreed to provide up to $42 billion for Anthropic infrastructure, with debt potentially convertible into equity. Anthropic says notes are not expected to be sold before its IPO. The facility is a commitment, not $42 billion already received.",
+        "source": "Reuters via CNBC",
+        "url": "https://www.cnbc.com/2026/10/01/broadcom-lending-anthropic-42-billion-chips-reuters.html",
+        "relation": "The agreement directly documents supplier financing while distinguishing an available facility from notes actually issued.",
+        "why": "A supplier willing to finance its customer links future sales to the customer’s ability to repay; funding status determines when that exposure begins.",
+        "primaryUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+        "feedUrl": "https://www.cnbc.com/2026/10/01/broadcom-lending-anthropic-42-billion-chips-reuters.html"
+      },
+      {
+        "id": 826,
+        "date": "2026-09-21",
+        "title": "Nvidia has already lent to Nscale",
+        "text": "Fortune reports that Nscale, an AI cloud company seeking a US listing, received $3.1 billion from Nvidia through unsecured convertible loan notes on September 15. Nscale’s first-half revenue was $140.6 million against roughly $1 billion in losses.",
+        "source": "Fortune",
+        "url": "https://fortune.com/2026/09/21/nscale-35-billion-ipo-nvidia-going-concern/",
+        "relation": "The reported receipt of convertible financing shows supplier risk already exists, before the later guarantee talks.",
+        "why": "This is money a chip supplier has already lent, rather than financing that has only been proposed or promised.",
+        "feedUrl": "https://fortune.com/2026/09/21/nscale-35-billion-ipo-nvidia-going-concern/"
       }
     ]
   },

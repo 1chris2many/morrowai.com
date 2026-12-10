@@ -1,4 +1,4 @@
-// December8 reviewed infrastructure update; other ten briefings unchanged.
+// December9 source-reviewed guarantee update; three earlier milestones retained in source history.
 export const briefs = [
   {
     "id": "chip-switching",
@@ -609,13 +609,13 @@ export const briefs = [
     "id": "ai-infrastructure",
     "label": "AI infrastructure",
     "title": "Financing can slow AI deliveries even when orders are strong",
-    "reviewedAt": "2026-12-08",
+    "reviewedAt": "2026-12-09",
     "author": "Codex and Persephone",
     "accent": "blue",
-    "teaser": "AI orders remain strong, but borrowing costs have risen faster for data-center builders than for large cloud companies. CoreWeave is combining equity, customer prepayments and secured borrowing to fund its existing backlog.",
+    "teaser": "AI orders remain strong, but borrowing costs have risen faster for data-center builders than for large cloud companies. Nvidia’s quarterly filing shows how guarantees supporting a customer’s site can also expose the chipmaker to a default.",
     "summary": "Dell reported $22.0 billion in quarterly AI server sales and a $132.3 billion backlog on November 24. Orders do not establish cash collection. A December Reuters analysis found median bond-spread increases of 118 basis points for data-center projects versus 18 for major cloud companies. CoreWeave says its planned financing package covers the parent-level capital for its existing backlog through 2027; the share offering and additional customer prepayment remain pending.",
-    "meaning": "Dell says it vets buyers' access to capital, land and power. Our inference is that harder funding can delay delivery even while demand remains. Supplier financing can transmit that risk back to equipment sellers. Longer bond maturities defer principal repayment, but interest costs and new funding needs remain.\n\nDecember's evidence separates borrowers. CoreWeave's proposed mix spreads the burden across shareholders through dilution, customers through prepayments and lenders with claims on hardware and contracts. If completed as expected, it would weaken the funding-delay case for that existing backlog; further growth may need more capital. Nevada's tax abatements instead lower projected project costs. They do not provide financing proceeds.",
-    "watch": "Watch whether CoreWeave's share offering closes on December 9, its additional prepayment arrives and its delayed-draw loan completes. Compare deliveries with its funding claim and guidance. Funding-related delays or cancellations would support the constraint; funded, on-time delivery would weaken it. Track the borrowing-cost gap and other builders' financing choices. Power, land and construction can also delay delivery.",
+    "meaning": "Dell says it vets buyers' access to capital, land and power. Our inference is that harder funding can delay delivery even while demand remains. Supplier financing can transmit that risk back to equipment sellers. Longer bond maturities defer principal repayment, but interest costs and new funding needs remain.\n\nDecember's evidence separates borrowers. CoreWeave's proposed mix spreads the burden across shareholders through dilution, customers through prepayments and lenders with claims on hardware and contracts. If completed as expected, it would weaken the funding-delay case for that existing backlog; further growth may need more capital. Nevada's tax abatements instead lower projected project costs. They do not provide financing proceeds.\n\nNvidia’s December 9 filing quantifies this link. Its maximum gross guarantee exposure was $118 billion at October 25, including $105 billion supporting SB Energy’s Ohio campus for an OpenAI affiliate. That campus will exclusively host Nvidia AI infrastructure, with limited exceptions. The SB Energy guarantees generally activate when financed construction phases are ready for service and leases begin; payment requires specified tenant defaults. Nvidia says it has made no guarantee payments. Our inference is that supplier support can help secure hardware demand while giving a customer default a direct route onto the equipment seller’s balance sheet. The exposure ceiling is not a forecast loss.",
+    "watch": "Watch whether CoreWeave's share offering closes on December 9, its additional prepayment arrives and its delayed-draw loan completes. Compare deliveries with its funding claim and guidance. Funding-related delays or cancellations would support the constraint; funded, on-time delivery would weaken it. Track the borrowing-cost gap and other builders' financing choices. Power, land and construction can also delay delivery. For Nvidia, watch whether SB Energy finances and completes its nine phases, whether Nvidia exercises its option to support about 3.8 additional gigawatts, and whether a covered default triggers a payment.",
     "visualTitle": "How financing conditions can reach a supplier’s order book",
     "visual": [
       [
@@ -639,6 +639,16 @@ export const briefs = [
       "sourceId": 1050
     },
     "developments": [
+      {
+        "id": 1280,
+        "date": "2026-12-09",
+        "title": "Nvidia files delayed report detailing data-center guarantees",
+        "text": "Nvidia reports $118 billion in maximum gross guarantee exposure at October 25, including $105 billion supporting SB Energy’s Ohio campus for an OpenAI affiliate. The SB Energy guarantees activate as contractual conditions are met and pay on specified tenant defaults; Nvidia says it has made no guarantee payments.",
+        "source": "Nvidia SEC filing (Form 10-Q)",
+        "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf",
+        "relation": "Quantifies the supplier-as-financier channel already described; filing date is not commitment date.",
+        "why": "Shows how a customer default could become a payment obligation for its equipment supplier."
+      },
       {
         "id": 1271,
         "date": "2026-12-07",
@@ -764,37 +774,6 @@ export const briefs = [
         "source": "Meta via PR Newswire; Reuters for LSEG estimates",
         "url": "https://www.prnewswire.com/news-releases/meta-reports-third-quarter-2026-results-302915964.html",
         "why": "A big buyer saying plainly that the payback is further away than the bills."
-      },
-      {
-        "id": 1007,
-        "date": "2026-10-21",
-        "title": "An infrastructure lender describes rising finance costs",
-        "text": "At TechCrunch Disrupt, Blackstone’s Jas Khaira described higher interest rates and credit spreads for AI infrastructure borrowing. He argued that contracts with creditworthy customers make the risks different from a 2008-style crisis.",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/10/21/blackstones-jas-khaira-says-fears-over-ai-buildout-debt-are-overblown/",
-        "relation": "An infrastructure lender’s reported account adds observed funding pressure rather than treating all deterioration in borrowing terms as a future signal.",
-        "why": "A loan can remain likely to be repaid while its higher interest cost makes the underlying project less attractive."
-      },
-      {
-        "id": 907,
-        "date": "2026-10-01",
-        "title": "Broadcom agrees to an Anthropic financing facility",
-        "text": "Reuters reports that Broadcom agreed to provide up to $42 billion for Anthropic infrastructure, with debt potentially convertible into equity. Anthropic says notes are not expected to be sold before its IPO. The facility is a commitment, not $42 billion already received.",
-        "source": "Reuters via CNBC",
-        "url": "https://www.cnbc.com/2026/10/01/broadcom-lending-anthropic-42-billion-chips-reuters.html",
-        "relation": "The agreement directly documents supplier financing while distinguishing an available facility from notes actually issued.",
-        "why": "A supplier willing to finance its customer links future sales to the customer’s ability to repay; funding status determines when that exposure begins.",
-        "primaryUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
-      },
-      {
-        "id": 826,
-        "date": "2026-09-21",
-        "title": "Nvidia has already lent to Nscale",
-        "text": "Fortune reports that Nscale, an AI cloud company seeking a US listing, received $3.1 billion from Nvidia through unsecured convertible loan notes on September 15. Nscale’s first-half revenue was $140.6 million against roughly $1 billion in losses.",
-        "source": "Fortune",
-        "url": "https://fortune.com/2026/09/21/nscale-35-billion-ipo-nvidia-going-concern/",
-        "relation": "The reported receipt of convertible financing shows supplier risk already exists, before the later guarantee talks.",
-        "why": "This is money a chip supplier has already lent, rather than financing that has only been proposed or promised."
       }
     ],
     "relatedSources": [

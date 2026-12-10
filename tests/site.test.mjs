@@ -5,6 +5,7 @@ import { readFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { chromium } from 'playwright';
 import { newsAnchor, selectNews, freshnessMessage } from '../js/news-model.js';
+import {sourceHistory} from '../scripts/theme-source-history.mjs';
 import { briefs } from '../scripts/theme-current.mjs';
 import { related } from '../scripts/theme-pages.mjs';
 import { lifecycle, asOf } from '../scripts/theme-lifecycle.mjs';
@@ -71,7 +72,7 @@ for (const width of [320,390,768,820,1440]) {
    assert.equal(new URL(p.url()).hash,'#'+theme);
    assert.equal(await p.locator('.briefing').count(),briefs.length);
    assert.equal(await p.locator('.brief-columns .brief-timeline li').count(),briefs.reduce((n,b)=>n+b.developments.length,0));
-   assert.equal(await p.locator('.brief-source-history .brief-timeline li').count(),47);
+   assert.equal(await p.locator('.brief-source-history .brief-timeline li').count(),Object.values(sourceHistory).reduce((n,b)=>n+b.developments.length,0));
    assert.equal(await p.locator('.brief-map li').count(),briefs.reduce((n,b)=>n+b.visual.length,0));
    await p.locator('#'+theme+' .brief-related:not(.brief-source-history) summary').click();
    const themeItems=related(feed,theme),allTagged=themeItems.every(i=>i.themes?.some(t=>t.id===theme));

@@ -83,12 +83,12 @@
       "transcriptSha256": "fc8de66c40e7f3e54fb7bc139e23dd011eb6135e3185e814cf4c0d34fcbd1c78"
     },
     "ai-infrastructure": {
-      "hash": "419427bce28a26aa8183b46217b9fce9decb452a05b1046feaa197a7491f3268",
-      "src": "audio/briefs/ai-infrastructure-419427bce28a26aa.m4a",
-      "duration": 844.278,
-      "bytes": 14333486,
-      "sha256": "d509493e202d1f755925ff364a7414455699c22174939fc8d519b0a4c1f8dcd9",
-      "transcriptSha256": "1db2250cdd7a008df4f7b059293750b453c5dfdb83d59e2b6ab435e7194a1782"
+      "hash": "5e15ea1f259f28738eda3bab1fbda14680d289bba20081ee929071315a7fda44",
+      "src": "audio/briefs/ai-infrastructure-5e15ea1f259f2873.m4a",
+      "duration": 850.037,
+      "bytes": 14433379,
+      "sha256": "9be280124a9ff765327e939f93c3513bf5af2acec51c7e291bd95b753c1dc4f7",
+      "transcriptSha256": "f12e3a78a8d3dc80a90518d8f220fa84ee31f9ea912ceaed53893d8334c068ed"
     }
   }
 }

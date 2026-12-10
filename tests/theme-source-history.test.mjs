@@ -13,10 +13,14 @@ const escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;'
 const render=history=>renderThemes(home,feed,{audioManifest:{},history});
 const records=Object.entries(sourceHistory).flatMap(([theme,b])=>b.developments.map(d=>({theme,...d})));
 
+const december9History=JSON.parse(readFileSync(new URL('./theme-history-dec9.json',import.meta.url)));
+const isDecember9Addition=(theme,d)=>theme==='ai-infrastructure'&&december9History.some(x=>x.id===d.id);
+
 test('all 47 earlier developments preserve the exact 4c3f649 source notes',()=>{
-  assert.equal(records.length,47);
+  assert.equal(records.filter(d=>!isDecember9Addition(d.theme,d)).length,47);
+  assert.deepEqual(sourceHistory['ai-infrastructure'].developments.filter(d=>isDecember9Addition('ai-infrastructure',d)),december9History);
   const bindingCorrections=JSON.parse(readFileSync(new URL('./theme-source-binding-audit.json',import.meta.url)));
-  const original=Object.fromEntries(Object.entries(sourceHistory).map(([id,b])=>[id,b.developments.map(({feedUrl,...d})=>{
+  const original=Object.fromEntries(Object.entries(sourceHistory).map(([id,b])=>[id,b.developments.filter(d=>!isDecember9Addition(id,d)).map(({feedUrl,...d})=>{
     const correction=bindingCorrections[d.id];
     if(correction){for(const key of ['source','url'])assert.equal(d[key],correction.after[key]);assert.equal(feedUrl,correction.after.feedUrl);return {...d,source:correction.before.source,url:correction.before.url};}
     return d;
@@ -45,7 +49,7 @@ test('folded history keeps every earlier fragment and full source link without d
     if(d.relation)assert.ok(!item.includes(escape(d.relation)),anchor+':internal relation');
   }
   const timelineItems=(html.match(/<li id="[^"]+-source-\d+"/g)||[]).length;
-  assert.equal(timelineItems,47+briefs.reduce((n,b)=>n+b.developments.length,0));
+  assert.equal(timelineItems,records.length+briefs.reduce((n,b)=>n+b.developments.length,0));
 });
 
 test('earlier cross-theme source relations remain discoverable in related coverage',()=>{

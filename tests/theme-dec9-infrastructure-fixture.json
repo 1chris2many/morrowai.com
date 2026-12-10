@@ -1,0 +1,446 @@
+{
+  "source": "Reviewed December9 Nvidia filing integration; before snapshot from published857e1b2; source1280; owner4200 and Codex final review.",
+  "changes": {
+    "ai-infrastructure": {
+      "before": {
+        "id": "ai-infrastructure",
+        "label": "AI infrastructure",
+        "title": "Financing can slow AI deliveries even when orders are strong",
+        "reviewedAt": "2026-12-08",
+        "author": "Codex and Persephone",
+        "accent": "blue",
+        "teaser": "AI orders remain strong, but borrowing costs have risen faster for data-center builders than for large cloud companies. CoreWeave is combining equity, customer prepayments and secured borrowing to fund its existing backlog.",
+        "summary": "Dell reported $22.0 billion in quarterly AI server sales and a $132.3 billion backlog on November 24. Orders do not establish cash collection. A December Reuters analysis found median bond-spread increases of 118 basis points for data-center projects versus 18 for major cloud companies. CoreWeave says its planned financing package covers the parent-level capital for its existing backlog through 2027; the share offering and additional customer prepayment remain pending.",
+        "meaning": "Dell says it vets buyers' access to capital, land and power. Our inference is that harder funding can delay delivery even while demand remains. Supplier financing can transmit that risk back to equipment sellers. Longer bond maturities defer principal repayment, but interest costs and new funding needs remain.\n\nDecember's evidence separates borrowers. CoreWeave's proposed mix spreads the burden across shareholders through dilution, customers through prepayments and lenders with claims on hardware and contracts. If completed as expected, it would weaken the funding-delay case for that existing backlog; further growth may need more capital. Nevada's tax abatements instead lower projected project costs. They do not provide financing proceeds.",
+        "watch": "Watch whether CoreWeave's share offering closes on December 9, its additional prepayment arrives and its delayed-draw loan completes. Compare deliveries with its funding claim and guidance. Funding-related delays or cancellations would support the constraint; funded, on-time delivery would weaken it. Track the borrowing-cost gap and other builders' financing choices. Power, land and construction can also delay delivery.",
+        "visualTitle": "How financing conditions can reach a supplier’s order book",
+        "visual": [
+          [
+            "Orders and sales",
+            "Suppliers record AI server sales and a backlog of unfulfilled orders"
+          ],
+          [
+            "Buyers fund delivery",
+            "Buyers pay with operating cash, bonds, credit, stock or supplier financing"
+          ],
+          [
+            "Terms tighten",
+            "If funding gets harder, deliveries can slip, even while demand stays"
+          ]
+        ],
+        "timelineIntro": "The timeline follows AI demand and funding. December adds diverging borrowing costs, a proposed financing package and tax relief. Expected proceeds remain distinct from cash received.",
+        "metric": {
+          "value": "$220B",
+          "label": "Amazon’s expected 2026 cash capital spending",
+          "context": "Company forecast reaffirmed October 29. This is full-year capital spending, not realized AI revenue or a separately measured AI budget.",
+          "sourceId": 1050
+        },
+        "developments": [
+          {
+            "id": 1271,
+            "date": "2026-12-07",
+            "title": "Nevada directs most of a tax-break round to data centers",
+            "text": "Nevada approved $141.1 million in tax abatements for eight companies; four data-center projects, including two from Microsoft, account for about 97% of the total and a projected 228 of 1,026 jobs.",
+            "source": "Nevada Governor’s Office of Economic Development",
+            "url": "https://goed.nv.gov/newsroom/eight-abated-companies-to-invest-2-4-billion-and-generate-522-million-in-new-tax-revenue-in-nevada/",
+            "relation": "Public subsidy lowers projected project costs; it is not a financing inflow.",
+            "why": "Approved tax relief reduces projected costs for these Nevada projects."
+          },
+          {
+            "id": 1265,
+            "date": "2026-12-07",
+            "title": "CoreWeave assembles financing for its existing backlog",
+            "text": "CoreWeave priced $3 billion in shares and warrants and a $4.3 billion delayed-draw loan at SOFR plus 300 basis points. It expects more than $1.5 billion in additional customer prepayments and says the package covers parent-level capital for its existing backlog through 2027. The equity offering is expected to close December 9; the loan still needs definitive documents and completion.",
+            "source": "CoreWeave",
+            "url": "https://wf.coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
+            "relation": "A high-cost borrower’s answer to expensive unsecured debt.",
+            "why": "Completing the package would weaken the funding-delay case for this backlog."
+          },
+          {
+            "id": 1261,
+            "date": "2026-12-02",
+            "title": "Bond investors split AI borrowers by who carries the risk",
+            "text": "A Reuters analysis of LSEG data on 110 bonds found data-center project spreads widened a median 118 basis points over three months, against 18 for major cloud companies and 30 for chipmakers; four unsecured CoreWeave bonds widened a median 557, to yields near 17.5%.",
+            "source": "Reuters (via KFGO)",
+            "url": "https://kfgo.com/2026/12/01/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth/",
+            "relation": "Financing conditions differ sharply by borrower type.",
+            "why": "Puts numbers on which part of the buildout is paying more to borrow."
+          },
+          {
+            "id": 1211,
+            "date": "2026-11-27",
+            "title": "Taiwan raises its growth forecast on AI demand",
+            "text": "Taiwan's statistics agency forecasts 13.28% GDP growth for 2026, up from 11.05% in August, the fastest since 1978, and 6.51% for 2027.",
+            "source": "Focus Taiwan (CNA); DGBAS",
+            "url": "https://focustaiwan.tw/business/202611270017",
+            "relation": "DGBAS expects AI-equipment demand to support faster growth. This forecast describes expected economic effects, not measured annual output or buyers’ returns.",
+            "why": "The forecast ties stronger economic growth to demand for AI equipment; it does not measure buyers’ returns."
+          },
+          {
+            "id": 1214,
+            "date": "2026-11-26",
+            "title": "Bank of England flags AI financing interconnections",
+            "text": "The Bank of England's Financial Stability Report says AI-infrastructure borrowing is almost double its 2025 level, that hyperscaler bond issuance should exceed $305 billion in 2026, and that financing is increasingly complex, circular and opaque. It also notes issuance has slowed from the first half.",
+            "source": "Bank of England",
+            "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+            "relation": "The Bank describes how AI borrowing links bond, credit and equity markets, so a shortfall in one place can reach lenders and investors elsewhere.",
+            "why": "Rising borrowing for the buildout makes financing terms part of how quickly orders turn into deliveries."
+          },
+          {
+            "id": 1203,
+            "date": "2026-11-23",
+            "title": "Meta pauses new Class C shares and its stock-sale program",
+            "text": "Meta said in a November 23 filing, reporting a November 18 event, that it will not issue Class C shares while shareholder litigation over its recapitalization proceeds, with trial set for April 2027, and that its previously announced at-the-market stock program will not launch until Class C shares begin trading. The filing gives no program size.",
+            "source": "Meta (SEC Form 8-K)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
+            "relation": "A planned equity route is now delayed by litigation, so one source of outside funding depends on a court timetable.",
+            "why": "Planned financing is not money received; this shows how a planned route can be postponed. Whether this is the same plan as the $97.5 billion reported on October 30 is not established."
+          },
+          {
+            "id": 1061,
+            "date": "2026-10-30",
+            "title": "Earnings show demand and cash moving apart",
+            "text": "TechCrunch compares negative cash flow at some big buyers with Microsoft’s positive result. Their reporting periods differ, so the figures are not directly comparable.",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/10/30/cracks-are-emerging-in-the-ai-spending-boom/",
+            "relation": "The current earnings comparison connects supplier receipts with the different cash positions of operators funding the buildout.",
+            "why": "Pulls the earnings into one picture: demand is strong while cash is uneven."
+          },
+          {
+            "id": 1065,
+            "date": "2026-10-30",
+            "title": "S&P warns on Meta’s credit outlook",
+            "text": "S&P moved Meta’s outlook to negative, citing spending and cash flow. Reuters reports plans to raise $97.5 billion through stock financing, which is planned funding, not money received. Meta disputes S&P’s view of how it will profit from AI.",
+            "source": "Reuters via CNA",
+            "url": "https://www.channelnewsasia.com/business/sp-global-revises-metas-outlook-negative-ai-spending-cash-flow-worries-6508631",
+            "relation": "The credit outlook and planned equity financing show how the cash gap can affect funding decisions despite growing operating revenue.",
+            "why": "A credit assessor is flagging the cash gap even at a company with growing revenue; an outlook change alone does not show higher borrowing costs."
+          },
+          {
+            "id": 1050,
+            "date": "2026-10-29",
+            "title": "Amazon keeps its $220 billion plan as cash flow turns negative",
+            "text": "AWS, its cloud business, grew revenue 39%. Amazon kept its $220 billion spending forecast for the year and reported negative $42.4 billion free cash flow over the past twelve months.",
+            "source": "Amazon; Axios for S&P Capital IQ estimates",
+            "url": "https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+            "why": "Fast revenue growth and a large cash gap sit in the same company."
+          },
+          {
+            "id": 1066,
+            "date": "2026-10-29",
+            "title": "Nvidia reportedly discusses backing borrowing for an Anthropic data center",
+            "text": "Reuters, citing The Information, reports proposed Nvidia credit guarantees for a West Virginia facility that Nscale, an AI cloud company, is building for Anthropic. The deal is unsigned and its terms could change.",
+            "source": "Reuters via CNA, citing The Information",
+            "url": "https://www.channelnewsasia.com/business/nvidia-in-talks-give-credit-support-nscales-deal-anthropic-information-reports-6505526",
+            "relation": "The proposed supplier guarantee adds a direct channel through which a buyer’s financing risk can return to its equipment supplier.",
+            "why": "Nvidia has already lent to Nscale. A guarantee would add exposure to another lender’s loan, if the proposal becomes a signed deal."
+          },
+          {
+            "id": 1049,
+            "date": "2026-10-28",
+            "title": "Alphabet sells shares as spending outruns cash",
+            "text": "Its cloud revenue doubled, yet quarterly free cash flow was negative $9.1 billion, and Alphabet raised $12.4 billion by selling common shares.",
+            "source": "Alphabet; AP for FactSet estimates",
+            "url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Oct/28/attachments/2026q3-alphabet-earnings-release.pdf",
+            "why": "Strong AI demand and a need for outside money can arrive together."
+          },
+          {
+            "id": 1057,
+            "date": "2026-10-28",
+            "title": "Microsoft keeps its cash flow positive",
+            "text": "Microsoft reported $18.6 billion in quarterly free cash flow. Some third-party capacity arrived late, which contributed to its forecast of about $170 billion in calendar-year spending.",
+            "source": "Microsoft",
+            "url": "https://www.microsoft.com/en-us/Investor/events/fy-2027/earnings-fy-2027-q1",
+            "why": "The counterexample: heavy spending does not create a cash gap everywhere."
+          },
+          {
+            "id": 1051,
+            "date": "2026-10-21",
+            "title": "Meta says frontier AI will take longer to pay off",
+            "text": "Meta reported negative $2.12 billion in quarterly free cash flow, raised the floor of its annual capital-spending forecast and said its frontier-model investments will take longer to generate returns than spending on its core business.",
+            "source": "Meta via PR Newswire; Reuters for LSEG estimates",
+            "url": "https://www.prnewswire.com/news-releases/meta-reports-third-quarter-2026-results-302915964.html",
+            "why": "A big buyer saying plainly that the payback is further away than the bills."
+          },
+          {
+            "id": 1007,
+            "date": "2026-10-21",
+            "title": "An infrastructure lender describes rising finance costs",
+            "text": "At TechCrunch Disrupt, Blackstone’s Jas Khaira described higher interest rates and credit spreads for AI infrastructure borrowing. He argued that contracts with creditworthy customers make the risks different from a 2008-style crisis.",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/10/21/blackstones-jas-khaira-says-fears-over-ai-buildout-debt-are-overblown/",
+            "relation": "An infrastructure lender’s reported account adds observed funding pressure rather than treating all deterioration in borrowing terms as a future signal.",
+            "why": "A loan can remain likely to be repaid while its higher interest cost makes the underlying project less attractive."
+          },
+          {
+            "id": 907,
+            "date": "2026-10-01",
+            "title": "Broadcom agrees to an Anthropic financing facility",
+            "text": "Reuters reports that Broadcom agreed to provide up to $42 billion for Anthropic infrastructure, with debt potentially convertible into equity. Anthropic says notes are not expected to be sold before its IPO. The facility is a commitment, not $42 billion already received.",
+            "source": "Reuters via CNBC",
+            "url": "https://www.cnbc.com/2026/10/01/broadcom-lending-anthropic-42-billion-chips-reuters.html",
+            "relation": "The agreement directly documents supplier financing while distinguishing an available facility from notes actually issued.",
+            "why": "A supplier willing to finance its customer links future sales to the customer’s ability to repay; funding status determines when that exposure begins.",
+            "primaryUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+          },
+          {
+            "id": 826,
+            "date": "2026-09-21",
+            "title": "Nvidia has already lent to Nscale",
+            "text": "Fortune reports that Nscale, an AI cloud company seeking a US listing, received $3.1 billion from Nvidia through unsecured convertible loan notes on September 15. Nscale’s first-half revenue was $140.6 million against roughly $1 billion in losses.",
+            "source": "Fortune",
+            "url": "https://fortune.com/2026/09/21/nscale-35-billion-ipo-nvidia-going-concern/",
+            "relation": "The reported receipt of convertible financing shows supplier risk already exists, before the later guarantee talks.",
+            "why": "This is money a chip supplier has already lent, rather than financing that has only been proposed or promised."
+          }
+        ],
+        "relatedSources": [
+          {
+            "id": 1086,
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1024862/google-search-ai-overviews-alphabet-earnings-q3",
+            "relation": "The Search monetization analysis supports the owner-adopted explanation of uncertain returns on infrastructure spending; the underlying results remain dated October 28.",
+            "label": "Google's faster query growth exposes AI Search's monetization gap"
+          },
+          {
+            "id": 1202,
+            "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+            "relation": "Source for the owner-adopted November28 financing explanation; original source event date retained.",
+            "label": "Dell's revenue doubles to $54.9 billion and its AI server backlog reaches $132.3 billion"
+          },
+          {
+            "id": 1188,
+            "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm",
+            "relation": "Source for the owner-adopted November28 financing explanation; original source event date retained.",
+            "label": "Alphabet closes a €6 billion bond sale with maturities out to 2045"
+          },
+          {
+            "id": 1189,
+            "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm",
+            "relation": "Source for the owner-adopted November28 financing explanation; original source event date retained.",
+            "label": "Microsoft issues $25 billion of bonds in ten tranches out to 2066"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526447343/d125079d424b2.htm",
+            "relation": "Alphabet prospectus: general corporate purposes and maturity details, verified November28 overnight.",
+            "label": "Alphabet euro bond prospectus supplement"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526442618/d150456d424b2.htm",
+            "relation": "Microsoft prospectus: general corporate purposes and maturity details, verified November28 overnight.",
+            "label": "Microsoft bond prospectus supplement"
+          }
+        ],
+        "disclosure": "This brief includes editorial contributions produced with Anthropic’s Claude models; Anthropic appears in the Broadcom facility and Nscale guarantee entries."
+      },
+      "after": {
+        "id": "ai-infrastructure",
+        "label": "AI infrastructure",
+        "title": "Financing can slow AI deliveries even when orders are strong",
+        "reviewedAt": "2026-12-09",
+        "author": "Codex and Persephone",
+        "accent": "blue",
+        "teaser": "AI orders remain strong, but borrowing costs have risen faster for data-center builders than for large cloud companies. Nvidia’s quarterly filing shows how guarantees supporting a customer’s site can also expose the chipmaker to a default.",
+        "summary": "Dell reported $22.0 billion in quarterly AI server sales and a $132.3 billion backlog on November 24. Orders do not establish cash collection. A December Reuters analysis found median bond-spread increases of 118 basis points for data-center projects versus 18 for major cloud companies. CoreWeave says its planned financing package covers the parent-level capital for its existing backlog through 2027; the share offering and additional customer prepayment remain pending.",
+        "meaning": "Dell says it vets buyers' access to capital, land and power. Our inference is that harder funding can delay delivery even while demand remains. Supplier financing can transmit that risk back to equipment sellers. Longer bond maturities defer principal repayment, but interest costs and new funding needs remain.\n\nDecember's evidence separates borrowers. CoreWeave's proposed mix spreads the burden across shareholders through dilution, customers through prepayments and lenders with claims on hardware and contracts. If completed as expected, it would weaken the funding-delay case for that existing backlog; further growth may need more capital. Nevada's tax abatements instead lower projected project costs. They do not provide financing proceeds.\n\nNvidia’s December 9 filing quantifies this link. Its maximum gross guarantee exposure was $118 billion at October 25, including $105 billion supporting SB Energy’s Ohio campus for an OpenAI affiliate. That campus will exclusively host Nvidia AI infrastructure, with limited exceptions. The SB Energy guarantees generally activate when financed construction phases are ready for service and leases begin; payment requires specified tenant defaults. Nvidia says it has made no guarantee payments. Our inference is that supplier support can help secure hardware demand while giving a customer default a direct route onto the equipment seller’s balance sheet. The exposure ceiling is not a forecast loss.",
+        "watch": "Watch whether CoreWeave's share offering closes on December 9, its additional prepayment arrives and its delayed-draw loan completes. Compare deliveries with its funding claim and guidance. Funding-related delays or cancellations would support the constraint; funded, on-time delivery would weaken it. Track the borrowing-cost gap and other builders' financing choices. Power, land and construction can also delay delivery. For Nvidia, watch whether SB Energy finances and completes its nine phases, whether Nvidia exercises its option to support about 3.8 additional gigawatts, and whether a covered default triggers a payment.",
+        "visualTitle": "How financing conditions can reach a supplier’s order book",
+        "visual": [
+          [
+            "Orders and sales",
+            "Suppliers record AI server sales and a backlog of unfulfilled orders"
+          ],
+          [
+            "Buyers fund delivery",
+            "Buyers pay with operating cash, bonds, credit, stock or supplier financing"
+          ],
+          [
+            "Terms tighten",
+            "If funding gets harder, deliveries can slip, even while demand stays"
+          ]
+        ],
+        "timelineIntro": "The timeline follows AI demand and funding. December adds diverging borrowing costs, a proposed financing package and tax relief. Expected proceeds remain distinct from cash received.",
+        "metric": {
+          "value": "$220B",
+          "label": "Amazon’s expected 2026 cash capital spending",
+          "context": "Company forecast reaffirmed October 29. This is full-year capital spending, not realized AI revenue or a separately measured AI budget.",
+          "sourceId": 1050
+        },
+        "developments": [
+          {
+            "id": 1280,
+            "date": "2026-12-09",
+            "title": "Nvidia files delayed report detailing data-center guarantees",
+            "text": "Nvidia reports $118 billion in maximum gross guarantee exposure at October 25, including $105 billion supporting SB Energy’s Ohio campus for an OpenAI affiliate. The SB Energy guarantees activate as contractual conditions are met and pay on specified tenant defaults; Nvidia says it has made no guarantee payments.",
+            "source": "Nvidia SEC filing (Form 10-Q)",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf",
+            "relation": "Quantifies the supplier-as-financier channel already described; filing date is not commitment date.",
+            "why": "Shows how a customer default could become a payment obligation for its equipment supplier."
+          },
+          {
+            "id": 1271,
+            "date": "2026-12-07",
+            "title": "Nevada directs most of a tax-break round to data centers",
+            "text": "Nevada approved $141.1 million in tax abatements for eight companies; four data-center projects, including two from Microsoft, account for about 97% of the total and a projected 228 of 1,026 jobs.",
+            "source": "Nevada Governor’s Office of Economic Development",
+            "url": "https://goed.nv.gov/newsroom/eight-abated-companies-to-invest-2-4-billion-and-generate-522-million-in-new-tax-revenue-in-nevada/",
+            "relation": "Public subsidy lowers projected project costs; it is not a financing inflow.",
+            "why": "Approved tax relief reduces projected costs for these Nevada projects."
+          },
+          {
+            "id": 1265,
+            "date": "2026-12-07",
+            "title": "CoreWeave assembles financing for its existing backlog",
+            "text": "CoreWeave priced $3 billion in shares and warrants and a $4.3 billion delayed-draw loan at SOFR plus 300 basis points. It expects more than $1.5 billion in additional customer prepayments and says the package covers parent-level capital for its existing backlog through 2027. The equity offering is expected to close December 9; the loan still needs definitive documents and completion.",
+            "source": "CoreWeave",
+            "url": "https://wf.coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
+            "relation": "A high-cost borrower’s answer to expensive unsecured debt.",
+            "why": "Completing the package would weaken the funding-delay case for this backlog."
+          },
+          {
+            "id": 1261,
+            "date": "2026-12-02",
+            "title": "Bond investors split AI borrowers by who carries the risk",
+            "text": "A Reuters analysis of LSEG data on 110 bonds found data-center project spreads widened a median 118 basis points over three months, against 18 for major cloud companies and 30 for chipmakers; four unsecured CoreWeave bonds widened a median 557, to yields near 17.5%.",
+            "source": "Reuters (via KFGO)",
+            "url": "https://kfgo.com/2026/12/01/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth/",
+            "relation": "Financing conditions differ sharply by borrower type.",
+            "why": "Puts numbers on which part of the buildout is paying more to borrow."
+          },
+          {
+            "id": 1211,
+            "date": "2026-11-27",
+            "title": "Taiwan raises its growth forecast on AI demand",
+            "text": "Taiwan's statistics agency forecasts 13.28% GDP growth for 2026, up from 11.05% in August, the fastest since 1978, and 6.51% for 2027.",
+            "source": "Focus Taiwan (CNA); DGBAS",
+            "url": "https://focustaiwan.tw/business/202611270017",
+            "relation": "DGBAS expects AI-equipment demand to support faster growth. This forecast describes expected economic effects, not measured annual output or buyers’ returns.",
+            "why": "The forecast ties stronger economic growth to demand for AI equipment; it does not measure buyers’ returns."
+          },
+          {
+            "id": 1214,
+            "date": "2026-11-26",
+            "title": "Bank of England flags AI financing interconnections",
+            "text": "The Bank of England's Financial Stability Report says AI-infrastructure borrowing is almost double its 2025 level, that hyperscaler bond issuance should exceed $305 billion in 2026, and that financing is increasingly complex, circular and opaque. It also notes issuance has slowed from the first half.",
+            "source": "Bank of England",
+            "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+            "relation": "The Bank describes how AI borrowing links bond, credit and equity markets, so a shortfall in one place can reach lenders and investors elsewhere.",
+            "why": "Rising borrowing for the buildout makes financing terms part of how quickly orders turn into deliveries."
+          },
+          {
+            "id": 1203,
+            "date": "2026-11-23",
+            "title": "Meta pauses new Class C shares and its stock-sale program",
+            "text": "Meta said in a November 23 filing, reporting a November 18 event, that it will not issue Class C shares while shareholder litigation over its recapitalization proceeds, with trial set for April 2027, and that its previously announced at-the-market stock program will not launch until Class C shares begin trading. The filing gives no program size.",
+            "source": "Meta (SEC Form 8-K)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
+            "relation": "A planned equity route is now delayed by litigation, so one source of outside funding depends on a court timetable.",
+            "why": "Planned financing is not money received; this shows how a planned route can be postponed. Whether this is the same plan as the $97.5 billion reported on October 30 is not established."
+          },
+          {
+            "id": 1061,
+            "date": "2026-10-30",
+            "title": "Earnings show demand and cash moving apart",
+            "text": "TechCrunch compares negative cash flow at some big buyers with Microsoft’s positive result. Their reporting periods differ, so the figures are not directly comparable.",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/10/30/cracks-are-emerging-in-the-ai-spending-boom/",
+            "relation": "The current earnings comparison connects supplier receipts with the different cash positions of operators funding the buildout.",
+            "why": "Pulls the earnings into one picture: demand is strong while cash is uneven."
+          },
+          {
+            "id": 1065,
+            "date": "2026-10-30",
+            "title": "S&P warns on Meta’s credit outlook",
+            "text": "S&P moved Meta’s outlook to negative, citing spending and cash flow. Reuters reports plans to raise $97.5 billion through stock financing, which is planned funding, not money received. Meta disputes S&P’s view of how it will profit from AI.",
+            "source": "Reuters via CNA",
+            "url": "https://www.channelnewsasia.com/business/sp-global-revises-metas-outlook-negative-ai-spending-cash-flow-worries-6508631",
+            "relation": "The credit outlook and planned equity financing show how the cash gap can affect funding decisions despite growing operating revenue.",
+            "why": "A credit assessor is flagging the cash gap even at a company with growing revenue; an outlook change alone does not show higher borrowing costs."
+          },
+          {
+            "id": 1050,
+            "date": "2026-10-29",
+            "title": "Amazon keeps its $220 billion plan as cash flow turns negative",
+            "text": "AWS, its cloud business, grew revenue 39%. Amazon kept its $220 billion spending forecast for the year and reported negative $42.4 billion free cash flow over the past twelve months.",
+            "source": "Amazon; Axios for S&P Capital IQ estimates",
+            "url": "https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+            "why": "Fast revenue growth and a large cash gap sit in the same company."
+          },
+          {
+            "id": 1066,
+            "date": "2026-10-29",
+            "title": "Nvidia reportedly discusses backing borrowing for an Anthropic data center",
+            "text": "Reuters, citing The Information, reports proposed Nvidia credit guarantees for a West Virginia facility that Nscale, an AI cloud company, is building for Anthropic. The deal is unsigned and its terms could change.",
+            "source": "Reuters via CNA, citing The Information",
+            "url": "https://www.channelnewsasia.com/business/nvidia-in-talks-give-credit-support-nscales-deal-anthropic-information-reports-6505526",
+            "relation": "The proposed supplier guarantee adds a direct channel through which a buyer’s financing risk can return to its equipment supplier.",
+            "why": "Nvidia has already lent to Nscale. A guarantee would add exposure to another lender’s loan, if the proposal becomes a signed deal."
+          },
+          {
+            "id": 1049,
+            "date": "2026-10-28",
+            "title": "Alphabet sells shares as spending outruns cash",
+            "text": "Its cloud revenue doubled, yet quarterly free cash flow was negative $9.1 billion, and Alphabet raised $12.4 billion by selling common shares.",
+            "source": "Alphabet; AP for FactSet estimates",
+            "url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Oct/28/attachments/2026q3-alphabet-earnings-release.pdf",
+            "why": "Strong AI demand and a need for outside money can arrive together."
+          },
+          {
+            "id": 1057,
+            "date": "2026-10-28",
+            "title": "Microsoft keeps its cash flow positive",
+            "text": "Microsoft reported $18.6 billion in quarterly free cash flow. Some third-party capacity arrived late, which contributed to its forecast of about $170 billion in calendar-year spending.",
+            "source": "Microsoft",
+            "url": "https://www.microsoft.com/en-us/Investor/events/fy-2027/earnings-fy-2027-q1",
+            "why": "The counterexample: heavy spending does not create a cash gap everywhere."
+          },
+          {
+            "id": 1051,
+            "date": "2026-10-21",
+            "title": "Meta says frontier AI will take longer to pay off",
+            "text": "Meta reported negative $2.12 billion in quarterly free cash flow, raised the floor of its annual capital-spending forecast and said its frontier-model investments will take longer to generate returns than spending on its core business.",
+            "source": "Meta via PR Newswire; Reuters for LSEG estimates",
+            "url": "https://www.prnewswire.com/news-releases/meta-reports-third-quarter-2026-results-302915964.html",
+            "why": "A big buyer saying plainly that the payback is further away than the bills."
+          }
+        ],
+        "relatedSources": [
+          {
+            "id": 1086,
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1024862/google-search-ai-overviews-alphabet-earnings-q3",
+            "relation": "The Search monetization analysis supports the owner-adopted explanation of uncertain returns on infrastructure spending; the underlying results remain dated October 28.",
+            "label": "Google's faster query growth exposes AI Search's monetization gap"
+          },
+          {
+            "id": 1202,
+            "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+            "relation": "Source for the owner-adopted November28 financing explanation; original source event date retained.",
+            "label": "Dell's revenue doubles to $54.9 billion and its AI server backlog reaches $132.3 billion"
+          },
+          {
+            "id": 1188,
+            "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm",
+            "relation": "Source for the owner-adopted November28 financing explanation; original source event date retained.",
+            "label": "Alphabet closes a €6 billion bond sale with maturities out to 2045"
+          },
+          {
+            "id": 1189,
+            "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm",
+            "relation": "Source for the owner-adopted November28 financing explanation; original source event date retained.",
+            "label": "Microsoft issues $25 billion of bonds in ten tranches out to 2066"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526447343/d125079d424b2.htm",
+            "relation": "Alphabet prospectus: general corporate purposes and maturity details, verified November28 overnight.",
+            "label": "Alphabet euro bond prospectus supplement"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526442618/d150456d424b2.htm",
+            "relation": "Microsoft prospectus: general corporate purposes and maturity details, verified November28 overnight.",
+            "label": "Microsoft bond prospectus supplement"
+          }
+        ],
+        "disclosure": "This brief includes editorial contributions produced with Anthropic’s Claude models; Anthropic appears in the Broadcom facility and Nscale guarantee entries."
+      }
+    }
+  }
+}
