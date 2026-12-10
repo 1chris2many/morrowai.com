@@ -4,12 +4,12 @@
   "latestSavedDigest": "2026-12-10",
   "fresh": true,
   "coverage": {
-    "count": 4,
-    "sourceCount": 3,
+    "count": 5,
+    "sourceCount": 4,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": false
+    "healthy": true
   },
   "pending": 14,
   "items": [
@@ -91,6 +91,26 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-10-openai-details-how-much-water-and-electricity-a-chatgpt-query-actually-uses",
       "editorialNote": "OpenAI's own estimate; not independently audited."
+    },
+    {
+      "digestItemId": 1286,
+      "digestDate": "2026-12-10",
+      "title": "UK AI Security Institute publishes draft best practices for monitoring frontier AI development",
+      "summary": "Britain's AI Security Institute published the first versions of three technical best practices for frontier AI developers on December 10, released as documents for discussion rather than final rules. They cover monitoring that can detect and stop an AI system acting against its developer's intentions, even if it tries to avoid detection; consistent measures of how fast AI capabilities and the automation of AI research are advancing, to be shared securely with appropriate audiences; and documenting the risks of high-stakes steps such as large training runs or new internal deployments before they start, with independent review and a named senior person accountable for accepting the risk.",
+      "whyItMatters": "Many safety frameworks focus on public release, while the steps AISI targets, training and internal use, are where outsiders see least. Its approach asks developers to make safety claims precise enough to be proven false and to give independent experts and governments access to the evidence. These are drafts developed with industry, with no mandate behind them.",
+      "editorialNote": "AISI publication; draft practices for discussion, not requirements.",
+      "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "source": "UK AI Security Institute",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-10-uk-ai-security-institute-publishes-draft-best-practices-for-monitoring-frontier-ai-development"
     },
     {
       "digestItemId": 1281,
@@ -10626,8 +10646,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "thin",
-  "notice": "2026-12-10 · Partial edition · 4 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-10T16:08:34.543Z",
-  "contentHash": "17518bf9f63bf05048b077660b285c8bc6bfd1a5939d84ade33c235b0d8d47ae"
+  "publicationStatus": "current",
+  "notice": "2026-12-10 · 5 stories",
+  "publishedAt": "2026-12-10T16:13:36.122Z",
+  "contentHash": "7d6260c2e6de0d17fa4edb9593d77e463b3bbdf077375a8a286079116a017a68"
 }
