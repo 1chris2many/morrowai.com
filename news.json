@@ -4,12 +4,12 @@
   "latestSavedDigest": "2026-12-11",
   "fresh": true,
   "coverage": {
-    "count": 2,
-    "sourceCount": 2,
+    "count": 5,
+    "sourceCount": 5,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": false
+    "healthy": true
   },
   "pending": 14,
   "items": [
@@ -34,6 +34,25 @@
       "anchor": "story-2026-12-11-broadcom-s-ai-chip-revenue-rose-245-to-22-3-billion-and-it-expects-26-billion-next-quarter"
     },
     {
+      "digestItemId": 1290,
+      "digestDate": "2026-12-11",
+      "title": "EU names Amazon Web Services and Microsoft Azure its first cloud gatekeepers under the Digital Markets Act",
+      "summary": "The European Commission designated Amazon's AWS and Microsoft's Azure on December 8 as the first cloud computing gatekeepers under the Digital Markets Act, after qualitative investigations rather than the law's turnover and user thresholds. It found both are important gateways for businesses, have held leading positions for nearly two decades, and create strong dependence that makes switching providers difficult, reinforced by large investments in AI services. The companies have six months to comply with the act's obligations. A separate investigation into whether the act's rules fit the cloud sector, opened in November 2025, is still under way.",
+      "whyItMatters": "Cloud platforms provide infrastructure on which businesses build and run AI, and the Commission explicitly ties the two companies' hold on customers to their AI investments. Gatekeeper obligations aim to make it easier to switch providers and combine services; what they require in practice for cloud will depend on implementation and the ongoing review.",
+      "editorialNote": "European Commission decision.",
+      "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+      "source": "European Commission",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-11-eu-names-amazon-web-services-and-microsoft-azure-its-first-cloud-gatekeepers-under-the-digital-markets-act"
+    },
+    {
       "digestItemId": 1287,
       "digestDate": "2026-12-11",
       "title": "Google's Nano Banana 3 image model can edit single objects and split pictures into layers",
@@ -51,6 +70,44 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-11-google-launches-nano-banana-3-an-ai-image-model-with-object-level-editing",
       "editorialNote": "Google announcement."
+    },
+    {
+      "digestItemId": 1289,
+      "digestDate": "2026-12-11",
+      "title": "Nscale plans a staged pause at its West Virginia AI campus while it seeks financing",
+      "summary": "Nscale said on December 9 it will pause work in stages on its roughly 2,250-acre Monarch Compute Campus in Mason County, West Virginia, until project financing closes, which it expects in the first quarter of 2027, West Virginia Public Broadcasting reported. \"Full financing for Monarch is not yet secured, and current market conditions are causing it to take more time,\" the company said, adding that there will be no immediate sitewide stop and that critical crews will remain. Nscale says it has invested $1 billion in the site, against an expected $10 billion to $10.5 billion for its first building. Anthropic agreed in August to spend $45 billion over six years for computing capacity there.",
+      "whyItMatters": "The customer commitment exists, but the money to build has not closed. This makes the financing risk discussed in recent data-center debt coverage visible in construction; whether the delay lasts depends on the financing Nscale expects next quarter.",
+      "editorialNote": "Nscale statement as reported by West Virginia Public Broadcasting. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models.",
+      "url": "https://wvpublic.org/story/energy-environment/construction-of-mason-county-data-center-paused/",
+      "source": "West Virginia Public Broadcasting",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Funding"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-11-nscale-plans-a-staged-pause-at-its-west-virginia-ai-campus-while-it-seeks-financing"
+    },
+    {
+      "digestItemId": 1291,
+      "digestDate": "2026-12-11",
+      "title": "Sen. Hawley proposes a one-year pause on large AI data centers unless they meet ratepayer protections",
+      "summary": "Senator Josh Hawley introduced a bill on December 9 that would bar construction or upgrades of AI data centers of 20 megawatts or more for one year after enactment, unless a project meets several conditions. It would need a binding agreement or applicable law guaranteeing no utility rate increases for residential customers, with no costs passed on if the project is cancelled, verified by a third-party auditor. It would also have to allow no non-disclosure agreements that keep residents from examining the project, hold public hearings, disclose publicly financed incentives, and pay 150% of fair market value for land taken by eminent domain. Facilities run by or for covered federal agencies and public research institutions used primarily for research are excluded.",
+      "whyItMatters": "The bill would make who pays utility costs and what residents can inspect conditions of construction. It is a newly introduced proposal from one senator, who describes himself as the first Senate Republican to call for a moratorium; its significance is as a marker of where the politics of the buildout are moving.",
+      "editorialNote": "Senator's bill and press release; a proposal, not law.",
+      "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
+      "source": "Office of Sen. Josh Hawley",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-11-sen-hawley-proposes-a-one-year-pause-on-large-ai-data-centers-unless-they-meet-ratepayer-protections"
     },
     {
       "digestItemId": 1283,
@@ -10685,8 +10742,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "thin",
-  "notice": "2026-12-11 · Partial edition · 2 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-11T16:08:57.001Z",
-  "contentHash": "70b304c3a94caa7d383d1ddeff982a02cd1ba7e0d05e3ff6a125b784b7340eff"
+  "publicationStatus": "current",
+  "notice": "2026-12-11 · 5 stories",
+  "publishedAt": "2026-12-11T16:12:10.182Z",
+  "contentHash": "4b8f583cf6079f7b6bede2417541befdbdf91f2030edc78088e9828160628e28"
 }
