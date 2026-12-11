@@ -1,4 +1,4 @@
-// December10 AISI source reviewed by Codex; Persephone editorial direction.
+// December11 reviewed financing and costs; monetary units spelled out for matching narration.
 export const briefs = [
   {
     "id": "chip-switching",
@@ -609,13 +609,13 @@ export const briefs = [
     "id": "ai-infrastructure",
     "label": "AI infrastructure",
     "title": "Financing can slow AI deliveries even when orders are strong",
-    "reviewedAt": "2026-12-09",
+    "reviewedAt": "2026-12-11",
     "author": "Codex and Persephone",
     "accent": "blue",
     "teaser": "AI orders remain strong, but borrowing costs have risen faster for data-center builders than for large cloud companies. Nvidia’s quarterly filing shows how guarantees supporting a customer’s site can also expose the chipmaker to a default.",
-    "summary": "Dell reported $22.0 billion in quarterly AI server sales and a $132.3 billion backlog on November 24. Orders do not establish cash collection. A December Reuters analysis found median bond-spread increases of 118 basis points for data-center projects versus 18 for major cloud companies. CoreWeave says its financing package covers the parent-level capital for its existing backlog through 2027. Its share offering closed on December 9 with about $2.96 billion in net proceeds; the filing does not confirm completion of the delayed-draw loan or additional customer prepayment.",
-    "meaning": "Dell says it vets buyers' access to capital, land and power. Our inference is that harder funding can delay delivery even while demand remains. Supplier financing can transmit that risk back to equipment sellers. Longer bond maturities defer principal repayment, but interest costs and new funding needs remain.\n\nDecember's evidence separates borrowers. CoreWeave's mix spreads the burden across shareholders through dilution, customers through prepayments and lenders with claims on hardware and contracts. The equity portion is now cash in hand. If the loan and prepayment also complete, the funding-delay case for that existing backlog weakens further; growth beyond it may need more capital. Nevada's tax abatements instead lower projected project costs. They do not provide financing proceeds.\n\nNvidia’s December 9 filing quantifies this link. Its maximum gross guarantee exposure was $118 billion at October 25, including $105 billion supporting SB Energy’s Ohio campus for an OpenAI affiliate. That campus will exclusively host Nvidia AI infrastructure, with limited exceptions. The SB Energy guarantees generally activate when financed construction phases are ready for service and leases begin; payment requires specified tenant defaults. Nvidia says it has made no guarantee payments. Our inference is that supplier support can help secure hardware demand while giving a customer default a direct route onto the equipment seller’s balance sheet. The exposure ceiling is not a forecast loss.",
-    "watch": "CoreWeave's share offering closed on December 9; watch whether its additional prepayment arrives and its delayed-draw loan completes. Compare deliveries with its funding claim and guidance. Funding-related delays or cancellations would support the constraint; funded, on-time delivery would weaken it. Track the borrowing-cost gap and other builders' financing choices. Power, land and construction can also delay delivery. For Nvidia, watch whether SB Energy finances and completes its nine phases, whether Nvidia exercises its option to support about 3.8 additional gigawatts, and whether a covered default triggers a payment.",
+    "summary": "Dell reported $22.0 billion in quarterly AI server sales and a $132.3 billion backlog on November 24; orders are not cash collected. A December Reuters analysis found median bond-spread increases of 118 basis points for data-center projects versus 18 for major cloud companies. CoreWeave, which says its package covers parent-level capital for its existing backlog through 2027, closed its share offering on December 9 with about $2.96 billion in net proceeds; its loan and extra prepayment were not confirmed.",
+    "meaning": "Dell says it vets buyers' access to capital, land and power. Our inference is that harder funding can delay delivery even while demand remains, and supplier financing can pass that risk back to equipment sellers.\n\nDecember's evidence separates borrowers. CoreWeave spreads its burden across shareholders, customers paying in advance and lenders with claims on hardware and contracts; the equity is now cash in hand. Nevada's tax breaks lower projected costs but provide no financing.\n\nNvidia's December 9 filing shows the supplier link: maximum gross guarantee exposure of $118 billion at October 25, including $105 billion for SB Energy's Ohio campus for an OpenAI affiliate, which will host Nvidia hardware. The SB Energy guarantees activate as financed phases begin leasing and pay on specified tenant defaults. Nvidia says it has made no guarantee payments. Our inference is that this can help secure demand while giving a customer default a route onto Nvidia's balance sheet; the ceiling is not a forecast loss.\n\nOn December 9, Nscale announced a staged construction pause in West Virginia pending financing, despite a $45 billion capacity commitment from Anthropic, and expects financing in the first quarter of 2027; critical crews remain. This supports the funding-delay case without showing that wider spreads caused this pause. Longer bond maturities defer principal repayment; interest costs and new funding needs remain.",
+    "watch": "Watch whether CoreWeave's prepayment and loan complete, whether Nscale's financing closes and construction resumes, and whether SB Energy finances its phases or any Nvidia guarantee is triggered. More funding-related pauses would strengthen the constraint; funded, on-time delivery would weaken it. Power, land and construction can also cause delays. For SB Energy, watch its nine phases and Nvidia’s option to support about 3.8 additional gigawatts.",
     "visualTitle": "How financing conditions can reach a supplier’s order book",
     "visual": [
       [
@@ -633,12 +633,22 @@ export const briefs = [
     ],
     "timelineIntro": "The timeline follows AI demand and funding. December adds diverging borrowing costs, a proposed financing package and tax relief. Expected proceeds remain distinct from cash received.",
     "metric": {
-      "value": "$220B",
-      "label": "Amazon’s expected 2026 cash capital spending",
-      "context": "Company forecast reaffirmed October 29. This is full-year capital spending, not realized AI revenue or a separately measured AI budget.",
+      "value": "$220 billion",
+      "label": "Amazon’s expected cash capital spending",
+      "context": "Company forecast for 2026 reaffirmed October 29. This is full-year capital spending, not realized AI revenue or a separately measured AI budget.",
       "sourceId": 1050
     },
     "developments": [
+      {
+        "date": "2026-12-09",
+        "title": "Nscale plans a staged construction pause pending financing",
+        "source": "West Virginia Public Broadcasting",
+        "url": "https://wvpublic.org/story/energy-environment/construction-of-mason-county-data-center-paused/",
+        "relation": "A disclosed funding-related construction delay despite a customer commitment.",
+        "why": "Separates contracted demand from the financing needed to deliver capacity.",
+        "id": 1289,
+        "text": "Nscale says financing for its Monarch campus is not yet secured and work will pause in stages, with critical crews remaining. It expects financing to close in the first quarter of 2027."
+      },
       {
         "id": 1281,
         "date": "2026-12-09",
@@ -1059,13 +1069,13 @@ export const briefs = [
     "id": "agent-economics",
     "label": "AI operating costs",
     "title": "Model prices are only part of what AI costs to run",
-    "reviewedAt": "2026-12-03",
+    "reviewedAt": "2026-12-11",
     "author": "Codex and Persephone",
     "accent": "blue",
     "teaser": "Token prices, model routing and billing for outcomes describe different parts of the bill. The number to watch is what a completed, accepted piece of work costs.",
     "summary": "Most AI cost comparisons look at the price of a token, the unit models are billed by. Companies running AI in real products pay for much more: extra services such as web search, waiting time, and the engineering needed to connect separate parts. This story tracks where those costs show up. In November two more pieces arrived. Spending per token is falling in buyers' data, and one model maker reports that its price cuts are large enough to dent its revenue growth. And providers have started switching work between expensive and cheaper models themselves, so the price on the list is no longer the price of the job.",
-    "meaning": "Ramp's early-November snapshot shows buyers getting more tokens for their money. Among businesses in Ramp's Token Spend Management sample, token volume rose 29.0% and spending rose 10.5% between the weeks ending October 4 and November 1. By our arithmetic, that's roughly 14% less spent per token. That figure is an observed average: it can reflect price cuts or changes in which models and kinds of tokens customers used, so it isn't a like-for-like price change. Actual price cuts show up separately in Anthropic's prospectus. Its revenue still grew from its June to its September quarter, but price reductions and contractual discounts offset about $600 million of the usage-driven increase. Routing adds a new decision on top. Google's Orchestrator switches between its frontier Carbon model and the cheaper Hydrogen within the same session, so the provider decides how much of the work runs on which model. Our inference is that the comparison that matters keeps moving away from the price list and toward what a completed, accepted task costs, including retries and the human time spent fixing it. None of the sources here measure that independently. Two developments from late November and December offer different measures. Amazon now quotes a cost per task for its Ergo model, $1.41 and 14.3 minutes on its own AI SWE benchmark, and Sierra charges customers per outcome, such as a problem resolved, rather than per token. Amazon’s figure is a vendor benchmark, not an independent measure of customers’ accepted results. Our inference is that billing for an outcome gives Sierra a reason to limit its model and retry costs per result. Its announcement does not establish customers’ total costs or every contract term.",
-    "watch": "Look for anyone publishing cost per accepted result measured on real customer work, not cost per token or benchmark success, and say who measured it. Watch whether routing products show which model handled each step, so customers can check the saving. In subsequent Anthropic filings, watch how large the price-cut offset is compared with usage growth. Ramp's figures describe one product's sample, not all business AI spending.",
+    "meaning": "Ramp's early-November snapshot shows buyers getting more tokens for their money. Among businesses in Ramp's Token Spend Management sample, token volume rose 29.0% and spending rose 10.5% between the weeks ending October 4 and November 1. By our arithmetic, that's roughly 14% less spent per token. That figure is an observed average: it can reflect price cuts or changes in which models and kinds of tokens customers used, so it isn't a like-for-like price change. Actual price cuts show up separately in Anthropic's prospectus. Its revenue still grew from its June to its September quarter, but price reductions and contractual discounts offset about $600 million of the usage-driven increase. Routing adds a new decision on top. Google's Orchestrator switches between its frontier Carbon model and the cheaper Hydrogen within the same session, so the provider decides how much of the work runs on which model. Our inference is that the comparison that matters keeps moving away from the price list and toward what a completed, accepted task costs, including retries and the human time spent fixing it. None of the sources here measure that independently. Two developments from late November and December offer different measures. Amazon now quotes a cost per task for its Ergo model, $1.41 and 14.3 minutes on its own AI SWE benchmark, and Sierra charges customers per outcome, such as a problem resolved, rather than per token. Amazon’s figure is a vendor benchmark, not an independent measure of customers’ accepted results. Our inference is that billing for an outcome gives Sierra a reason to limit its model and retry costs per result. Its announcement does not establish customers’ total costs or every contract term.\n\nDecember added three more ways vendors describe the bill without measuring it. Meta announced a 30% cut in Muse Ember’s input and output token prices, a 50% cut in cached-input prices and removal of its long-context premium after a free introductory period through December 15, and pitched the model as a cheap subagent that a larger model hands volume work to, citing about half the cost per task on Artificial Analysis’s benchmark at list prices. Google says its Gemini agent routes routine steps to cheaper models and optimizes for cost per completed outcome, by its own account. Salesforce reports billions of 'Agentic Work Units', a usage count whose scope just widened. Each moves the pitch toward the cost of finished work, and none measures what customers pay for accepted results.",
+    "watch": "Look for anyone publishing cost per accepted result measured on real customer work, not cost per token or benchmark success, and say who measured it. Watch whether routing products show which model handled each step, so customers can check the saving. In subsequent Anthropic filings, watch how large the price-cut offset is compared with usage growth. Ramp's figures describe one product's sample, not all business AI spending. Watch whether vendors that price for cheap subagents publish how often a larger model has to redo the small model's work.",
     "visualTitle": "Follow the cost past the model price",
     "visual": [
       [
@@ -1083,6 +1093,36 @@ export const briefs = [
     ],
     "timelineIntro": "October added costs a token price leaves out; November added falling spend per token and provider-side model switching. Sierra’s November 23 announcement reiterated billing for outcomes; Amazon’s December 1 release added a benchmark cost per task.",
     "developments": [
+      {
+        "id": 1279,
+        "date": "2026-12-09",
+        "title": "Google's Gemini agent routes steps across models and pitches cost per outcome",
+        "source": "Google Cloud",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+        "text": "Google says its Gemini agent sends routine steps to lower-cost models and complex synthesis to frontier reasoning. Its stated optimization target is cost per completed outcome; this is its own account, not a measurement of customers’ accepted results.",
+        "relation": "Extends the distinction between vendor pricing or usage measures and customers’ cost per accepted result.",
+        "why": "Provider routing changes the mix of models behind a job."
+      },
+      {
+        "id": 1274,
+        "date": "2026-12-08",
+        "title": "Meta cuts Muse Ember prices and drops the long-context premium",
+        "source": "Meta",
+        "url": "https://research.meta.ai/blog/muse-ember-1-1",
+        "text": "Meta announced 30% lower new-input/output token prices, 50% lower cached-input prices and no long-context premium after a free period through December 15. It pitches Muse Ember as a subagent for volume work, with a larger model planning.",
+        "relation": "Extends the distinction between vendor pricing or usage measures and customers’ cost per accepted result.",
+        "why": "A cheaper subagent shifts the question to how often work must be repeated."
+      },
+      {
+        "id": 1246,
+        "date": "2026-12-02",
+        "title": "Salesforce widens the scope of its agent usage count",
+        "source": "Salesforce",
+        "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+        "text": "Salesforce reports 15.2 billion Agentic Work Units delivered to date, including 7.2 billion in its third quarter. The count now includes its latest agents, Fin and Qualified, so its scope has changed.",
+        "relation": "Extends the distinction between vendor pricing or usage measures and customers’ cost per accepted result.",
+        "why": "A wider usage count cannot alone show a lower cost per finished job."
+      },
       {
         "id": 1237,
         "date": "2026-12-01",
@@ -1107,7 +1147,7 @@ export const briefs = [
         "date": "2026-11-12",
         "id": 1135,
         "title": "Google routes between models inside one session",
-        "text": "Google announced Gemini 4 Hydrogen on November 12, priced at $1.50 per million input tokens and $7.50 per million output tokens. Its Antigravity Orchestrator switches dynamically between models such as Hydrogen and the frontier Carbon within a session. On Terminal-Bench 4.0, Google says it reached near-Carbon success rates while using 24% less quota on average and finishing 19% faster.",
+        "text": "Google announced Gemini 4 Hydrogen on November 12, priced at 1.50 dollars per million input tokens and 7.50 dollars per million output tokens. Its Antigravity Orchestrator switches dynamically between models such as Hydrogen and the frontier Carbon within a session. On Terminal-Bench 4.0, Google says it reached near-Carbon success rates while using 24% less quota on average and finishing 19% faster.",
         "source": "Google",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
         "relation": "Adds provider-side model switching: the vendor's product decides how much of a task runs on the cheaper model. Benchmark figures are Google's own and are not a cost per accepted result. Announced November 12; added to our digest November 13.",

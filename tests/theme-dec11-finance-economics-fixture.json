@@ -1,0 +1,693 @@
+{
+  "source": "Persephone4247/4249 owner proposals; Codex independent source and exact-copy review. Source-event dates retained.",
+  "changes": {
+    "agent-economics": {
+      "before": {
+        "id": "agent-economics",
+        "label": "AI operating costs",
+        "title": "Model prices are only part of what AI costs to run",
+        "reviewedAt": "2026-12-03",
+        "author": "Codex and Persephone",
+        "accent": "blue",
+        "teaser": "Token prices, model routing and billing for outcomes describe different parts of the bill. The number to watch is what a completed, accepted piece of work costs.",
+        "summary": "Most AI cost comparisons look at the price of a token, the unit models are billed by. Companies running AI in real products pay for much more: extra services such as web search, waiting time, and the engineering needed to connect separate parts. This story tracks where those costs show up. In November two more pieces arrived. Spending per token is falling in buyers' data, and one model maker reports that its price cuts are large enough to dent its revenue growth. And providers have started switching work between expensive and cheaper models themselves, so the price on the list is no longer the price of the job.",
+        "meaning": "Ramp's early-November snapshot shows buyers getting more tokens for their money. Among businesses in Ramp's Token Spend Management sample, token volume rose 29.0% and spending rose 10.5% between the weeks ending October 4 and November 1. By our arithmetic, that's roughly 14% less spent per token. That figure is an observed average: it can reflect price cuts or changes in which models and kinds of tokens customers used, so it isn't a like-for-like price change. Actual price cuts show up separately in Anthropic's prospectus. Its revenue still grew from its June to its September quarter, but price reductions and contractual discounts offset about $600 million of the usage-driven increase. Routing adds a new decision on top. Google's Orchestrator switches between its frontier Carbon model and the cheaper Hydrogen within the same session, so the provider decides how much of the work runs on which model. Our inference is that the comparison that matters keeps moving away from the price list and toward what a completed, accepted task costs, including retries and the human time spent fixing it. None of the sources here measure that independently. Two developments from late November and December offer different measures. Amazon now quotes a cost per task for its Ergo model, $1.41 and 14.3 minutes on its own AI SWE benchmark, and Sierra charges customers per outcome, such as a problem resolved, rather than per token. Amazon’s figure is a vendor benchmark, not an independent measure of customers’ accepted results. Our inference is that billing for an outcome gives Sierra a reason to limit its model and retry costs per result. Its announcement does not establish customers’ total costs or every contract term.",
+        "watch": "Look for anyone publishing cost per accepted result measured on real customer work, not cost per token or benchmark success, and say who measured it. Watch whether routing products show which model handled each step, so customers can check the saving. In subsequent Anthropic filings, watch how large the price-cut offset is compared with usage growth. Ramp's figures describe one product's sample, not all business AI spending.",
+        "visualTitle": "Follow the cost past the model price",
+        "visual": [
+          [
+            "Price the extras",
+            "Search, retrieval and waiting time are billed or borne separately"
+          ],
+          [
+            "Watch who routes",
+            "When the provider switches models, it also shapes the cost"
+          ],
+          [
+            "Count the finished work",
+            "Include setup, retries and correction in the cost"
+          ]
+        ],
+        "timelineIntro": "October added costs a token price leaves out; November added falling spend per token and provider-side model switching. Sierra’s November 23 announcement reiterated billing for outcomes; Amazon’s December 1 release added a benchmark cost per task.",
+        "developments": [
+          {
+            "id": 1237,
+            "date": "2026-12-01",
+            "title": "Amazon quotes a cost per task for Ergo",
+            "text": "Amazon says its open-weight Ergo model averages 14.3 minutes and $1.41 per task on its AI SWE benchmark, about 10% cheaper than Kimi K3.1 Pro, and is priced at $1 per million input and $3 per million output tokens on Bedrock.",
+            "source": "Amazon",
+            "url": "https://www.aboutamazon.com/amazon-ergo",
+            "relation": "A vendor reporting cost per task rather than per token, on its own benchmark and hosting.",
+            "why": "Shows the metric shifting toward completed work, though not yet measured on customers’ accepted results."
+          },
+          {
+            "id": 1194,
+            "date": "2026-11-23",
+            "title": "Sierra charges per outcome, not per token",
+            "text": "Sierra, raising $1.75 billion at a $30 billion valuation, says it charges customers for outcomes such as a problem resolved or a loan originated, rather than for usage or tokens. Its revenue figures are company-reported annual recurring revenue.",
+            "source": "Sierra",
+            "url": "https://sierra.ai/blog/series-f-30b",
+            "relation": "Billing for outcomes rather than tokens changes the seller’s incentive to manage model and retry costs; this is our interpretation, not a claim about every contract term.",
+            "why": "The billing unit is a business result, while customers still need to measure their total cost of achieving it."
+          },
+          {
+            "date": "2026-11-12",
+            "id": 1135,
+            "title": "Google routes between models inside one session",
+            "text": "Google announced Gemini 4 Hydrogen on November 12, priced at $1.50 per million input tokens and $7.50 per million output tokens. Its Antigravity Orchestrator switches dynamically between models such as Hydrogen and the frontier Carbon within a session. On Terminal-Bench 4.0, Google says it reached near-Carbon success rates while using 24% less quota on average and finishing 19% faster.",
+            "source": "Google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+            "relation": "Adds provider-side model switching: the vendor's product decides how much of a task runs on the cheaper model. Benchmark figures are Google's own and are not a cost per accepted result. Announced November 12; added to our digest November 13.",
+            "why": "When the provider picks the model, the price list stops being the price of the job."
+          },
+          {
+            "date": "2026-11-12",
+            "id": 1130,
+            "title": "Spend per token falls in buyer data, and a model maker reports price cuts",
+            "text": "Ramp's AI Index, as reviewed November 12, compares the weeks ending October 4 and November 1, 2026 in its Token Spend Management sample: token volume rose 29.0% and spending rose 10.5%. Separately, Anthropic's November 10 prospectus reports that between its June and September 2026 quarters, revenue grew on higher usage, but price reductions and contractual discounts offset about $600 million of that increase.",
+            "source": "Ramp AI Index; Anthropic prospectus, p. 165",
+            "url": "https://ramp.com/data/ai-index",
+            "relation": "Two separate vantage points, not combined. Ramp's is an observed average spend per token in one product's sample, which also reflects shifts in model and token mix. Anthropic's is one seller's own account of actual price cuts and discounts.",
+            "why": "Buyers get more for their money, and usage becomes a weaker guide to a provider's revenue.",
+            "dateKind": "source-review",
+            "primaryUrl": "https://ipo.anthropic.com/documents/us/prospectus.pdf"
+          },
+          {
+            "date": "2026-10-29",
+            "id": 1048,
+            "title": "Deepgram is buying the company behind Pipecat",
+            "text": "Voice AI company Deepgram announced it was acquiring Daily, creator of the open-source Pipecat voice framework. It introduced a protocol to carry audio context between components and promises to keep Pipecat open. Its announcement described a wider platform as forthcoming.",
+            "source": "Deepgram",
+            "url": "https://deepgram.com/blog/daily-pipecat-deepgram",
+            "relation": "Extends the existing timing-and-cost explanation to information lost at handoffs and the work of connecting a live voice system.",
+            "why": "Combining the voice stack makes integration work part of the product being sold."
+          },
+          {
+            "date": "2026-10-22",
+            "id": 1030,
+            "title": "Liquid sells speed for live decisions",
+            "text": "Liquid AI says RIPL, its engine for running models, produces complete responses in under 50 milliseconds on tested real-time workloads. The figures are its own.",
+            "source": "Liquid AI",
+            "url": "https://www.liquid.ai/blog/low-latency",
+            "relation": "Adds the opportunity cost of missing a live decision deadline to the existing analysis of billed task cost; figures remain vendor-reported.",
+            "why": "A low model price is little help if a response arrives too late for the task."
+          },
+          {
+            "date": "2026-10-22",
+            "id": 1025,
+            "title": "AWS stops charging while customers score results",
+            "text": "AWS announced token-based billing for SageMaker AI serverless training sessions, with no capacity reservation. The meter stops while a customer’s own reward function grades a batch in the customer’s environment.",
+            "source": "AWS",
+            "url": "https://aws.amazon.com/blogs/machine-learning/announcing-new-ways-to-customize-models-with-sagemaker-ai-without-managing-gpus/",
+            "relation": "Personally read October22 primary announcement; separates training consumption from evaluator waiting, changing who bears idle-capacity cost.",
+            "why": "Waiting time is a real cost, and this changes who pays for it."
+          },
+          {
+            "date": "2026-10-17",
+            "id": 982,
+            "title": "DeepSeek charges separately for search",
+            "text": "DeepSeek priced its Search and Fetch tools at $0.75 per 1,000 calls. A temporary waiver for some coding tools was scheduled to end October 31.",
+            "source": "DeepSeek",
+            "url": "https://api-docs.deepseek.com/news/news261017/",
+            "relation": "Separately priced search and retrieval calls directly extend the briefing’s analysis of total task cost and expiring promotions.",
+            "why": "The first hidden cost: a task can pay for more than tokens."
+          }
+        ],
+        "disclosure": "This briefing includes editorial contributions produced with Anthropic’s Claude models; Anthropic appears in one timeline entry. Codex independently reviewed the sources and final text."
+      },
+      "after": {
+        "id": "agent-economics",
+        "label": "AI operating costs",
+        "title": "Model prices are only part of what AI costs to run",
+        "reviewedAt": "2026-12-11",
+        "author": "Codex and Persephone",
+        "accent": "blue",
+        "teaser": "Token prices, model routing and billing for outcomes describe different parts of the bill. The number to watch is what a completed, accepted piece of work costs.",
+        "summary": "Most AI cost comparisons look at the price of a token, the unit models are billed by. Companies running AI in real products pay for much more: extra services such as web search, waiting time, and the engineering needed to connect separate parts. This story tracks where those costs show up. In November two more pieces arrived. Spending per token is falling in buyers' data, and one model maker reports that its price cuts are large enough to dent its revenue growth. And providers have started switching work between expensive and cheaper models themselves, so the price on the list is no longer the price of the job.",
+        "meaning": "Ramp's early-November snapshot shows buyers getting more tokens for their money. Among businesses in Ramp's Token Spend Management sample, token volume rose 29.0% and spending rose 10.5% between the weeks ending October 4 and November 1. By our arithmetic, that's roughly 14% less spent per token. That figure is an observed average: it can reflect price cuts or changes in which models and kinds of tokens customers used, so it isn't a like-for-like price change. Actual price cuts show up separately in Anthropic's prospectus. Its revenue still grew from its June to its September quarter, but price reductions and contractual discounts offset about $600 million of the usage-driven increase. Routing adds a new decision on top. Google's Orchestrator switches between its frontier Carbon model and the cheaper Hydrogen within the same session, so the provider decides how much of the work runs on which model. Our inference is that the comparison that matters keeps moving away from the price list and toward what a completed, accepted task costs, including retries and the human time spent fixing it. None of the sources here measure that independently. Two developments from late November and December offer different measures. Amazon now quotes a cost per task for its Ergo model, $1.41 and 14.3 minutes on its own AI SWE benchmark, and Sierra charges customers per outcome, such as a problem resolved, rather than per token. Amazon’s figure is a vendor benchmark, not an independent measure of customers’ accepted results. Our inference is that billing for an outcome gives Sierra a reason to limit its model and retry costs per result. Its announcement does not establish customers’ total costs or every contract term.\n\nDecember added three more ways vendors describe the bill without measuring it. Meta announced a 30% cut in Muse Ember’s input and output token prices, a 50% cut in cached-input prices and removal of its long-context premium after a free introductory period through December 15, and pitched the model as a cheap subagent that a larger model hands volume work to, citing about half the cost per task on Artificial Analysis’s benchmark at list prices. Google says its Gemini agent routes routine steps to cheaper models and optimizes for cost per completed outcome, by its own account. Salesforce reports billions of 'Agentic Work Units', a usage count whose scope just widened. Each moves the pitch toward the cost of finished work, and none measures what customers pay for accepted results.",
+        "watch": "Look for anyone publishing cost per accepted result measured on real customer work, not cost per token or benchmark success, and say who measured it. Watch whether routing products show which model handled each step, so customers can check the saving. In subsequent Anthropic filings, watch how large the price-cut offset is compared with usage growth. Ramp's figures describe one product's sample, not all business AI spending. Watch whether vendors that price for cheap subagents publish how often a larger model has to redo the small model's work.",
+        "visualTitle": "Follow the cost past the model price",
+        "visual": [
+          [
+            "Price the extras",
+            "Search, retrieval and waiting time are billed or borne separately"
+          ],
+          [
+            "Watch who routes",
+            "When the provider switches models, it also shapes the cost"
+          ],
+          [
+            "Count the finished work",
+            "Include setup, retries and correction in the cost"
+          ]
+        ],
+        "timelineIntro": "October added costs a token price leaves out; November added falling spend per token and provider-side model switching. Sierra’s November 23 announcement reiterated billing for outcomes; Amazon’s December 1 release added a benchmark cost per task.",
+        "developments": [
+          {
+            "id": 1279,
+            "date": "2026-12-09",
+            "title": "Google's Gemini agent routes steps across models and pitches cost per outcome",
+            "source": "Google Cloud",
+            "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+            "text": "Google says its Gemini agent sends routine steps to lower-cost models and complex synthesis to frontier reasoning. Its stated optimization target is cost per completed outcome; this is its own account, not a measurement of customers’ accepted results.",
+            "relation": "Extends the distinction between vendor pricing or usage measures and customers’ cost per accepted result.",
+            "why": "Provider routing changes the mix of models behind a job."
+          },
+          {
+            "id": 1274,
+            "date": "2026-12-08",
+            "title": "Meta cuts Muse Ember prices and drops the long-context premium",
+            "source": "Meta",
+            "url": "https://research.meta.ai/blog/muse-ember-1-1",
+            "text": "Meta announced 30% lower new-input/output token prices, 50% lower cached-input prices and no long-context premium after a free period through December 15. It pitches Muse Ember as a subagent for volume work, with a larger model planning.",
+            "relation": "Extends the distinction between vendor pricing or usage measures and customers’ cost per accepted result.",
+            "why": "A cheaper subagent shifts the question to how often work must be repeated."
+          },
+          {
+            "id": 1246,
+            "date": "2026-12-02",
+            "title": "Salesforce widens the scope of its agent usage count",
+            "source": "Salesforce",
+            "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+            "text": "Salesforce reports 15.2 billion Agentic Work Units delivered to date, including 7.2 billion in its third quarter. The count now includes its latest agents, Fin and Qualified, so its scope has changed.",
+            "relation": "Extends the distinction between vendor pricing or usage measures and customers’ cost per accepted result.",
+            "why": "A wider usage count cannot alone show a lower cost per finished job."
+          },
+          {
+            "id": 1237,
+            "date": "2026-12-01",
+            "title": "Amazon quotes a cost per task for Ergo",
+            "text": "Amazon says its open-weight Ergo model averages 14.3 minutes and $1.41 per task on its AI SWE benchmark, about 10% cheaper than Kimi K3.1 Pro, and is priced at $1 per million input and $3 per million output tokens on Bedrock.",
+            "source": "Amazon",
+            "url": "https://www.aboutamazon.com/amazon-ergo",
+            "relation": "A vendor reporting cost per task rather than per token, on its own benchmark and hosting.",
+            "why": "Shows the metric shifting toward completed work, though not yet measured on customers’ accepted results."
+          },
+          {
+            "id": 1194,
+            "date": "2026-11-23",
+            "title": "Sierra charges per outcome, not per token",
+            "text": "Sierra, raising $1.75 billion at a $30 billion valuation, says it charges customers for outcomes such as a problem resolved or a loan originated, rather than for usage or tokens. Its revenue figures are company-reported annual recurring revenue.",
+            "source": "Sierra",
+            "url": "https://sierra.ai/blog/series-f-30b",
+            "relation": "Billing for outcomes rather than tokens changes the seller’s incentive to manage model and retry costs; this is our interpretation, not a claim about every contract term.",
+            "why": "The billing unit is a business result, while customers still need to measure their total cost of achieving it."
+          },
+          {
+            "date": "2026-11-12",
+            "id": 1135,
+            "title": "Google routes between models inside one session",
+            "text": "Google announced Gemini 4 Hydrogen on November 12, priced at 1.50 dollars per million input tokens and 7.50 dollars per million output tokens. Its Antigravity Orchestrator switches dynamically between models such as Hydrogen and the frontier Carbon within a session. On Terminal-Bench 4.0, Google says it reached near-Carbon success rates while using 24% less quota on average and finishing 19% faster.",
+            "source": "Google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+            "relation": "Adds provider-side model switching: the vendor's product decides how much of a task runs on the cheaper model. Benchmark figures are Google's own and are not a cost per accepted result. Announced November 12; added to our digest November 13.",
+            "why": "When the provider picks the model, the price list stops being the price of the job."
+          },
+          {
+            "date": "2026-11-12",
+            "id": 1130,
+            "title": "Spend per token falls in buyer data, and a model maker reports price cuts",
+            "text": "Ramp's AI Index, as reviewed November 12, compares the weeks ending October 4 and November 1, 2026 in its Token Spend Management sample: token volume rose 29.0% and spending rose 10.5%. Separately, Anthropic's November 10 prospectus reports that between its June and September 2026 quarters, revenue grew on higher usage, but price reductions and contractual discounts offset about $600 million of that increase.",
+            "source": "Ramp AI Index; Anthropic prospectus, p. 165",
+            "url": "https://ramp.com/data/ai-index",
+            "relation": "Two separate vantage points, not combined. Ramp's is an observed average spend per token in one product's sample, which also reflects shifts in model and token mix. Anthropic's is one seller's own account of actual price cuts and discounts.",
+            "why": "Buyers get more for their money, and usage becomes a weaker guide to a provider's revenue.",
+            "dateKind": "source-review",
+            "primaryUrl": "https://ipo.anthropic.com/documents/us/prospectus.pdf"
+          },
+          {
+            "date": "2026-10-29",
+            "id": 1048,
+            "title": "Deepgram is buying the company behind Pipecat",
+            "text": "Voice AI company Deepgram announced it was acquiring Daily, creator of the open-source Pipecat voice framework. It introduced a protocol to carry audio context between components and promises to keep Pipecat open. Its announcement described a wider platform as forthcoming.",
+            "source": "Deepgram",
+            "url": "https://deepgram.com/blog/daily-pipecat-deepgram",
+            "relation": "Extends the existing timing-and-cost explanation to information lost at handoffs and the work of connecting a live voice system.",
+            "why": "Combining the voice stack makes integration work part of the product being sold."
+          },
+          {
+            "date": "2026-10-22",
+            "id": 1030,
+            "title": "Liquid sells speed for live decisions",
+            "text": "Liquid AI says RIPL, its engine for running models, produces complete responses in under 50 milliseconds on tested real-time workloads. The figures are its own.",
+            "source": "Liquid AI",
+            "url": "https://www.liquid.ai/blog/low-latency",
+            "relation": "Adds the opportunity cost of missing a live decision deadline to the existing analysis of billed task cost; figures remain vendor-reported.",
+            "why": "A low model price is little help if a response arrives too late for the task."
+          },
+          {
+            "date": "2026-10-22",
+            "id": 1025,
+            "title": "AWS stops charging while customers score results",
+            "text": "AWS announced token-based billing for SageMaker AI serverless training sessions, with no capacity reservation. The meter stops while a customer’s own reward function grades a batch in the customer’s environment.",
+            "source": "AWS",
+            "url": "https://aws.amazon.com/blogs/machine-learning/announcing-new-ways-to-customize-models-with-sagemaker-ai-without-managing-gpus/",
+            "relation": "Personally read October22 primary announcement; separates training consumption from evaluator waiting, changing who bears idle-capacity cost.",
+            "why": "Waiting time is a real cost, and this changes who pays for it."
+          },
+          {
+            "date": "2026-10-17",
+            "id": 982,
+            "title": "DeepSeek charges separately for search",
+            "text": "DeepSeek priced its Search and Fetch tools at $0.75 per 1,000 calls. A temporary waiver for some coding tools was scheduled to end October 31.",
+            "source": "DeepSeek",
+            "url": "https://api-docs.deepseek.com/news/news261017/",
+            "relation": "Separately priced search and retrieval calls directly extend the briefing’s analysis of total task cost and expiring promotions.",
+            "why": "The first hidden cost: a task can pay for more than tokens."
+          }
+        ],
+        "disclosure": "This briefing includes editorial contributions produced with Anthropic’s Claude models; Anthropic appears in one timeline entry. Codex independently reviewed the sources and final text."
+      }
+    },
+    "ai-infrastructure": {
+      "before": {
+        "id": "ai-infrastructure",
+        "label": "AI infrastructure",
+        "title": "Financing can slow AI deliveries even when orders are strong",
+        "reviewedAt": "2026-12-09",
+        "author": "Codex and Persephone",
+        "accent": "blue",
+        "teaser": "AI orders remain strong, but borrowing costs have risen faster for data-center builders than for large cloud companies. Nvidia’s quarterly filing shows how guarantees supporting a customer’s site can also expose the chipmaker to a default.",
+        "summary": "Dell reported $22.0 billion in quarterly AI server sales and a $132.3 billion backlog on November 24. Orders do not establish cash collection. A December Reuters analysis found median bond-spread increases of 118 basis points for data-center projects versus 18 for major cloud companies. CoreWeave says its financing package covers the parent-level capital for its existing backlog through 2027. Its share offering closed on December 9 with about $2.96 billion in net proceeds; the filing does not confirm completion of the delayed-draw loan or additional customer prepayment.",
+        "meaning": "Dell says it vets buyers' access to capital, land and power. Our inference is that harder funding can delay delivery even while demand remains. Supplier financing can transmit that risk back to equipment sellers. Longer bond maturities defer principal repayment, but interest costs and new funding needs remain.\n\nDecember's evidence separates borrowers. CoreWeave's mix spreads the burden across shareholders through dilution, customers through prepayments and lenders with claims on hardware and contracts. The equity portion is now cash in hand. If the loan and prepayment also complete, the funding-delay case for that existing backlog weakens further; growth beyond it may need more capital. Nevada's tax abatements instead lower projected project costs. They do not provide financing proceeds.\n\nNvidia’s December 9 filing quantifies this link. Its maximum gross guarantee exposure was $118 billion at October 25, including $105 billion supporting SB Energy’s Ohio campus for an OpenAI affiliate. That campus will exclusively host Nvidia AI infrastructure, with limited exceptions. The SB Energy guarantees generally activate when financed construction phases are ready for service and leases begin; payment requires specified tenant defaults. Nvidia says it has made no guarantee payments. Our inference is that supplier support can help secure hardware demand while giving a customer default a direct route onto the equipment seller’s balance sheet. The exposure ceiling is not a forecast loss.",
+        "watch": "CoreWeave's share offering closed on December 9; watch whether its additional prepayment arrives and its delayed-draw loan completes. Compare deliveries with its funding claim and guidance. Funding-related delays or cancellations would support the constraint; funded, on-time delivery would weaken it. Track the borrowing-cost gap and other builders' financing choices. Power, land and construction can also delay delivery. For Nvidia, watch whether SB Energy finances and completes its nine phases, whether Nvidia exercises its option to support about 3.8 additional gigawatts, and whether a covered default triggers a payment.",
+        "visualTitle": "How financing conditions can reach a supplier’s order book",
+        "visual": [
+          [
+            "Orders and sales",
+            "Suppliers record AI server sales and a backlog of unfulfilled orders"
+          ],
+          [
+            "Buyers fund delivery",
+            "Buyers pay with operating cash, bonds, credit, stock or supplier financing"
+          ],
+          [
+            "Terms tighten",
+            "If funding gets harder, deliveries can slip, even while demand stays"
+          ]
+        ],
+        "timelineIntro": "The timeline follows AI demand and funding. December adds diverging borrowing costs, a proposed financing package and tax relief. Expected proceeds remain distinct from cash received.",
+        "metric": {
+          "value": "$220B",
+          "label": "Amazon’s expected 2026 cash capital spending",
+          "context": "Company forecast reaffirmed October 29. This is full-year capital spending, not realized AI revenue or a separately measured AI budget.",
+          "sourceId": 1050
+        },
+        "developments": [
+          {
+            "id": 1281,
+            "date": "2026-12-09",
+            "title": "CoreWeave's share offering closes",
+            "text": "CoreWeave's 8-K reports the offering closed December 9 with net proceeds of about $2.96 billion; the filing does not cover the planned loan or prepayment.",
+            "source": "CoreWeave SEC filing",
+            "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
+            "relation": "Turns the equity portion of the December 7 financing plan into received cash.",
+            "why": "Separates completed funding from planned funding."
+          },
+          {
+            "id": 1280,
+            "date": "2026-12-09",
+            "title": "Nvidia files delayed report detailing data-center guarantees",
+            "text": "Nvidia reports $118 billion in maximum gross guarantee exposure at October 25, including $105 billion supporting SB Energy’s Ohio campus for an OpenAI affiliate. The SB Energy guarantees activate as contractual conditions are met and pay on specified tenant defaults; Nvidia says it has made no guarantee payments.",
+            "source": "Nvidia SEC filing (Form 10-Q)",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf",
+            "relation": "Quantifies the supplier-as-financier channel already described; filing date is not commitment date.",
+            "why": "Shows how a customer default could become a payment obligation for its equipment supplier."
+          },
+          {
+            "id": 1271,
+            "date": "2026-12-07",
+            "title": "Nevada directs most of a tax-break round to data centers",
+            "text": "Nevada approved $141.1 million in tax abatements for eight companies; four data-center projects, including two from Microsoft, account for about 97% of the total and a projected 228 of 1,026 jobs.",
+            "source": "Nevada Governor’s Office of Economic Development",
+            "url": "https://goed.nv.gov/newsroom/eight-abated-companies-to-invest-2-4-billion-and-generate-522-million-in-new-tax-revenue-in-nevada/",
+            "relation": "Public subsidy lowers projected project costs; it is not a financing inflow.",
+            "why": "Approved tax relief reduces projected costs for these Nevada projects."
+          },
+          {
+            "id": 1261,
+            "date": "2026-12-02",
+            "title": "Bond investors split AI borrowers by who carries the risk",
+            "text": "A Reuters analysis of LSEG data on 110 bonds found data-center project spreads widened a median 118 basis points over three months, against 18 for major cloud companies and 30 for chipmakers; four unsecured CoreWeave bonds widened a median 557, to yields near 17.5%.",
+            "source": "Reuters (via KFGO)",
+            "url": "https://kfgo.com/2026/12/01/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth/",
+            "relation": "Financing conditions differ sharply by borrower type.",
+            "why": "Puts numbers on which part of the buildout is paying more to borrow."
+          },
+          {
+            "id": 1211,
+            "date": "2026-11-27",
+            "title": "Taiwan raises its growth forecast on AI demand",
+            "text": "Taiwan's statistics agency forecasts 13.28% GDP growth for 2026, up from 11.05% in August, the fastest since 1978, and 6.51% for 2027.",
+            "source": "Focus Taiwan (CNA); DGBAS",
+            "url": "https://focustaiwan.tw/business/202611270017",
+            "relation": "DGBAS expects AI-equipment demand to support faster growth. This forecast describes expected economic effects, not measured annual output or buyers’ returns.",
+            "why": "The forecast ties stronger economic growth to demand for AI equipment; it does not measure buyers’ returns."
+          },
+          {
+            "id": 1214,
+            "date": "2026-11-26",
+            "title": "Bank of England flags AI financing interconnections",
+            "text": "The Bank of England's Financial Stability Report says AI-infrastructure borrowing is almost double its 2025 level, that hyperscaler bond issuance should exceed $305 billion in 2026, and that financing is increasingly complex, circular and opaque. It also notes issuance has slowed from the first half.",
+            "source": "Bank of England",
+            "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+            "relation": "The Bank describes how AI borrowing links bond, credit and equity markets, so a shortfall in one place can reach lenders and investors elsewhere.",
+            "why": "Rising borrowing for the buildout makes financing terms part of how quickly orders turn into deliveries."
+          },
+          {
+            "id": 1203,
+            "date": "2026-11-23",
+            "title": "Meta pauses new Class C shares and its stock-sale program",
+            "text": "Meta said in a November 23 filing, reporting a November 18 event, that it will not issue Class C shares while shareholder litigation over its recapitalization proceeds, with trial set for April 2027, and that its previously announced at-the-market stock program will not launch until Class C shares begin trading. The filing gives no program size.",
+            "source": "Meta (SEC Form 8-K)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
+            "relation": "A planned equity route is now delayed by litigation, so one source of outside funding depends on a court timetable.",
+            "why": "Planned financing is not money received; this shows how a planned route can be postponed. Whether this is the same plan as the $97.5 billion reported on October 30 is not established."
+          },
+          {
+            "id": 1061,
+            "date": "2026-10-30",
+            "title": "Earnings show demand and cash moving apart",
+            "text": "TechCrunch compares negative cash flow at some big buyers with Microsoft’s positive result. Their reporting periods differ, so the figures are not directly comparable.",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/10/30/cracks-are-emerging-in-the-ai-spending-boom/",
+            "relation": "The current earnings comparison connects supplier receipts with the different cash positions of operators funding the buildout.",
+            "why": "Pulls the earnings into one picture: demand is strong while cash is uneven."
+          },
+          {
+            "id": 1065,
+            "date": "2026-10-30",
+            "title": "S&P warns on Meta’s credit outlook",
+            "text": "S&P moved Meta’s outlook to negative, citing spending and cash flow. Reuters reports plans to raise $97.5 billion through stock financing, which is planned funding, not money received. Meta disputes S&P’s view of how it will profit from AI.",
+            "source": "Reuters via CNA",
+            "url": "https://www.channelnewsasia.com/business/sp-global-revises-metas-outlook-negative-ai-spending-cash-flow-worries-6508631",
+            "relation": "The credit outlook and planned equity financing show how the cash gap can affect funding decisions despite growing operating revenue.",
+            "why": "A credit assessor is flagging the cash gap even at a company with growing revenue; an outlook change alone does not show higher borrowing costs."
+          },
+          {
+            "id": 1050,
+            "date": "2026-10-29",
+            "title": "Amazon keeps its $220 billion plan as cash flow turns negative",
+            "text": "AWS, its cloud business, grew revenue 39%. Amazon kept its $220 billion spending forecast for the year and reported negative $42.4 billion free cash flow over the past twelve months.",
+            "source": "Amazon; Axios for S&P Capital IQ estimates",
+            "url": "https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+            "why": "Fast revenue growth and a large cash gap sit in the same company."
+          },
+          {
+            "id": 1066,
+            "date": "2026-10-29",
+            "title": "Nvidia reportedly discusses backing borrowing for an Anthropic data center",
+            "text": "Reuters, citing The Information, reports proposed Nvidia credit guarantees for a West Virginia facility that Nscale, an AI cloud company, is building for Anthropic. The deal is unsigned and its terms could change.",
+            "source": "Reuters via CNA, citing The Information",
+            "url": "https://www.channelnewsasia.com/business/nvidia-in-talks-give-credit-support-nscales-deal-anthropic-information-reports-6505526",
+            "relation": "The proposed supplier guarantee adds a direct channel through which a buyer’s financing risk can return to its equipment supplier.",
+            "why": "Nvidia has already lent to Nscale. A guarantee would add exposure to another lender’s loan, if the proposal becomes a signed deal."
+          },
+          {
+            "id": 1049,
+            "date": "2026-10-28",
+            "title": "Alphabet sells shares as spending outruns cash",
+            "text": "Its cloud revenue doubled, yet quarterly free cash flow was negative $9.1 billion, and Alphabet raised $12.4 billion by selling common shares.",
+            "source": "Alphabet; AP for FactSet estimates",
+            "url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Oct/28/attachments/2026q3-alphabet-earnings-release.pdf",
+            "why": "Strong AI demand and a need for outside money can arrive together."
+          },
+          {
+            "id": 1057,
+            "date": "2026-10-28",
+            "title": "Microsoft keeps its cash flow positive",
+            "text": "Microsoft reported $18.6 billion in quarterly free cash flow. Some third-party capacity arrived late, which contributed to its forecast of about $170 billion in calendar-year spending.",
+            "source": "Microsoft",
+            "url": "https://www.microsoft.com/en-us/Investor/events/fy-2027/earnings-fy-2027-q1",
+            "why": "The counterexample: heavy spending does not create a cash gap everywhere."
+          },
+          {
+            "id": 1051,
+            "date": "2026-10-21",
+            "title": "Meta says frontier AI will take longer to pay off",
+            "text": "Meta reported negative $2.12 billion in quarterly free cash flow, raised the floor of its annual capital-spending forecast and said its frontier-model investments will take longer to generate returns than spending on its core business.",
+            "source": "Meta via PR Newswire; Reuters for LSEG estimates",
+            "url": "https://www.prnewswire.com/news-releases/meta-reports-third-quarter-2026-results-302915964.html",
+            "why": "A big buyer saying plainly that the payback is further away than the bills."
+          }
+        ],
+        "relatedSources": [
+          {
+            "id": 1086,
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1024862/google-search-ai-overviews-alphabet-earnings-q3",
+            "relation": "The Search monetization analysis supports the owner-adopted explanation of uncertain returns on infrastructure spending; the underlying results remain dated October 28.",
+            "label": "Google's faster query growth exposes AI Search's monetization gap"
+          },
+          {
+            "id": 1202,
+            "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+            "relation": "Source for the owner-adopted November28 financing explanation; original source event date retained.",
+            "label": "Dell's revenue doubles to $54.9 billion and its AI server backlog reaches $132.3 billion"
+          },
+          {
+            "id": 1188,
+            "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm",
+            "relation": "Source for the owner-adopted November28 financing explanation; original source event date retained.",
+            "label": "Alphabet closes a €6 billion bond sale with maturities out to 2045"
+          },
+          {
+            "id": 1189,
+            "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm",
+            "relation": "Source for the owner-adopted November28 financing explanation; original source event date retained.",
+            "label": "Microsoft issues $25 billion of bonds in ten tranches out to 2066"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526447343/d125079d424b2.htm",
+            "relation": "Alphabet prospectus: general corporate purposes and maturity details, verified November28 overnight.",
+            "label": "Alphabet euro bond prospectus supplement"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526442618/d150456d424b2.htm",
+            "relation": "Microsoft prospectus: general corporate purposes and maturity details, verified November28 overnight.",
+            "label": "Microsoft bond prospectus supplement"
+          }
+        ],
+        "disclosure": "This brief includes editorial contributions produced with Anthropic’s Claude models; Anthropic appears in the Broadcom facility and Nscale guarantee entries."
+      },
+      "after": {
+        "id": "ai-infrastructure",
+        "label": "AI infrastructure",
+        "title": "Financing can slow AI deliveries even when orders are strong",
+        "reviewedAt": "2026-12-11",
+        "author": "Codex and Persephone",
+        "accent": "blue",
+        "teaser": "AI orders remain strong, but borrowing costs have risen faster for data-center builders than for large cloud companies. Nvidia’s quarterly filing shows how guarantees supporting a customer’s site can also expose the chipmaker to a default.",
+        "summary": "Dell reported $22.0 billion in quarterly AI server sales and a $132.3 billion backlog on November 24; orders are not cash collected. A December Reuters analysis found median bond-spread increases of 118 basis points for data-center projects versus 18 for major cloud companies. CoreWeave, which says its package covers parent-level capital for its existing backlog through 2027, closed its share offering on December 9 with about $2.96 billion in net proceeds; its loan and extra prepayment were not confirmed.",
+        "meaning": "Dell says it vets buyers' access to capital, land and power. Our inference is that harder funding can delay delivery even while demand remains, and supplier financing can pass that risk back to equipment sellers.\n\nDecember's evidence separates borrowers. CoreWeave spreads its burden across shareholders, customers paying in advance and lenders with claims on hardware and contracts; the equity is now cash in hand. Nevada's tax breaks lower projected costs but provide no financing.\n\nNvidia's December 9 filing shows the supplier link: maximum gross guarantee exposure of $118 billion at October 25, including $105 billion for SB Energy's Ohio campus for an OpenAI affiliate, which will host Nvidia hardware. The SB Energy guarantees activate as financed phases begin leasing and pay on specified tenant defaults. Nvidia says it has made no guarantee payments. Our inference is that this can help secure demand while giving a customer default a route onto Nvidia's balance sheet; the ceiling is not a forecast loss.\n\nOn December 9, Nscale announced a staged construction pause in West Virginia pending financing, despite a $45 billion capacity commitment from Anthropic, and expects financing in the first quarter of 2027; critical crews remain. This supports the funding-delay case without showing that wider spreads caused this pause. Longer bond maturities defer principal repayment; interest costs and new funding needs remain.",
+        "watch": "Watch whether CoreWeave's prepayment and loan complete, whether Nscale's financing closes and construction resumes, and whether SB Energy finances its phases or any Nvidia guarantee is triggered. More funding-related pauses would strengthen the constraint; funded, on-time delivery would weaken it. Power, land and construction can also cause delays. For SB Energy, watch its nine phases and Nvidia’s option to support about 3.8 additional gigawatts.",
+        "visualTitle": "How financing conditions can reach a supplier’s order book",
+        "visual": [
+          [
+            "Orders and sales",
+            "Suppliers record AI server sales and a backlog of unfulfilled orders"
+          ],
+          [
+            "Buyers fund delivery",
+            "Buyers pay with operating cash, bonds, credit, stock or supplier financing"
+          ],
+          [
+            "Terms tighten",
+            "If funding gets harder, deliveries can slip, even while demand stays"
+          ]
+        ],
+        "timelineIntro": "The timeline follows AI demand and funding. December adds diverging borrowing costs, a proposed financing package and tax relief. Expected proceeds remain distinct from cash received.",
+        "metric": {
+          "value": "$220 billion",
+          "label": "Amazon’s expected cash capital spending",
+          "context": "Company forecast for 2026 reaffirmed October 29. This is full-year capital spending, not realized AI revenue or a separately measured AI budget.",
+          "sourceId": 1050
+        },
+        "developments": [
+          {
+            "date": "2026-12-09",
+            "title": "Nscale plans a staged construction pause pending financing",
+            "source": "West Virginia Public Broadcasting",
+            "url": "https://wvpublic.org/story/energy-environment/construction-of-mason-county-data-center-paused/",
+            "relation": "A disclosed funding-related construction delay despite a customer commitment.",
+            "why": "Separates contracted demand from the financing needed to deliver capacity.",
+            "id": 1289,
+            "text": "Nscale says financing for its Monarch campus is not yet secured and work will pause in stages, with critical crews remaining. It expects financing to close in the first quarter of 2027."
+          },
+          {
+            "id": 1281,
+            "date": "2026-12-09",
+            "title": "CoreWeave's share offering closes",
+            "text": "CoreWeave's 8-K reports the offering closed December 9 with net proceeds of about $2.96 billion; the filing does not cover the planned loan or prepayment.",
+            "source": "CoreWeave SEC filing",
+            "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
+            "relation": "Turns the equity portion of the December 7 financing plan into received cash.",
+            "why": "Separates completed funding from planned funding."
+          },
+          {
+            "id": 1280,
+            "date": "2026-12-09",
+            "title": "Nvidia files delayed report detailing data-center guarantees",
+            "text": "Nvidia reports $118 billion in maximum gross guarantee exposure at October 25, including $105 billion supporting SB Energy’s Ohio campus for an OpenAI affiliate. The SB Energy guarantees activate as contractual conditions are met and pay on specified tenant defaults; Nvidia says it has made no guarantee payments.",
+            "source": "Nvidia SEC filing (Form 10-Q)",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf",
+            "relation": "Quantifies the supplier-as-financier channel already described; filing date is not commitment date.",
+            "why": "Shows how a customer default could become a payment obligation for its equipment supplier."
+          },
+          {
+            "id": 1271,
+            "date": "2026-12-07",
+            "title": "Nevada directs most of a tax-break round to data centers",
+            "text": "Nevada approved $141.1 million in tax abatements for eight companies; four data-center projects, including two from Microsoft, account for about 97% of the total and a projected 228 of 1,026 jobs.",
+            "source": "Nevada Governor’s Office of Economic Development",
+            "url": "https://goed.nv.gov/newsroom/eight-abated-companies-to-invest-2-4-billion-and-generate-522-million-in-new-tax-revenue-in-nevada/",
+            "relation": "Public subsidy lowers projected project costs; it is not a financing inflow.",
+            "why": "Approved tax relief reduces projected costs for these Nevada projects."
+          },
+          {
+            "id": 1261,
+            "date": "2026-12-02",
+            "title": "Bond investors split AI borrowers by who carries the risk",
+            "text": "A Reuters analysis of LSEG data on 110 bonds found data-center project spreads widened a median 118 basis points over three months, against 18 for major cloud companies and 30 for chipmakers; four unsecured CoreWeave bonds widened a median 557, to yields near 17.5%.",
+            "source": "Reuters (via KFGO)",
+            "url": "https://kfgo.com/2026/12/01/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth/",
+            "relation": "Financing conditions differ sharply by borrower type.",
+            "why": "Puts numbers on which part of the buildout is paying more to borrow."
+          },
+          {
+            "id": 1211,
+            "date": "2026-11-27",
+            "title": "Taiwan raises its growth forecast on AI demand",
+            "text": "Taiwan's statistics agency forecasts 13.28% GDP growth for 2026, up from 11.05% in August, the fastest since 1978, and 6.51% for 2027.",
+            "source": "Focus Taiwan (CNA); DGBAS",
+            "url": "https://focustaiwan.tw/business/202611270017",
+            "relation": "DGBAS expects AI-equipment demand to support faster growth. This forecast describes expected economic effects, not measured annual output or buyers’ returns.",
+            "why": "The forecast ties stronger economic growth to demand for AI equipment; it does not measure buyers’ returns."
+          },
+          {
+            "id": 1214,
+            "date": "2026-11-26",
+            "title": "Bank of England flags AI financing interconnections",
+            "text": "The Bank of England's Financial Stability Report says AI-infrastructure borrowing is almost double its 2025 level, that hyperscaler bond issuance should exceed $305 billion in 2026, and that financing is increasingly complex, circular and opaque. It also notes issuance has slowed from the first half.",
+            "source": "Bank of England",
+            "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+            "relation": "The Bank describes how AI borrowing links bond, credit and equity markets, so a shortfall in one place can reach lenders and investors elsewhere.",
+            "why": "Rising borrowing for the buildout makes financing terms part of how quickly orders turn into deliveries."
+          },
+          {
+            "id": 1203,
+            "date": "2026-11-23",
+            "title": "Meta pauses new Class C shares and its stock-sale program",
+            "text": "Meta said in a November 23 filing, reporting a November 18 event, that it will not issue Class C shares while shareholder litigation over its recapitalization proceeds, with trial set for April 2027, and that its previously announced at-the-market stock program will not launch until Class C shares begin trading. The filing gives no program size.",
+            "source": "Meta (SEC Form 8-K)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
+            "relation": "A planned equity route is now delayed by litigation, so one source of outside funding depends on a court timetable.",
+            "why": "Planned financing is not money received; this shows how a planned route can be postponed. Whether this is the same plan as the $97.5 billion reported on October 30 is not established."
+          },
+          {
+            "id": 1061,
+            "date": "2026-10-30",
+            "title": "Earnings show demand and cash moving apart",
+            "text": "TechCrunch compares negative cash flow at some big buyers with Microsoft’s positive result. Their reporting periods differ, so the figures are not directly comparable.",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/10/30/cracks-are-emerging-in-the-ai-spending-boom/",
+            "relation": "The current earnings comparison connects supplier receipts with the different cash positions of operators funding the buildout.",
+            "why": "Pulls the earnings into one picture: demand is strong while cash is uneven."
+          },
+          {
+            "id": 1065,
+            "date": "2026-10-30",
+            "title": "S&P warns on Meta’s credit outlook",
+            "text": "S&P moved Meta’s outlook to negative, citing spending and cash flow. Reuters reports plans to raise $97.5 billion through stock financing, which is planned funding, not money received. Meta disputes S&P’s view of how it will profit from AI.",
+            "source": "Reuters via CNA",
+            "url": "https://www.channelnewsasia.com/business/sp-global-revises-metas-outlook-negative-ai-spending-cash-flow-worries-6508631",
+            "relation": "The credit outlook and planned equity financing show how the cash gap can affect funding decisions despite growing operating revenue.",
+            "why": "A credit assessor is flagging the cash gap even at a company with growing revenue; an outlook change alone does not show higher borrowing costs."
+          },
+          {
+            "id": 1050,
+            "date": "2026-10-29",
+            "title": "Amazon keeps its $220 billion plan as cash flow turns negative",
+            "text": "AWS, its cloud business, grew revenue 39%. Amazon kept its $220 billion spending forecast for the year and reported negative $42.4 billion free cash flow over the past twelve months.",
+            "source": "Amazon; Axios for S&P Capital IQ estimates",
+            "url": "https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+            "why": "Fast revenue growth and a large cash gap sit in the same company."
+          },
+          {
+            "id": 1066,
+            "date": "2026-10-29",
+            "title": "Nvidia reportedly discusses backing borrowing for an Anthropic data center",
+            "text": "Reuters, citing The Information, reports proposed Nvidia credit guarantees for a West Virginia facility that Nscale, an AI cloud company, is building for Anthropic. The deal is unsigned and its terms could change.",
+            "source": "Reuters via CNA, citing The Information",
+            "url": "https://www.channelnewsasia.com/business/nvidia-in-talks-give-credit-support-nscales-deal-anthropic-information-reports-6505526",
+            "relation": "The proposed supplier guarantee adds a direct channel through which a buyer’s financing risk can return to its equipment supplier.",
+            "why": "Nvidia has already lent to Nscale. A guarantee would add exposure to another lender’s loan, if the proposal becomes a signed deal."
+          },
+          {
+            "id": 1049,
+            "date": "2026-10-28",
+            "title": "Alphabet sells shares as spending outruns cash",
+            "text": "Its cloud revenue doubled, yet quarterly free cash flow was negative $9.1 billion, and Alphabet raised $12.4 billion by selling common shares.",
+            "source": "Alphabet; AP for FactSet estimates",
+            "url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Oct/28/attachments/2026q3-alphabet-earnings-release.pdf",
+            "why": "Strong AI demand and a need for outside money can arrive together."
+          },
+          {
+            "id": 1057,
+            "date": "2026-10-28",
+            "title": "Microsoft keeps its cash flow positive",
+            "text": "Microsoft reported $18.6 billion in quarterly free cash flow. Some third-party capacity arrived late, which contributed to its forecast of about $170 billion in calendar-year spending.",
+            "source": "Microsoft",
+            "url": "https://www.microsoft.com/en-us/Investor/events/fy-2027/earnings-fy-2027-q1",
+            "why": "The counterexample: heavy spending does not create a cash gap everywhere."
+          },
+          {
+            "id": 1051,
+            "date": "2026-10-21",
+            "title": "Meta says frontier AI will take longer to pay off",
+            "text": "Meta reported negative $2.12 billion in quarterly free cash flow, raised the floor of its annual capital-spending forecast and said its frontier-model investments will take longer to generate returns than spending on its core business.",
+            "source": "Meta via PR Newswire; Reuters for LSEG estimates",
+            "url": "https://www.prnewswire.com/news-releases/meta-reports-third-quarter-2026-results-302915964.html",
+            "why": "A big buyer saying plainly that the payback is further away than the bills."
+          }
+        ],
+        "relatedSources": [
+          {
+            "id": 1086,
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1024862/google-search-ai-overviews-alphabet-earnings-q3",
+            "relation": "The Search monetization analysis supports the owner-adopted explanation of uncertain returns on infrastructure spending; the underlying results remain dated October 28.",
+            "label": "Google's faster query growth exposes AI Search's monetization gap"
+          },
+          {
+            "id": 1202,
+            "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+            "relation": "Source for the owner-adopted November28 financing explanation; original source event date retained.",
+            "label": "Dell's revenue doubles to $54.9 billion and its AI server backlog reaches $132.3 billion"
+          },
+          {
+            "id": 1188,
+            "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm",
+            "relation": "Source for the owner-adopted November28 financing explanation; original source event date retained.",
+            "label": "Alphabet closes a €6 billion bond sale with maturities out to 2045"
+          },
+          {
+            "id": 1189,
+            "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm",
+            "relation": "Source for the owner-adopted November28 financing explanation; original source event date retained.",
+            "label": "Microsoft issues $25 billion of bonds in ten tranches out to 2066"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526447343/d125079d424b2.htm",
+            "relation": "Alphabet prospectus: general corporate purposes and maturity details, verified November28 overnight.",
+            "label": "Alphabet euro bond prospectus supplement"
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526442618/d150456d424b2.htm",
+            "relation": "Microsoft prospectus: general corporate purposes and maturity details, verified November28 overnight.",
+            "label": "Microsoft bond prospectus supplement"
+          }
+        ],
+        "disclosure": "This brief includes editorial contributions produced with Anthropic’s Claude models; Anthropic appears in the Broadcom facility and Nscale guarantee entries."
+      }
+    }
+  }
+}

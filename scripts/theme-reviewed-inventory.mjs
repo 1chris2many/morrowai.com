@@ -164,3 +164,6 @@ reviewedIds.push(1281);
 
 // December10 source review:1283/1286 incorporated into evals;1284 no infrastructure financing change. Safety1285 and Kimi remain pending owner choice.
 reviewedIds.push(1283,1284,1286);
+
+// December11: independently reviewed and incorporated cost/pricing measures and Nscale financing pause. Other pending evidence remains.
+reviewedIds.push(1246,1274,1279,1289);

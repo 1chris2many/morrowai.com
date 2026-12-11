@@ -59,12 +59,12 @@
       "transcriptSha256": "2be0f4ec3c6db66673a1f5d0b65fb6554bfbaa4bb104b685ba27f773c0cd1287"
     },
     "ai-infrastructure": {
-      "hash": "1c3e57c005eca0cb532de01ec776a54f48e07d593038408a7b1e9d476373dee7",
-      "src": "audio/briefs/ai-infrastructure-1c3e57c005eca0cb.m4a",
-      "duration": 826.166,
-      "bytes": 14038826,
-      "sha256": "a418e79880d9bd7990e0e6eaba8efa57844c48c495ce7b4d7f1be0b8094e37c2",
-      "transcriptSha256": "cbd6820bec372aba1926929e338d8776a764f43fe216d62dddfcb3359b979c58"
+      "hash": "145be507f17a5ff335a3367d99dc84368a373aad99a6c18485396e66424461c3",
+      "src": "audio/briefs/ai-infrastructure-145be507f17a5ff3.m4a",
+      "duration": 835.594,
+      "bytes": 14199071,
+      "sha256": "ceb1d18273a1446198c27718c6b807d46b085e870afe80f11d42866fcec2d879",
+      "transcriptSha256": "8bcc17e98d7f93dc6b42c21111322b1c71f43cd41f2c7ba683d6ed40594721a1"
     },
     "evals": {
       "hash": "11ae46d09ab536a26666231cc02f3b71eac0e9e615eea1a4b42a5e2182b7a2da",
@@ -74,14 +74,6 @@
       "sha256": "db6e68fc196917e8567101b20d5f91bcbf92a6f86c1268fa8228a28894215d4f",
       "transcriptSha256": "cc3b9186bf3c581f0a52dc7b13990f59006a3a2785929d6a1efa426f2f5a0342"
     },
-    "agent-economics": {
-      "hash": "02035f8e59ba053048bc91bfa3e69e22b7999886ad1e1ac5af737619722e5f49",
-      "src": "audio/briefs/agent-economics-02035f8e59ba0530.m4a",
-      "duration": 599.679,
-      "bytes": 10172963,
-      "sha256": "c790afe4ec7790959afee5cbb72c094db7d0e27a32b2a10df5fa186a75898e48",
-      "transcriptSha256": "fc8de66c40e7f3e54fb7bc139e23dd011eb6135e3185e814cf4c0d34fcbd1c78"
-    },
     "open-weights": {
       "hash": "316f66f477265b4d89abee8467d54fe3d28bca966fb00a9afd0b653d28d3ab4f",
       "src": "audio/briefs/open-weights-316f66f477265b4d.m4a",
@@ -89,6 +81,14 @@
       "bytes": 8188576,
       "sha256": "dd4b972cb88db20e3423fa74f58c5989b8e3095d5a211bf708b8f0ecea65d56a",
       "transcriptSha256": "541715395e6334dbee5826b96c4bebb767350b480e6648bc320e7363deddf945"
+    },
+    "agent-economics": {
+      "hash": "9799d9d7ed93b52b5d54c4f3d64568f78825dcc14e0d3c640f49e74e447bd7f2",
+      "src": "audio/briefs/agent-economics-9799d9d7ed93b52b.m4a",
+      "duration": 746.011,
+      "bytes": 12688967,
+      "sha256": "d050cd850ebece303631a3b244df2f6e0d1e8b87ca3d723879b37c37078441cb",
+      "transcriptSha256": "c32b7d24053e6d97f3ac57dc4431f788ccf5faa95448ada534ba718add1efc26"
     }
   }
 }
