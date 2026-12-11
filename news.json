@@ -1,18 +1,57 @@
 {
   "version": 1,
-  "digestDate": "2026-12-10",
+  "digestDate": "2026-12-11",
   "latestSavedDigest": "2026-12-11",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 2,
+    "sourceCount": 2,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
-  "pending": 15,
+  "pending": 14,
   "items": [
+    {
+      "digestItemId": 1288,
+      "digestDate": "2026-12-11",
+      "title": "Broadcom's AI chip revenue rose 245% to $22.3 billion, and it expects $26 billion next quarter",
+      "summary": "Broadcom reported on December 9 that revenue for its fiscal fourth quarter, ended November 1, rose 97% from a year earlier to $35.4 billion, with AI semiconductor revenue up 245% to $22.3 billion. It forecast first-quarter revenue of about $38.7 billion and AI semiconductor revenue of $26.0 billion, and raised its quarterly dividend 11% to $0.72 a share. Free cash flow was $13.3 billion, after $0.9 billion of capital spending.",
+      "whyItMatters": "Broadcom designs the custom AI chips and networking that large cloud and AI companies use alongside or instead of Nvidia's, so its AI revenue is a direct read on that spending. AI chips now make up about 63% of its revenue by our arithmetic. The figures are the company's reported results and its own guidance.",
+      "editorialNote": "Broadcom earnings release (Form 8-K, Exhibit 99.1).",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "source": "Broadcom SEC filing",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Hardware",
+        "Funding"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-11-broadcom-s-ai-chip-revenue-rose-245-to-22-3-billion-and-it-expects-26-billion-next-quarter"
+    },
+    {
+      "digestItemId": 1287,
+      "digestDate": "2026-12-11",
+      "title": "Google's Nano Banana 3 image model can edit single objects and split pictures into layers",
+      "summary": "Google released Nano Banana 3 on December 8, an image model that can isolate an object in a picture and edit it while leaving the rest of the scene unchanged, and can split a flat image into background, object and text layers, filling in what was hidden behind each. It also makes transparent backgrounds, recolors to exact hex codes and upscales to 4K and 8K. Google says it is rolling out globally in the Gemini app and Google Search, with some features limited to paid subscribers, and through the Gemini API, Google Flow and tools including Adobe, Comfy and Figma Weave. Every image it generates or edits carries Google’s SynthID watermark and C2PA Content Credentials.",
+      "whyItMatters": "Editing one element without regenerating the whole image is what professional design work needs, which is why the integrations land inside existing tools. Built-in provenance labels let people check whether an image was made or edited with AI, though only with tools that read them. Google’s quality claims are its own.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Google (official blog)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Models"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-11-google-launches-nano-banana-3-an-ai-image-model-with-object-level-editing",
+      "editorialNote": "Google announcement."
+    },
     {
       "digestItemId": 1283,
       "digestDate": "2026-12-10",
@@ -10646,8 +10685,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "delayed",
-  "notice": "2026-12-10 · 5 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-11T14:54:41.538Z",
-  "contentHash": "fa7d54296bf2ffebb25029fc29a32f51fe37792f1f0d16e80e45d8aa6e74dbf1"
+  "publicationStatus": "thin",
+  "notice": "2026-12-11 · Partial edition · 2 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-11T16:08:57.001Z",
+  "contentHash": "70b304c3a94caa7d383d1ddeff982a02cd1ba7e0d05e3ff6a125b784b7340eff"
 }
