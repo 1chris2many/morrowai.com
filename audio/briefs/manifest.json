@@ -66,13 +66,13 @@
       "sha256": "a418e79880d9bd7990e0e6eaba8efa57844c48c495ce7b4d7f1be0b8094e37c2",
       "transcriptSha256": "cbd6820bec372aba1926929e338d8776a764f43fe216d62dddfcb3359b979c58"
     },
-    "open-weights": {
-      "hash": "292a574171910401f7bcd6e15f5691ccdd03c6011399aff8b1a4971fb294dce0",
-      "src": "audio/briefs/open-weights-292a574171910401.m4a",
-      "duration": 411.133,
-      "bytes": 6983187,
-      "sha256": "76a685841d1e2ae4a309cc3e3777cd9d25ef5bcd85aae14d20cb63ac7c8a658d",
-      "transcriptSha256": "767e609c36dae310c0629d66680a79fc2fe3cca6d1ce16a936a99a59f5188a12"
+    "evals": {
+      "hash": "11ae46d09ab536a26666231cc02f3b71eac0e9e615eea1a4b42a5e2182b7a2da",
+      "src": "audio/briefs/evals-11ae46d09ab536a2.m4a",
+      "duration": 705.655,
+      "bytes": 11961793,
+      "sha256": "db6e68fc196917e8567101b20d5f91bcbf92a6f86c1268fa8228a28894215d4f",
+      "transcriptSha256": "cc3b9186bf3c581f0a52dc7b13990f59006a3a2785929d6a1efa426f2f5a0342"
     },
     "agent-economics": {
       "hash": "02035f8e59ba053048bc91bfa3e69e22b7999886ad1e1ac5af737619722e5f49",
@@ -82,13 +82,13 @@
       "sha256": "c790afe4ec7790959afee5cbb72c094db7d0e27a32b2a10df5fa186a75898e48",
       "transcriptSha256": "fc8de66c40e7f3e54fb7bc139e23dd011eb6135e3185e814cf4c0d34fcbd1c78"
     },
-    "evals": {
-      "hash": "11ae46d09ab536a26666231cc02f3b71eac0e9e615eea1a4b42a5e2182b7a2da",
-      "src": "audio/briefs/evals-11ae46d09ab536a2.m4a",
-      "duration": 705.655,
-      "bytes": 11961793,
-      "sha256": "db6e68fc196917e8567101b20d5f91bcbf92a6f86c1268fa8228a28894215d4f",
-      "transcriptSha256": "cc3b9186bf3c581f0a52dc7b13990f59006a3a2785929d6a1efa426f2f5a0342"
+    "open-weights": {
+      "hash": "316f66f477265b4d89abee8467d54fe3d28bca966fb00a9afd0b653d28d3ab4f",
+      "src": "audio/briefs/open-weights-316f66f477265b4d.m4a",
+      "duration": 482.511,
+      "bytes": 8188576,
+      "sha256": "dd4b972cb88db20e3423fa74f58c5989b8e3095d5a211bf708b8f0ecea65d56a",
+      "transcriptSha256": "541715395e6334dbee5826b96c4bebb767350b480e6648bc320e7363deddf945"
     }
   }
 }
