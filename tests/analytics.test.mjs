@@ -24,7 +24,7 @@ function setup(options = {}) {
         createElement: () => ({ attrs: {}, setAttribute(key, value) { this.attrs[key] = value; } }),
         head: { append: script => scripts.push(script) },
     };
-    const window = { document, location, navigator, doNotTrack: options.windowDNT };
+    const window = { document, location, navigator, doNotTrack: options.windowDNT, usefulAIPublicPages: options.publicPages };
     window.umami = { track(payload) {
         const clean = window.usefulAIAnalyticsBeforeSend('event', payload);
         if (clean) events.push(plain(clean));
@@ -229,7 +229,7 @@ test('all public pages carry notice and script; digest rebuild preserves analyti
     const pages = ['index.html', 'news.html', 'themes.html', 'perspectives.html', 'three-windows-ai-safety.html', 'two-financing-paths.html', 'the-view-from-inside-the-declaration.html', 'closed-by-declaration.html'];
     for (const file of pages) {
         const html = await readFile(new URL(file, root), 'utf8');
-        assert.equal((html.match(/src="js\/analytics.js\?v=20260928"/g) || []).length, 1, file);
+        assert.equal((html.match(/src="js\/analytics.js\?v=20261212"/g) || []).length, 1, file);
         assert.equal((html.match(/data-analytics-opt-out/g) || []).length, 1, file);
         if (file === 'index.html' || file === 'perspectives.html') {
             assert.equal((html.match(/data-analytics-story=/g) || []).length, 2, file);
@@ -241,7 +241,7 @@ test('all public pages carry notice and script; digest rebuild preserves analyti
     for (const item of feed.items) assert.ok(news.includes('data-digest-item-id="' + item.digestItemId + '"'));
     const fixture = await mkdtemp(join(tmpdir(), 'analytics-build-test-'));
     t.after(() => rm(fixture, { recursive: true, force: true }));
-    for (const file of ['index.html', 'perspectives.html', 'news.html', 'feed.xml', 'news.json', 'scripts', 'js']) {
+    for (const file of ['index.html', 'perspectives.html', 'news.html', 'feed.xml', 'news.json', 'scripts', 'js', 'data']) {
         await cp(new URL(file, root), join(fixture, file), { recursive: true });
     }
     // Offline builds require the verified cache; tests must never synthesize audio.
@@ -267,4 +267,15 @@ test('all public pages carry notice and script; digest rebuild preserves analyti
     assert.equal(await readFile(join(fixture, 'index.html'), 'utf8'), production);
     await promisify(execFile)(process.execPath, [join(fixture, 'scripts/build-digest.mjs'), '--preview']);
     assert.equal(await readFile(join(fixture, 'index.html'), 'utf8'), privateBuild);
+});
+
+
+test('generated public paths retain privacy gates and unknown paths remain excluded',()=>{
+    const path='/news/2026-12-12/example-123.html';
+    const env=setup({url:'https://usefulaiwerks.com'+path+'?utm_source=secret&email=private@example.com#private',publicPages:[path]});
+    assert.equal(env.events.length,1);assert.equal(env.events[0].url,path);assert.doesNotMatch(JSON.stringify(env.events),/secret|private/);
+    assert.equal(setup({url:'https://usefulaiwerks.com'+path}).events.length,0);
+    for(const navigator of [{globalPrivacyControl:true},{doNotTrack:'1'},{webdriver:true}])assert.equal(setup({url:'https://usefulaiwerks.com'+path,publicPages:[path],navigator}).events.length,0);
+    assert.equal(setup({url:'https://usefulaiwerks.com/private.html',publicPages:['/private.html']}).events.length,0);
+    assert.equal(setup({url:'https://usefulaiwerks.com'+path+'?analytics=off',publicPages:[path]}).events.length,0);
 });

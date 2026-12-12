@@ -2,6 +2,8 @@ import { selectNews, newsAnchor, freshnessMessage, sourceName, displaySource } f
 
 const status = document.getElementById('news-status');
 const list = document.getElementById('news-items');
+// Capture verified static permalinks before filters rebuild the cards.
+const permalinks=new Map([...list.querySelectorAll('[data-digest-item-id]')].map(card=>[Number(card.dataset.digestItemId),card.querySelector('[data-story-permalink]')?.href]));
 
 async function loadNews() {
     try {
@@ -159,6 +161,8 @@ async function loadNews() {
                     attribution.append(signup);
                     card.append(attribution);
                 }
+                const permalink=permalinks.get(item.digestItemId);
+                if(permalink){const p=document.createElement('p'),a=document.createElement('a');p.className='reading-note';a.href=permalink;a.textContent='Read this story →';a.dataset.storyPermalink='';p.append(a);card.append(p);}
                 list.append(card);
             }
         }

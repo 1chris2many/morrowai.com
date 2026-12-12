@@ -11,8 +11,10 @@ import { related } from '../scripts/theme-pages.mjs';
 import { lifecycle, asOf } from '../scripts/theme-lifecycle.mjs';
 
 const pages = ['index.html', 'themes.html', 'perspectives.html', 'news.html', 'three-windows-ai-safety.html', 'two-financing-paths.html', 'the-view-from-inside-the-declaration.html', 'closed-by-declaration.html'];
-const assets = ['css/news-first.css', 'css/style.css', 'css/blog.css', 'css/news.css', 'css/editorial.css', 'js/main.js', 'js/perspectives.js', 'js/news.js', 'js/news-model.js', 'js/analytics.js', 'js/brief-audio.js', 'news.json', 'feed.xml'];
+const assets = ['css/news-first.css', 'css/style.css', 'css/blog.css', 'css/news.css', 'css/editorial.css', 'js/main.js', 'js/perspectives.js', 'js/news.js', 'js/news-model.js', 'js/analytics.js', 'js/analytics-pages.js', 'js/brief-audio.js', 'news.json', 'feed.xml'];
 let server, browser, base;
+const discovery = JSON.parse(await readFile(new URL('../data/discovery-manifest.json', import.meta.url)));
+assets.push(...Object.keys(discovery.files));
 const feed = JSON.parse(await readFile(new URL('../news.json', import.meta.url)));
 before(async () => {
     if (process.env.SITE_URL) base = process.env.SITE_URL.replace(/\/?$/, '/');

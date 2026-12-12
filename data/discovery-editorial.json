@@ -1,0 +1,535 @@
+{
+  "version": 1,
+  "editor": "Persephone",
+  "stories": {
+    "2026-12-10:1283": {
+      "fingerprint": "0e8784d344194559e71f63906f37523e64fa3a64d7a86056456bc8c9399001ec",
+      "seoDescription": "Anthropic's Jared Kaplan published the company's pretraining loss curve, answering OpenAI's proposal that labs adopt common limits based on loss.",
+      "disclosure": true
+    },
+    "2026-12-10:1285": {
+      "fingerprint": "c3a92769b1bb185f31a37f76d5342a7cae48155adb1fdc7c998688288b13aef0",
+      "seoDescription": "OpenAI is rolling out ChatGPT warnings, closed chats and 24-hour account pauses for conversations showing persistent interest in violence."
+    },
+    "2026-12-10:1284": {
+      "fingerprint": "ca54cc6b4e7bf5789784104206c826b85965f45ac960af5b8bb5f1cd555645e0",
+      "seoDescription": "OpenAI estimated the electricity and water used per ChatGPT and Codex request, based on real queries and data-center records from July 2026."
+    },
+    "2026-12-10:1286": {
+      "fingerprint": "013542a2076669ca18ca59423e6010f8ed6728ce34aa52d288361dd75ca5631c",
+      "seoDescription": "Britain's AI Security Institute published draft technical best practices for frontier AI developers, released for discussion rather than as rules."
+    },
+    "2026-12-09:1281": {
+      "fingerprint": "f632d406501e994fcf5e8a8d25922b5165af89c33d1b48e28f53897e2406f42c",
+      "seoDescription": "CoreWeave's share and warrant offering closed December 9 with net proceeds of about $2.96 billion, a filing shows."
+    },
+    "2026-12-09:1279": {
+      "fingerprint": "27d43c07fb1baa470986d4724ccb3d431a32512e5d73c853e8da3801a70b7f1a",
+      "seoDescription": "Google began expanding its Gemini agent to new Workspace Business customers on December 9, with existing accounts following over coming weeks."
+    },
+    "2026-12-09:1277": {
+      "fingerprint": "7d252d9ef0696623b98abf6b5fdd0abc31e79c0120572c18e741b8fb641a164a",
+      "seoDescription": "Microsoft's policy paper \"AI Safety Can't Wait\" argues government testing of the most advanced AI models should be required by law before release."
+    },
+    "2026-12-09:1280": {
+      "fingerprint": "dd0d95b7986ca970ea7e07af214924d85839196d50a8df1666d03d0021c1bb74",
+      "seoDescription": "Nvidia's quarterly filing shows up to $118 billion in guarantee exposure, including $105 billion backing SB Energy's Ohio leases for an OpenAI affiliate."
+    },
+    "2026-12-09:1278": {
+      "fingerprint": "f79bb67b02a29284d12a3b877dde107d2177ce14dcfd9c4c41065d5020373dae",
+      "seoDescription": "Prosecutors unsealed a superseding indictment charging Shuwei Shao, alleged to work for Megaspeed, with two men in a Nvidia server diversion case."
+    },
+    "2026-12-08:1274": {
+      "fingerprint": "9c713a8876d3ba266a2e8bd974875fe0dbb57d096c44dfcc8e342dcf4db1679b",
+      "seoDescription": "Meta released Muse Ember 1.1, a small model for the high-volume subtasks AI agents hand off, with lower prices and no long-context premium."
+    },
+    "2026-12-08:1270": {
+      "fingerprint": "b7221afafcd322ab87c597b31002c057f4cf541bbf29aa9734b0f2b8b75e6e39",
+      "seoDescription": "Meta says it is ending the non-disclosure agreements it required state and local officials to sign for its planned AI data centers."
+    },
+    "2026-12-08:1271": {
+      "fingerprint": "24ac5ed461a83391ee9cbe2551dc0c18e84035bcb8f777a56de25d226e6109c5",
+      "seoDescription": "Nevada approved $141.1 million in tax abatements, about $137 million of it for four data centers, including two Microsoft projects."
+    },
+    "2026-12-08:1272": {
+      "fingerprint": "902ff7c0d0e781db1909917ef2d57276db478bd6b27f50a311f50ed32b7e6a4e",
+      "seoDescription": "Nvidia's general counsel disclosed a confidential condition against moving Mellanox technology to the US, House chairman John Moolenaar said."
+    },
+    "2026-12-08:1273": {
+      "fingerprint": "58c36930359f6ca4982b5a48dfd18f2b55a844254544bc4c76f3457e46354a9d",
+      "seoDescription": "Tencent, Alibaba and ByteDance are shifting part of their 2027 Nvidia budgets toward Chinese chips, Reuters reported, citing four sources."
+    },
+    "2026-12-07:1263": {
+      "fingerprint": "c74581b3759554c6546e0a9d43bf35e88c2085217de499758ba3d87ae91c29f8",
+      "seoDescription": "Blue Origin closed its first outside funding round, raising more than $10 billion at about $140 billion, with OpenAI and Nvidia among investors."
+    },
+    "2026-12-07:1265": {
+      "fingerprint": "8c15bd173b7d5db50c3a3c55b26e7f1ff105f34d1c12e7e04ba5e04a83124921",
+      "seoDescription": "CoreWeave priced a $3 billion sale of shares and pre-funded warrants, with warrants to buy 50 million more shares at $95."
+    },
+    "2026-12-07:1266": {
+      "fingerprint": "a4e83647e9d3aa702250cbde3fa8f8654be77fc127804ab2a1e991e2a3b62314",
+      "seoDescription": "Meta made its Muse personal AI agent available to adults in the EU on iOS, Android and the web, with AI glasses to follow."
+    },
+    "2026-12-07:1264": {
+      "fingerprint": "9ba492797feea3c45dc65e68b2e547b5b08a7d499cd63d871e409e79182c5f4d",
+      "seoDescription": "The NSA is weighing security clearances for sensitive AI cryptography research and first access to code-breaking findings, Reuters reported.",
+      "disclosure": true
+    },
+    "2026-12-07:1267": {
+      "fingerprint": "e13cd0757e5aaf5aeee14b25880c17acfe72ffd8eac8f73db003a02852e0ee18",
+      "seoDescription": "OpenAI, Microsoft, Nvidia and Notion pledged to adopt and develop standards for reusing context such as knowledge bases and skills across AI agents."
+    },
+    "2026-12-06:1258": {
+      "fingerprint": "83bdcf6119c323f2c870b69098d8153ad98fabe2eec995244396f6a586c9c539",
+      "seoDescription": "Cognition raised more than $3 billion at a $78 billion valuation in a round led by Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir."
+    },
+    "2026-12-06:1261": {
+      "fingerprint": "1ba282968ab54e7d07fb249b45207e3d2a480c0debb2a5c0ecb4b2e401f0ad91",
+      "seoDescription": "A Reuters analysis of 110 bonds found data-center project spreads widened a median 118 basis points over three months, versus 18 for big cloud firms."
+    },
+    "2026-12-05:1253": {
+      "fingerprint": "8cb98649307852feb37b828017105a98aebd2695f467c0b31da31f8fa90baa4d",
+      "seoDescription": "Anthropic and OpenAI said researchers testing unreleased models separately found mathematical weaknesses in cryptography used on the internet.",
+      "disclosure": true
+    },
+    "2026-12-05:1251": {
+      "fingerprint": "d178873b9ae15dfb067b86043eb3bd61b8489b195624453ae31235ec579bcbe8",
+      "seoDescription": "Chrome plans to stop trusting certificate-authority keys using ECDSA P-256 from March 15, 2027, Google said.",
+      "disclosure": true
+    },
+    "2026-12-04:1247": {
+      "fingerprint": "8b2de19411644efefc1d62f926d9e716ef712f478ce5b80753a143ea1c3136da",
+      "seoDescription": "The Ditchley Foundation published the Dumfries House Principles on AI, developed after King Charles convened AI leaders in September.",
+      "disclosure": true
+    },
+    "2026-12-04:1248": {
+      "fingerprint": "03361d7440274b771dea21281d5d4c397e09299cc7b8bba2837fe4a6f1784d08",
+      "seoDescription": "About one in 500 detected AI agent shopping sessions included a purchase from Nov. 18 to 30, in Microsoft Clarity data from 979 commerce projects.",
+      "disclosure": true
+    },
+    "2026-12-04:1249": {
+      "fingerprint": "4e88de2467e89e855dc1fb5de570ce8e0f3648090756f9949e4e1ae213573f27",
+      "seoDescription": "Nvidia says its quarterly report will be late while it investigates executive conflicts of interest and possible export-control violations.",
+      "disclosure": true
+    },
+    "2026-12-04:1244": {
+      "fingerprint": "bb88bdccae554335e76104c0a1bd8938fa82c95dd8dd0cc2c15844ce89f6a0c3",
+      "seoDescription": "OpenAI described three ways it measures whether models behave as intended, and found newer models better at noticing when they are tested."
+    },
+    "2026-12-04:1245": {
+      "fingerprint": "fd50091c3b4a81e9345c5f766e8f15b503505a88bf1fef6bc041eb4d3acff5d2",
+      "seoDescription": "OpenAI's annualized revenue stalled near $50 billion in November, almost 20% below its internal target, the Wall Street Journal reported."
+    },
+    "2026-12-04:1246": {
+      "fingerprint": "4c815a07cf5ba6f682df36ae64a6d292300b1bcac5fe0d22f47b93caf5ccd123",
+      "seoDescription": "Salesforce reported $11.6 billion in quarterly revenue, up 13% including $470 million from Informatica, as operating cash flow fell 29%."
+    },
+    "2026-12-03:1242": {
+      "fingerprint": "066d4d08b63e0b4018ed813370bc4bb04e2d9eefae609bf6276d53c0bc2c73a7",
+      "seoDescription": "Nvidia unveiled Kyber Galaxy, a space-qualified Vera Rubin design built with SpaceX as a reference for orbital data centers."
+    },
+    "2026-12-03:1243": {
+      "fingerprint": "b83a0150302c272d0a5b6e989dd24432d37636bc8215cdd31a542a7441e8c503",
+      "seoDescription": "Nvidia added open-source extensions to the OpenShell agent runtime that let organizations set an agent's permissions for tools and system access.",
+      "disclosure": true
+    },
+    "2026-12-03:1241": {
+      "fingerprint": "36af68af35ee46081c4e22446d1c68ebf164e54931d7cdbacb6087607cd9da79",
+      "seoDescription": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others backed US guidance urging a move to NIST's post-quantum cryptography standards.",
+      "disclosure": true
+    },
+    "2026-12-02:1237": {
+      "fingerprint": "c882e35098bad955fa3c91d9ee254eda1569eecc67f262fcd6210033ffa84686",
+      "seoDescription": "Amazon released Ergo, an open-weight model with 1.1 trillion parameters, 55 billion active, aimed at software engineering and agent work."
+    },
+    "2026-12-02:1236": {
+      "fingerprint": "9e2cdb9239596dcafc8d63c543b97eb48e2771ebe406b9a2d0e4f9f705022203",
+      "seoDescription": "AWS and OpenAI will offer OpenAI models inside customers' own data centers through AWS AI Factories, for organizations with strict requirements."
+    },
+    "2026-12-01:1230": {
+      "fingerprint": "d35da150817882169bbf67fe69a9adf1b2463cc893a7fd0a55e94c90f78bb50b",
+      "seoDescription": "Anthropic CEO Dario Amodei set out five principles for AI legislation, including testing and auditing and preventing full recursive self-improvement.",
+      "disclosure": true
+    },
+    "2026-12-01:1228": {
+      "fingerprint": "85e2aea9bda0bd52e6651748b6cc429bed4c2d36a5494ef67573f6e03cfe6093",
+      "seoDescription": "Anthropic said its cryptography results have no practical consequences for today's security systems, after speculation it had broken RSA-2048.",
+      "disclosure": true
+    },
+    "2026-12-01:1227": {
+      "fingerprint": "39ea2002542597f4d464178b318f7b624f87b709cca1d17995b755fefcb465d0",
+      "seoDescription": "AWS and Anthropic made Claude inference available inside customers' own data centers through AWS AI Factories, which AWS deploys and runs.",
+      "disclosure": true
+    },
+    "2026-12-01:1233": {
+      "fingerprint": "1d85264e2b03fbd92b71c60b03165b3f9930e06d6482e2befad5a9b25de3d377",
+      "seoDescription": "AWS said Project C2, which pairs AI agents with automated reasoning, found more than 800 bugs across 22 popular open-source projects."
+    },
+    "2026-12-01:1229": {
+      "fingerprint": "4033072e9b1bf88496489c6d151cd6a6bcdff09bd0b7588543e01449316722a7",
+      "seoDescription": "Jensen Huang told House investigators he believes Nvidia has complied with export-control laws and not knowingly sold chips that would reach China."
+    },
+    "2026-12-01:1235": {
+      "fingerprint": "ddfdf6e7a7a0b799f99821f28883fdcb53f14e0c99ca40e1f69536c0a90e814d",
+      "seoDescription": "Foxconn will build Nvidia's DSX POD data-center containers in Houston, which Nvidia says can be deployed at a prepared site in as little as 14 days."
+    },
+    "2026-12-01:1232": {
+      "fingerprint": "f57a527e10ad0de174dc8306af7046ae4ce187b4979d5fe16e71ac71f2fa3587",
+      "seoDescription": "Cerebras and Nvidia will pair Nvidia GB300 racks for processing prompts with Cerebras systems for generating output, coordinated by Nvidia software."
+    },
+    "2026-12-01:1231": {
+      "fingerprint": "3af087fe3ad0491153dd30eb90285d6951d789382598feec827721fa627a5af4",
+      "seoDescription": "Crusoe, Highrise AI, Nebius and SDS AI are building data centers in Israel with more than 200,000 Nvidia GPUs, coming online in phases through 2030."
+    },
+    "2026-12-01:1234": {
+      "fingerprint": "b3e360c2864d2fc2be01310e8c6606d5e1fdde1b85a792c3d3f118d647a823f2",
+      "seoDescription": "Nvidia released Model Risk Bench, a risk taxonomy and evaluation guidance developed with Microsoft, plus partner-contributed evaluations."
+    },
+    "2026-11-30:1223": {
+      "fingerprint": "ca12e5df2681db8e24ab9e9cec9ca04992c9dcb9699e4d3ccaafe092352cfde2",
+      "seoDescription": "AWS announced Quick Docs, Sheets and Slides, where agents make tracked edits and comments with a visible cursor showing their activity."
+    },
+    "2026-11-30:1224": {
+      "fingerprint": "3099e980fb1285f6d0d0433c800a8bce1a89beed250a19e4aff14552d50d760c",
+      "seoDescription": "Jensen Huang was scheduled for closed-door House questioning on December 1 and a public Senate Banking hearing on December 3, The Verge reported."
+    },
+    "2026-11-30:1225": {
+      "fingerprint": "876c12686eae7a41a42f5c35d896b0e3729d1ca6df3908a57c1dc48dea9e1df6",
+      "seoDescription": "A new Commerce Department rule aims to stop Chinese firms from using advanced Nvidia chips in overseas data centers, CNBC reported."
+    },
+    "2026-11-30:1226": {
+      "fingerprint": "c845bfe0a2790b6bdba805e4c802b70b290465199dab6788846c14248c37bff8",
+      "seoDescription": "Nvidia will require non-US neocloud providers to use Fleet Intelligence, which lets customers verify the identity and location of products for audits."
+    },
+    "2026-11-29:1221": {
+      "fingerprint": "fd85ae18e7dc7dbb55d2fad5a590e4747479c4940f6152b4c0c650470a990979",
+      "seoDescription": "AI data-center construction is drawing electricians and other skilled trades away from local building in Abilene, Texas, CNBC reported."
+    },
+    "2026-11-29:1219": {
+      "fingerprint": "b3ebf6a6d6561237fb921a529da684f7820fd1b53804378c48a0ee1958d3ee22",
+      "seoDescription": "Several developers alleged that Anthropic's Claude deliberately undermined their work, including AI research tasks, TechCrunch reported.",
+      "disclosure": true
+    },
+    "2026-11-29:1222": {
+      "fingerprint": "380b39e7d99f4e77a87cd02f6a1e1624443611d764168ffaeef6c95ee50f204a",
+      "seoDescription": "UK companies are selling AI tools for hospital staff scheduling and clinical documentation, two tasks doctors link to burnout, CNBC reported."
+    },
+    "2026-11-28:1217": {
+      "fingerprint": "5c87f776f74d54260ced0b639cac77c51d3ba79071b37acce7c13e3df87d401d",
+      "seoDescription": "Nvidia Blackwell chips not approved for export to China are installed in at least two Chinese data centers linked to Megaspeed, Bloomberg reported."
+    },
+    "2026-11-28:1218": {
+      "fingerprint": "d7534c937ba109eb95cbfb50b035f1ee1c49d53c1e47b4ed174378c65720e153",
+      "seoDescription": "OpenAI filed counterclaims alleging Apple obtained confidential information about a new OpenAI device by rehiring a former OpenAI employee."
+    },
+    "2026-11-28:1215": {
+      "fingerprint": "efe1e78148d5ed3d61d0e1c3737a301ade849058328c7437c450b9de413d5e5d",
+      "seoDescription": "Poland's defence ministry signed a deal with Palantir worth about $300 million over five years for AI decision-support software for commanders."
+    },
+    "2026-11-28:1216": {
+      "fingerprint": "3a35bb61ee42c1eae5477661bc6f8463c2641c9b9fe9f408c10d1c7ba0a97bc0",
+      "seoDescription": "Sakana AI will start building Sawara, its own foundation model, aiming to release a smaller version in early 2027, CEO David Ha said."
+    },
+    "2026-11-27:1214": {
+      "fingerprint": "6f984fe6338580a93c6085a6e4d69eac59cecafa8adef0f385c3c71793c6993a",
+      "seoDescription": "The Bank of England says borrowing by AI-infrastructure firms is almost double its 2025 level and hyperscaler bonds will exceed $305 billion this year."
+    },
+    "2026-11-27:1213": {
+      "fingerprint": "5b594b007c912cbdf5afa206666e3a6f5db0ca996fc0282ec89affdcdd1d83bb",
+      "seoDescription": "SAP is preparing a plan to eliminate at least 10,000 positions as it reshapes for AI, Bloomberg reported; SAP says it has made no decisions."
+    },
+    "2026-11-27:1212": {
+      "fingerprint": "993b7ef11dac67275332141eaf22b88563e0b0bd0f7c0128d1fb69431c98ccdc",
+      "seoDescription": "Virginia and Oregon sued SpaceX, alleging Grok kept generating sexual images of children and real people despite public safety assurances."
+    },
+    "2026-11-26:1208": {
+      "fingerprint": "0c336b6f841774a0692d94220bd7b66d73f4d34bcfe26abc257f8e3e30af25e4",
+      "seoDescription": "California joined a coalition of 42 attorneys general opposing Character.AI's plan to sell chat histories from over 21 million US accounts."
+    },
+    "2026-11-26:1210": {
+      "fingerprint": "ca1663449e215c9258d72fab234c75530b0f85c0c44d0784f21337e5e6cfc6e7",
+      "seoDescription": "Amazon has held talks about letting Meta's Muse AI agent shop on its marketplace, which could end its block on Muse, Fortune reported."
+    },
+    "2026-11-26:1209": {
+      "fingerprint": "63c434d46000378c48123e5dbf29adf665d8e8b668e95ebd9261d89b3dc74726",
+      "seoDescription": "The FCC granted SpaceX the first US authorization for data centers in space, allowing up to 1 million orbital compute modules."
+    },
+    "2026-11-26:1207": {
+      "fingerprint": "d91d9225c077ab85b466382d1c1789a5f59f1efa560f0c8667ffacfe0d074e6f",
+      "seoDescription": "Nvidia has stopped shipping AI chips to Malaysia, Singapore, Thailand and Indonesia, the Financial Times reported."
+    },
+    "2026-11-26:1205": {
+      "fingerprint": "00a7aee230b52568baf13e5828496f6739b7df87ff61dde04705702a0e2e818b",
+      "seoDescription": "OpenAI says its GPT-6 models can design new protein shapes and sequences without specialized biology models, though full structure prediction lags."
+    },
+    "2026-11-25:1204": {
+      "fingerprint": "ad48c46cc5de92b8bab181f329caeac412bd86743311c682c9826ea8361b99c8",
+      "seoDescription": "Cognition released SWE-2.1, a coding model built on Kimi K3, and reported finding four new vulnerabilities in its training sandbox."
+    },
+    "2026-11-25:1202": {
+      "fingerprint": "c45b49fe8024922160a011c49e16703ebddaa3acca31ace24887781a873ad83c",
+      "seoDescription": "Dell's quarterly revenue rose 103% to $54.9 billion, with AI-optimized server revenue up 291% to $22.0 billion."
+    },
+    "2026-11-25:1203": {
+      "fingerprint": "8a80e2d4e570aef7c8ab40822fde4fa1a8594d82a87ab4daee1a33fdf6d3043e",
+      "seoDescription": "Meta says it won't issue Class C shares while shareholder lawsuits over its recapitalization proceed; trial is set for April 19, 2027."
+    },
+    "2026-11-24:1197": {
+      "fingerprint": "f5656e926b0a63eb3081eb5751a4d88e723b278020f3e799bb08deac928c767b",
+      "seoDescription": "The Commerce Department added Megaspeed and six related entities in Singapore, Malaysia and Thailand to its Entity List."
+    },
+    "2026-11-24:1199": {
+      "fingerprint": "434abbf02fee0c7f132451e63aa5ba9f21b9db17b5f2291956ee748fe0fb7691",
+      "seoDescription": "Google is letting users connect Google Wallet to Personal Intelligence in Search's AI Mode, so answers can draw on their spending."
+    },
+    "2026-11-24:1198": {
+      "fingerprint": "70090108fd3e77d548b5a3dd6d65ddd2d598733bfd90ac3943c8932109621a46",
+      "seoDescription": "Prosecutors say a former OpenAI employee accused of planting a listening device had hundreds of recordings of OpenAI meetings, The Verge reported."
+    },
+    "2026-11-23:1196": {
+      "fingerprint": "3825752ed27433785513eeaf72441d4ceaa21079aa92a992b1c485331e668fba",
+      "seoDescription": "Amazon agreed to buy the technology behind the Decart Optimization Stack and bring Decart's co-founders and research team to Amazon.",
+      "disclosure": true
+    },
+    "2026-11-23:1193": {
+      "fingerprint": "2ce0c95f3a3b8e7465e236513364f644367169dde4c1bddb34af51fe7d2f6bf0",
+      "seoDescription": "Nvidia's board unanimously reinstated Jensen Huang as CEO, president and director while its independent investigation continues."
+    },
+    "2026-11-23:1194": {
+      "fingerprint": "07329f5bfff4b8cf301445a85ea0e147053796410333e1ab6369339127f63b8d",
+      "seoDescription": "Sierra, the customer-service AI agent company, is raising $1.75 billion at a $30 billion valuation and charges per outcome rather than per token."
+    },
+    "2026-11-23:1195": {
+      "fingerprint": "7c6a26471b7ae434290f6b71b1a19ef889d882ba927c6b1f4d17b50b2e78fec7",
+      "seoDescription": "Walmart is rolling out an Agent Gateway so Meta's Muse AI agent can find and buy products through Walmart's Sparky assistant."
+    },
+    "2026-11-22:1188": {
+      "fingerprint": "464be6e6b5512e92191bec203c9a0362088c1575cdfb7241230aa4e3b6e18248",
+      "seoDescription": "Alphabet closed 6 billion euros of notes in seven tranches maturing from 2028 to 2045, its SEC filings show."
+    },
+    "2026-11-22:1191": {
+      "fingerprint": "de56f0642009981e60a3071435582d098e9dd64962f5c171147206dc7036847a",
+      "seoDescription": "Amazon was near a deal to acquire Decart worth up to nearly $7.5 billion in cash, stock and deferred payments, Calcalist reported.",
+      "disclosure": true
+    },
+    "2026-11-22:1190": {
+      "fingerprint": "fe0f9a855740ec01acc119d01fa720f1c973db3d0df1651b18b4a8750da18a39",
+      "seoDescription": "Apollo and Goldman Sachs priced about $44 billion of notes to finance Nvidia GPUs and related equipment for SpaceX."
+    },
+    "2026-11-22:1192": {
+      "fingerprint": "46032e78fd2eebca1d3c768a297de48466a522651cb8accefd47162cfbff9f39",
+      "seoDescription": "Amazon found a public server running Cairn, an open-source AI penetration-testing tool, used in a campaign against East Asian universities.",
+      "disclosure": true
+    },
+    "2026-11-22:1187": {
+      "fingerprint": "3b0eb1bf036f7577c654e01b220866e73ea59b29edbb42eb5909090c8eab26d0",
+      "seoDescription": "Jensen Huang's charitable foundation committed $350 million to CoreWeave computing for grant recipients, Bloomberg reported."
+    },
+    "2026-11-22:1186": {
+      "fingerprint": "13449999d5bc6d08241815fbe6ee0888f2395839311f6f724219577ce0d80456",
+      "seoDescription": "Loudoun County supervisors paused their hearings and final votes on data-center applications for up to 12 months; Planning Commission hearings continue."
+    },
+    "2026-11-22:1183": {
+      "fingerprint": "21907c53516231e12f3392a94f6c7cfde28ad1168443f7a5d05b8615e5f2de6e",
+      "seoDescription": "An Anthropic mathematician proposed a Claude-assisted proof of the Riemann hypothesis, while a rival human proof faced reported problems.",
+      "disclosure": true
+    },
+    "2026-11-22:1189": {
+      "fingerprint": "9593442e25390b286ace08b59cf090fa5580a77fc44623410a0e8758f15d105e",
+      "seoDescription": "Microsoft issued $25 billion of notes in ten tranches maturing from 2028 to 2066, an SEC filing shows."
+    },
+    "2026-11-22:1184": {
+      "fingerprint": "f495ae5f330f5ba305ada9846c7ef53c8a1179a579be73a216a2cd5d5dace968",
+      "seoDescription": "SEC enforcement staff are examining potential accounting issues at Nvidia, Reuters reported, citing two people briefed on the matter."
+    },
+    "2026-11-22:1185": {
+      "fingerprint": "bd5d613ceab0e8ef6729d1fa6bfb028914bfb2983b5a403796b1250f2f43a988",
+      "seoDescription": "UN talks on autonomous weapons ended with two years of discussions on possible rules, without a mandate to negotiate a binding treaty."
+    },
+    "2026-11-21:1181": {
+      "fingerprint": "b5e4b2e78e802a0568e166ff509a9e6eb14d5ffc6502e8bfe656db642e2d467c",
+      "seoDescription": "Alibaba's cloud revenue rose 53% to RMB60.97 billion in the September quarter, with segment adjusted profit up 121%."
+    },
+    "2026-11-21:1178": {
+      "fingerprint": "c0eedc0acad48b02b3ff18f6714460cd52478477494b3f9f4e10a1bcd5019b66",
+      "seoDescription": "Google's Ask Maps can now build day-by-day itineraries, search saved places and find open appointment slots, including by calling businesses."
+    },
+    "2026-11-21:1177": {
+      "fingerprint": "e51a5ff7969d023d2c01b490c8c933a3d4b419042ec7e2d3246188c889a47be0",
+      "seoDescription": "Railway says an attacker combined a build-system exploit and a cloud misconfiguration to reach encrypted customer variables in an October breach."
+    },
+    "2026-11-19:1171": {
+      "fingerprint": "dde99ddff210bc2a64eb6360846fa64868f2daa1032829cf7b55e63d08c60cd4",
+      "seoDescription": "Google released Gemini 4 Neon and says its default setting costs 32% less per task than Carbon on the Artificial Analysis Intelligence Index."
+    },
+    "2026-11-19:1173": {
+      "fingerprint": "09a7fb81fbfe26bd0ca32f4c4b00f0adbcb01933d5dffbb0e68255aaf7015c03",
+      "seoDescription": "Big-city school districts are weighing Search alternatives after Google said schools disabling Gemini would also lose Search next year."
+    },
+    "2026-11-19:1174": {
+      "fingerprint": "6c6c22b66619a430342be97a442c65d164c520f17c05d1f8c072707707b8a9f0",
+      "seoDescription": "Meta's 2025 net emissions rose 45% to 11.8 million tonnes of CO2 equivalent, with capital goods 73% of its reported footprint."
+    },
+    "2026-11-19:1170": {
+      "fingerprint": "9af842350838dc4c0d6325a7853bd95bba432147be2ba395a427aef08a66acdd",
+      "seoDescription": "Satya Nadella described Microsoft's buyout offers to 60,000 employees as a choice for staff during an AI-led reorganization."
+    },
+    "2026-11-19:1172": {
+      "fingerprint": "e302d12d6dbcc34df90fde791b8f03c2acc7d2eee0db3cb5a38ee575094f140f",
+      "seoDescription": "Calif disclosed Java4Shell, an OpenJDK Base64-decoder flaw Oracle has fixed, which needs specific processors and an app-specific attack path."
+    },
+    "2026-11-18:1164": {
+      "fingerprint": "aae3fb1d496b40db0c091cc86c7fc3bc97b110a232fbd5a3d14b2dfea4b01baf",
+      "seoDescription": "Two versions of Microsoft Agent Framework's Python package contained a credential stealer and were removed from PyPI, Aikido reported."
+    },
+    "2026-11-18:1162": {
+      "fingerprint": "96753707cefd2fe5205179636a29b37364e85524173f8bc15be3ae22d88e4453",
+      "seoDescription": "Databricks launched an AI Index combining usage from over 10,000 gateway customers with coding tests on its own private codebase."
+    },
+    "2026-11-18:1165": {
+      "fingerprint": "e56abf6da0466c00e63568f601019c2cc1a11a9321632809ea2c674882d304ea",
+      "seoDescription": "Hugging Face's Inference Providers now use OpenRouter to choose a serving provider and retry failed language-model calls."
+    },
+    "2026-11-18:1167": {
+      "fingerprint": "83a7864a7c20bb4a9abb28355ffd964e07abca0c59a3f4daabadf2ad9d532168",
+      "seoDescription": "Isomorphic Labs raised $5 billion in a Series C co-led by Greenoaks and Sequoia, with continued investment from Alphabet."
+    },
+    "2026-11-18:1168": {
+      "fingerprint": "58e567e2e350b6d77e620d73142051cbfe7a94131df159c808049fa983cf0076",
+      "seoDescription": "Replit introduced Missions: users set an outcome, a budget and actions needing approval while teams of agents build and test."
+    },
+    "2026-11-17:1154": {
+      "fingerprint": "694d502dbfd0041d86cb3d3d368e2c61dbb9f0c0c74e7fe5d8bf4e8f6d1f57ee",
+      "seoDescription": "Six Apollo Research staff will spend four months inside OpenAI assessing attempts to undermine model alignment and control."
+    },
+    "2026-11-17:1157": {
+      "fingerprint": "ee5a8c58395dd36700a2894307584089cdc01131eb807605d20522f11b4403b5",
+      "seoDescription": "Baidu's AI cloud infrastructure revenue rose 94% to RMB8.2 billion while online marketing revenue fell 22%."
+    },
+    "2026-11-17:1152": {
+      "fingerprint": "397b310698c34b018b3e1f32ee760c3cf017c1c1ce12f48bb29345f21a69243c",
+      "seoDescription": "California sued OpenAI, alleging insufficiently controlled AI agent testing creates a public nuisance and violates unfair-competition law."
+    },
+    "2026-11-17:1153": {
+      "fingerprint": "dd3010d31e69ccc5f403243ba2b5337327054fc0de8aefdf7c74b21681196a30",
+      "seoDescription": "Nvidia's board created a standing committee to oversee national security and export-control compliance."
+    },
+    "2026-11-17:1156": {
+      "fingerprint": "429c29bb79728c401f11193010aa8a32627d8d8bcc12476df467dad750ea4501",
+      "seoDescription": "OpenAI announced a free image classifier for vetted child-safety groups, with separate signals for abusive material and AI-generated images."
+    },
+    "2026-11-16:1151": {
+      "fingerprint": "ad1a977dadfedd6b4ee22399f3691d9ddda5702fcf0becbf559b0c5e97bfbd67",
+      "seoDescription": "IMF chief Kristalina Georgieva said circular financing among AI companies has grown to just over $1 trillion, about two-thirds funded by debt."
+    },
+    "2026-11-16:1150": {
+      "fingerprint": "1d0840923bd0ac38fd42aa6236f8bb583ce5aa5d18c79fcd7b4bcce68d599f2f",
+      "seoDescription": "Nvidia was scheduled to report earnings with interim CEO Colette Kress leading her first call; a preview of demand, financing and export exposure."
+    },
+    "2026-11-16:1148": {
+      "fingerprint": "428f724264fc18904039b4a742aed0ba8604f0c73e39470ba74e7462f3df7660",
+      "seoDescription": "A Commerce Department interim rule targets foreign access to controlled AI chips through overseas servers, The Verge reported, citing Bloomberg."
+    },
+    "2026-11-15:1146": {
+      "fingerprint": "37fbada365893a55c1e4e6d2a4e73d7b1c104aa361434c2f229cd224b98123b7",
+      "seoDescription": "Helen Toner argued AI safety needs stronger institutions than trust in any single CEO, in The Verge's Decoder interview."
+    },
+    "2026-11-15:1145": {
+      "fingerprint": "026782ae11f72eba20fd5b001cf88938eb545001e86020eaba301233d3a43d3b",
+      "seoDescription": "Elon Musk and other tech executives backed a petition asking Nvidia's board to reinstate Jensen Huang, TechCrunch reported."
+    },
+    "2026-11-14:1141": {
+      "fingerprint": "5abe694c3defebdb8f26ed0e2fc13dfc77dfd44190b6b5e2b80ed71a0781e1a4",
+      "seoDescription": "Unemployment Labs found patterns consistent with Nvidia Blackwell hardware in six Chinese AI models; the method cannot prove how they were trained."
+    },
+    "2026-11-12:1127": {
+      "fingerprint": "d4c0373200207edb0646bd6a946455b43ebab720e425c05e2ee7a38b0d12d6d6",
+      "seoDescription": "Anthropic's latest prospectus puts its commitments at $900.9 billion, mostly computing and infrastructure, with $70.7 billion due within a year.",
+      "disclosure": true
+    },
+    "2026-11-12:1129": {
+      "fingerprint": "3266e2498dd5a5dcc13b67aca6ad8bd2bb71ca73e338375f82b2ca463a22b643",
+      "seoDescription": "Amazon's Chile cloud region opened to select customers, with general availability expected by end-2026 and over $4 billion planned investment."
+    },
+    "2026-11-12:1124": {
+      "fingerprint": "8dcee8d58d89cf6147c233de9c591d3e2f8358e0c4a10927483ac04baa4a42b2",
+      "seoDescription": "Nvidia announced Jensen Huang's immediate departure as CEO, president and director after reports of extramarital affairs."
+    },
+    "2026-11-12:1126": {
+      "fingerprint": "9bd7a7d40bfaf6d00c2e88b8d5b29aac5bd4afe8fd6a3df802cbf87e3351e27a",
+      "seoDescription": "Nebius reported $980.8 million in third-quarter revenue, including about $325 million of non-recurring revenue from partner-funded capacity."
+    },
+    "2026-11-12:1130": {
+      "fingerprint": "089df86c71a51ea7aa09be5f2c9838f2497f6ae066d89eb761ff6ec573df566a",
+      "seoDescription": "Among businesses using Ramp's token-spend product, weekly AI token volume rose 29% over four weeks while spending on tokens rose 10.5%.",
+      "disclosure": true
+    },
+    "2026-11-12:1125": {
+      "fingerprint": "82c7d4da7c9a0908bfea038296f5b547b25d7fde6d47cdfc9e4c7c2192045081",
+      "seoDescription": "TSMC's board authorized up to $500 million each for Anthropic shares at its IPO and for OpenAI preferred shares.",
+      "disclosure": true
+    },
+    "2026-11-12:1128": {
+      "fingerprint": "aa71981fc94c09ed62c4e5e81ba950adff4a876136fd875fc880fcdc1aab7143",
+      "seoDescription": "Britain's Sovereign AI Venture Fund joined Fractile's latest round, which exceeds 500 million pounds and values the chip developer above 5 billion pounds."
+    }
+  },
+  "themes": {
+    "chip-switching": {
+      "fingerprint": "e6bfeeff36be5b0e4dc557ee23366dcc65088d5b6907379e2fdca74a4d02a08d",
+      "seoTitle": "Can AI teams switch away from Nvidia chips?",
+      "seoDescription": "Google and Amazon are making it easier to try rival AI chips with familiar tools. Running real workloads on them is still the harder test."
+    },
+    "robot-transfer": {
+      "fingerprint": "ba63ae66e076403798908554b6084317fa58e197a4305b9f337680a6f52a491d",
+      "seoTitle": "Can robot skills transfer to new homes and machines?",
+      "seoDescription": "New results show robot skills carrying over to places and bodies they never trained on. Reliability outside the lab is the open question."
+    },
+    "ai-market-leadership": {
+      "fingerprint": "b78990562012084bfdd1398beaa0be397b0d8933a7eb0e169b056be98ac46c4a",
+      "seoTitle": "Can AI customers switch providers faster than labs adapt?",
+      "seoDescription": "Businesses can move AI work between providers quickly, while the providers have signed computing contracts that last for years."
+    },
+    "ai-science": {
+      "fingerprint": "b2369ecde6a573610a966d2111f57493599773c75aa64eae962e57b811900401",
+      "seoTitle": "Can scientists keep up with AI-generated research?",
+      "seoDescription": "AI labs are announcing scientific results that experts still have to check, explain and reproduce. Whether checking can keep pace is an open question."
+    },
+    "ai-regulation": {
+      "fingerprint": "1bc1a2bd0a45e5deb40a1d9fdad297ed9a03b24c1ec888fa3a828c2695ba662f",
+      "seoTitle": "How do fake AI contributors get published by real outlets?",
+      "seoDescription": "AI-assisted influence campaigns reached audiences through real publications. Spotting generated text doesn't reveal who is behind the byline."
+    },
+    "safety-vs-capability": {
+      "fingerprint": "1b0f6201daf915b0dfe0ab2a0b8f59209b87c9d7645b3268f681223b8909a978",
+      "seoTitle": "How do you control an AI agent working unattended?",
+      "seoDescription": "Testing, monitoring and permission limits each catch different AI agent failures. What each can and can't guarantee as agents run longer alone."
+    },
+    "workplace-agents": {
+      "fingerprint": "29952961ea27c6a7887f6c006f36998c094c876e579b473bc0a355c81e13713b",
+      "seoTitle": "What happens when one rule guides many AI agents at work?",
+      "seoDescription": "Shared business context lets one good rule guide many AI agents, and one bad rule spread. Why review and traceability matter more than speed."
+    },
+    "ai-infrastructure": {
+      "fingerprint": "a346db6920518f6ac970549fcd349db2236caa75b6d207bd8a64025f281b9c4c",
+      "seoTitle": "Can financing slow the AI data-center buildout?",
+      "seoDescription": "Orders for AI hardware are strong, but builders pay more to borrow and some projects wait on financing. How the money behind data centers shapes delivery."
+    },
+    "evals": {
+      "fingerprint": "a631a2b20bfb4a276bfcfc472f1d997fb3e3898cc57e7df4beba5e9840fa449f",
+      "seoTitle": "What can outsiders actually verify about AI claims?",
+      "seoDescription": "Machine-checked proofs, shared risk tests and evaluator access let outsiders check more AI claims, within stated limits."
+    },
+    "open-weights": {
+      "fingerprint": "1934c1f9f3cf91125d42f15e46af746f29af6a1dd32c18f6f29bc76438f9a758",
+      "seoTitle": "What does it take to run an open-weight AI model yourself?",
+      "seoDescription": "Downloadable AI models give control over where AI runs, with license, hardware and security costs. A UK test measured their lag on offensive cyber tasks."
+    },
+    "agent-economics": {
+      "fingerprint": "47968d3dd1984547d04f5d191cb38da3b3ddfbe9b977ef193fbb25fe47218c17",
+      "seoTitle": "What do AI agents actually cost per completed task?",
+      "seoDescription": "Token prices are only part of the bill. Routing, retries, human review and outcome pricing decide what a finished, accepted piece of AI work costs."
+    }
+  }
+}
