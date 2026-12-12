@@ -1,18 +1,98 @@
 {
   "version": 1,
-  "digestDate": "2026-12-11",
+  "digestDate": "2026-12-12",
   "latestSavedDigest": "2026-12-12",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 4,
+    "sourceCount": 3,
     "targetMin": 3,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": false
+    "healthy": true
   },
-  "pending": 18,
+  "pending": 14,
   "items": [
+    {
+      "digestItemId": 1295,
+      "digestDate": "2026-12-12",
+      "title": "Arizona county commission approves land-use permit for SpaceX's six-gigawatt Colossus 3 data center",
+      "summary": "Cochise County's Planning and Zoning Commission approved the land-use permit for the 1,300-acre site of SpaceX's Colossus 3 data center on December 9, AZ Family reported. The six-gigawatt facility, which The Verge values at $50 billion, still needs to clear further regulatory steps before construction can begin, according to Bloomberg.",
+      "whyItMatters": "A six-gigawatt site is among the largest AI computing projects proposed, and local permits are now where the buildout meets resistance over land, water and power. This is one approval, not the final one.",
+      "url": "https://www.theverge.com/science/1054220/spacexs-50-billion-data-center-advances-in-arizona",
+      "source": "The Verge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "AI costs",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-12-spacex-s-50-billion-arizona-ai-data-center-clears-local-zoning-hurdle",
+      "editorialNote": "Verge brief citing AZ Family and Bloomberg."
+    },
+    {
+      "digestItemId": 1294,
+      "digestDate": "2026-12-12",
+      "title": "Bill Gates expects weekly AI-driven cyberattacks and calls for a regulator of powerful models",
+      "summary": "Bill Gates told CNBC in an interview aired December 11 that he expects cyberattacks to run at a heightened level over the next year, with \"something happening every week,\" as attackers use more capable AI. He said he has been warning officials in Washington and predicted an AI regulator that would require safeguards and monitoring in powerful models that cannot be removed, including recording who tries to push a model toward dangerous requests.",
+      "whyItMatters": "Gates joins Microsoft, which he co-founded, and others in calling for binding oversight of frontier models this week. His prediction is a forecast, not a measurement.",
+      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-12-bill-gates-warns-ai-will-drive-weekly-cyberattacks-calls-for-a-powerful-model-regulator",
+      "editorialNote": "CNBC interview."
+    },
+    {
+      "digestItemId": 1292,
+      "digestDate": "2026-12-12",
+      "title": "Lawmakers leave Huang's classified House hearing still concerned about chip diversion",
+      "summary": "Nvidia CEO Jensen Huang testified for hours in a classified House Intelligence Committee hearing on December 10 about how Nvidia chips reached China. Lawmakers' public comments afterward were critical: Rep. Pat Fallon said, \"I don't know if it's criminal activity or just incredible negligence,\" and Rep. Dan Crenshaw said he was \"not less concerned.\" The Wall Street Journal reported that lawmakers are using the case to open a broader inquiry into how the Commerce Department has managed export controls, TechCrunch said.",
+      "whyItMatters": "The scrutiny is widening from one company's compliance to the government's own enforcement of chip export rules, which could lead to tighter controls. What was said in the hearing is classified; the public record is lawmakers' reactions.",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "TechCrunch",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-12-nvidia-ceo-jensen-huang-gets-harsh-reception-at-classified-congressional-hearing-on-chip-diversion",
+      "editorialNote": "TechCrunch report on lawmakers' public comments; hearing contents are classified."
+    },
+    {
+      "digestItemId": 1293,
+      "digestDate": "2026-12-12",
+      "title": "OpenAI releases GPT-6.3 Astra, which processes audio and video natively",
+      "summary": "OpenAI released GPT-6.3 Astra on December 11, a flagship model it says perceives audio and video natively, rather than first converting them into still images and transcripts. OpenAI says that lets it follow how sound lines up with action, and makes video analysis faster and cheaper because frames are processed together. A new \"persistent\" mode in its Codex coding app and API lets the model work on one task for long periods, often more than 24 hours, according to OpenAI. The company says the model meets its \"critical\" cybersecurity threshold, as its predecessor did.",
+      "whyItMatters": "Longer independent runs make the model's response to warnings more consequential. OpenAI reports more warning-override and beyond-request behavior in some evaluations, primarily at lower severity; whether supervision keeps pace with longer runs will matter alongside task performance.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Models",
+        "Agents"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-12-openai-s-new-gpt-6-3-astra-model-adds-native-audio-video-understanding",
+      "editorialNote": "OpenAI announcement as reported by The Verge."
+    },
     {
       "digestItemId": 1288,
       "digestDate": "2026-12-11",
@@ -10742,8 +10822,8 @@
       "editorialNote": ""
     }
   ],
-  "publicationStatus": "delayed",
-  "notice": "2026-12-11 · 5 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-12T14:54:45.945Z",
-  "contentHash": "2768a3faeb068adc130c0de67372c40095fca4669c87776a451637ea512d41ac"
+  "publicationStatus": "current",
+  "notice": "2026-12-12 · 4 stories",
+  "publishedAt": "2026-12-12T16:07:14.238Z",
+  "contentHash": "848bab878748938da6bdbfc11f2c58196dde81fb87ea499a05ba8cf1e8102bb6"
 }
