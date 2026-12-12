@@ -82,6 +82,9 @@ export function makeDiscovery(feed,{previous={},editorial={},audioManifest,previ
   const editions=[...new Set(items.map(i=>i.digestDate))].sort().reverse();
   for(const [idx,day] of editions.entries()){
     const entries=items.filter(i=>i.digestDate===day),path=`news/${day}.html`;
+    const lead=Object.prototype.hasOwnProperty.call(feed.editionLeads||{},day)?feed.editionLeads[day]:undefined;
+    const leadIndex=Number.isSafeInteger(lead)&&lead>0?entries.findIndex(i=>i.digestItemId===lead):-1;
+    if(leadIndex>0)entries.unshift(...entries.splice(leadIndex,1));
     const title=`AI news, ${date(day)}: ${excerpt(entries[0].title,68)}`;
     const description=entries.slice(0,3).map(i=>excerpt(i.title,49)).join('; ').slice(0,155);
     const body=`<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/news.html">AI Digest</a> / Editions</nav><header class="edition-intro"><p class="kicker">The reading list · ${entries.length} stories</p><h1>AI news<br><time datetime="${day}">${date(day)}</time></h1><p>Summaries, context and links to the original reporting.</p></header><ol class="edition-stories">${entries.map(i=>`<li><article><p class="kicker">${e(displaySource(i.source))}</p><h2><a href="/${paths[identity(i)]}">${e(i.title)}</a></h2><p>${e(i.summary)}</p><a href="/${paths[identity(i)]}">Read this story →</a></article></li>`).join('')}</ol><nav class="edition-navigation" aria-label="Other editions">${editions[idx+1]?`<a href="/news/${editions[idx+1]}.html">← ${date(editions[idx+1])}</a>`:''}${editions[idx-1]?`<a href="/news/${editions[idx-1]}.html">${date(editions[idx-1])} →</a>`:''}</nav>`;

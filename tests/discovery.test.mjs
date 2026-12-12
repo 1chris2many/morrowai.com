@@ -51,6 +51,26 @@ test('RSS links point to story pages while every historical GUID stays the origi
   const rss=await readFile(new URL('feed.xml',root),'utf8');
   for(const i of feed.items){assert.ok(rss.includes(`<link>https://usefulaiwerks.com/${current.paths[identity(i)]}</link>`));assert.ok(rss.includes(`<guid isPermaLink="true">https://usefulaiwerks.com/news.html#${newsAnchor(i)}</guid>`));}
 });
+test('an explicit edition lead controls metadata, visible order and structured order without changing other pages',()=>{
+  const day=feed.items[0].digestDate,entries=feed.items.filter(i=>i.digestDate===day).sort((a,b)=>a.title.localeCompare(b.title));
+  const lead=entries.at(-1),path=`news/${day}.html`,input=structuredClone(feed);
+  input.editionLeads={[day]:lead.digestItemId};
+  const chosen=build(input),html=chosen.artifacts[path];
+  const label=new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(day+'T12:00:00Z'));
+  assert.ok(html.includes(`<title>AI news, ${label}: ${escapeHTML(excerpt(lead.title,68))}</title>`));
+  assert.ok(html.includes(`<meta name="description" content="${escapeHTML(excerpt(lead.title,49))};`));
+  const firstHeading=html.match(/<ol class="edition-stories">.*?<h2>(.*?)<\/h2>/s)[1];
+  assert.ok(firstHeading.includes(escapeHTML(lead.title)));
+  const structured=JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]);
+  assert.equal(structured.mainEntity.itemListElement[0].name,lead.title);
+  for(const [p,bytes] of Object.entries(current.artifacts))if(p!==path)assert.equal(chosen.artifacts[p],bytes,p);
+  assert.deepEqual(input.items,feed.items);
+  for(const invalid of [null,'1302',-1,999999999,{}]){
+    const invalidFeed={...feed,editionLeads:{[day]:invalid}};
+    assert.deepEqual(build(invalidFeed).artifacts,current.artifacts);
+  }
+  assert.deepEqual(build({...feed,editionLeads:{'2099-01-01':lead.digestItemId}}).artifacts,current.artifacts);
+});
 test('metadata cannot inject markup; titles and summaries remain text',()=>{
   const f=structuredClone(feed),i=f.items[0];i.title='A title </script><script>alert("x")</script>';i.summary='Approved <img src=x onerror=alert(1)> summary.';
   const b=build(f),html=b.artifacts[b.paths[identity(i)]];

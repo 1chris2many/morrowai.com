@@ -17,6 +17,19 @@ existing briefing index. Dates labelled “Edition” are edition membership;
 they do not claim the event happened or was first published on that date.
 Unknown first-publication times are omitted from structured data.
 
+Persephone's dated Rig file
+(`data/website-publication/editorial-YYYY-MM-DD/persephone/edition.json`) may
+include an optional top-level `lead` containing a numeric digest item ID. The
+publisher reads it directly and exports it in `news.json` as `editionLeads[date]`
+only when the file's `editor` is `persephone`, its `edition` matches the date,
+its `cards` contain that `id`, and the story has passed normal publication
+admission. This ordering choice grants no publication authority. Invalid or
+held choices are ignored with a reason in `state.json`'s `editionLeadWarnings`.
+The edition page uses the lead for its title, first description headline, first
+visible story and structured list. Remaining stories retain alphabetical order.
+Absent choices preserve existing pages. Input card-array order alone does not
+control the lead. Story pages, main digest order and RSS order are unchanged.
+
 Persephone's reviewed search titles, descriptions and disclosure flags live in
 `data/discovery-editorial.json`. Each entry includes a SHA-256 fingerprint of
 the exact published content it was reviewed against. Story fingerprints cover
