@@ -2934,8 +2934,8 @@
       "lastmod": "2026-12-12"
     },
     "themes/open-weights.html": {
-      "sha256": "8a5a1c55095835b46897b3be4268acea224afaeb1d35736f1d13539fd781c580",
-      "lastmod": "2026-12-12"
+      "sha256": "3f8f06cb0cd9fc21e122b352436aedc53e2edee1062d6c2b836de4e33a9dc9c6",
+      "lastmod": "2026-12-16"
     },
     "themes/robot-transfer.html": {
       "sha256": "98f49e8e4e23eed62d7a82283f62723d6b6cb7fbba864d5ff43606a741e8c348",
@@ -2950,7 +2950,7 @@
       "lastmod": "2026-12-12"
     },
     "sitemap.xml": {
-      "sha256": "9b544bf08bbd9ec7bb6f7f98869eaa25b88e5dc67b49ef46768f16291a71be85"
+      "sha256": "f4fd902b909e561468ffb44eb1111afeca10c06814e72712baf68ec023b2035e"
     },
     "js/analytics-pages.js": {
       "sha256": "b5c804197008770d23f6225387e7981d14fe556fd84627cc332f81c6d99211fd"
