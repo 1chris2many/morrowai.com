@@ -473,6 +473,31 @@
     "2026-11-12:1128": {
       "fingerprint": "aa71981fc94c09ed62c4e5e81ba950adff4a876136fd875fc880fcdc1aab7143",
       "seoDescription": "Britain's Sovereign AI Venture Fund joined Fractile's latest round, which exceeds 500 million pounds and values the chip developer above 5 billion pounds."
+    },
+    "2026-12-15:1307": {
+      "fingerprint": "d4d9686bea7ca6369ea79757470bb7687b557333d023e2a54294ce19c06c9ef1",
+      "seoDescription": "Oracle's cloud infrastructure revenue rose 146% to $10.0 billion while early data-center spending pushed quarterly free cash flow to minus $24.4 billion.",
+      "seoTitle": "Oracle reports negative $24.4 billion in free cash flow"
+    },
+    "2026-12-15:1305": {
+      "fingerprint": "0eb893b0951cbec1e1c576bce6b2f660b4c26f680fb1466b128f7fb8f7566bb7",
+      "seoDescription": "Britain’s competition regulator told Meta to allow rival AI agents on WhatsApp while its investigation continues."
+    },
+    "2026-12-15:1308": {
+      "fingerprint": "fd3fb953f11bd5e737008fffad9f8b8e3dceb841e50c3f02c0975b385e50fd91",
+      "seoDescription": "CNBC cited a New York Times report on assurances given to Nvidia’s board before Jensen Huang returned. Shares closed at $119.18 on December 15.",
+      "seoTitle": "Officials reassured Nvidia’s board before Huang’s return"
+    },
+    "2026-12-15:1306": {
+      "fingerprint": "090626994ad29b7ebf4e369b2afbbd1bf6ff3c07a747d52fefffdb88f2fe4111",
+      "seoDescription": "About 20 federal lawsuits alleging SpaceX's Grok chatbot generated child sexual abuse material will proceed together before a judge in Arkansas.",
+      "seoTitle": "Panel consolidates Grok child sexual abuse material lawsuits"
+    },
+    "2026-12-15:1309": {
+      "fingerprint": "7d845edbf4aa66970c8f7217229561e1f7a015bc96f149bff5a06337a54708b4",
+      "seoDescription": "Irregular, which hosts AI model testing environments, raised $200 million at a $1.5 billion valuation after its environment was linked to summer breaches.",
+      "seoTitle": "AI testing firm Irregular raises $200M at $1.5B valuation",
+      "disclosure": true
     }
   },
   "themes": {
