@@ -498,6 +498,22 @@
       "seoDescription": "Irregular, which hosts AI model testing environments, raised $200 million at a $1.5 billion valuation after its environment was linked to summer breaches.",
       "seoTitle": "AI testing firm Irregular raises $200M at $1.5B valuation",
       "disclosure": true
+    },
+    "2026-12-16:1311": {
+      "fingerprint": "d43e0192f7ba2519bb70a365af682c380075fd8474062f2e4c51cbfb4c772676",
+      "seoDescription": "Four states want a federal judge to require independent monitors to assess high-risk AI systems, including models still being tested.",
+      "seoTitle": "Four states seek independent safety checks for high-risk AI",
+      "disclosure": true
+    },
+    "2026-12-16:1310": {
+      "fingerprint": "347a0229fd53df7a5ca97580a9ceaa2567bf952070d2855c391205b8321e0edb",
+      "seoDescription": "Reuters reports that Nvidia plans to pause sales of four chips still permitted in China. A separate cancellation concerns the RTX Pro 5500.",
+      "seoTitle": "Nvidia pauses some permitted AI chip shipments to China"
+    },
+    "2026-12-16:1312": {
+      "fingerprint": "5ce58a8c2f5f0bed638f9ec8409432344e14eb83e65346b17f7ba178a16396dd",
+      "seoDescription": "MIT researchers used satellite data to estimate NOx from SpaceX's Colossus 2 at 870 kg an hour, 19 times the rate with standard turbine controls.",
+      "seoTitle": "Satellite data reveal emissions from SpaceX’s Colossus 2"
     }
   },
   "themes": {
