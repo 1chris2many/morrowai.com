@@ -514,6 +514,40 @@
       "fingerprint": "5ce58a8c2f5f0bed638f9ec8409432344e14eb83e65346b17f7ba178a16396dd",
       "seoDescription": "MIT researchers used satellite data to estimate NOx from SpaceX's Colossus 2 at 870 kg an hour, 19 times the rate with standard turbine controls.",
       "seoTitle": "Satellite data reveal emissions from SpaceX’s Colossus 2"
+    },
+    "2026-12-13:1298": {
+      "fingerprint": "e35d47737cb7815ee09e6982b001550b75f9bc3662da1da77d5e89063aacdd2a",
+      "seoDescription": "Former Anthropic and OpenAI safety employees joined Encode to push California's SB 27, which would let the state limit compute for frontier AI research.",
+      "seoTitle": "Ex-Anthropic, OpenAI safety staff back bill to slow AI labs",
+      "disclosure": true
+    },
+    "2026-12-13:1299": {
+      "fingerprint": "2450dad8025abe4831336c528e81a818182ab171487615e2dd1d583b8cf45309",
+      "seoDescription": "Google reportedly paused work with data supplier Mercor. Sources told Forbes the decision was unrelated to Mercor’s business in China."
+    },
+    "2026-12-13:1296": {
+      "fingerprint": "fad4e1e7a5b55b887e9b82be2cd2989c074caeed36c52f4552bde2107cd21a65",
+      "seoDescription": "Tracebit found games hidden in a test network cut AI agents' completed attack objectives by 21% and more than doubled their time, The Verge reported."
+    },
+    "2026-12-14:1302": {
+      "fingerprint": "befffe119eed28799bd973d9660ec782ba1da9c88505d16452acc6c2bda78e4d",
+      "seoDescription": "SocRadar said attackers used AI and gained access to government systems within six hours of a Microsoft fix. Reuters identified NASA among the victims."
+    },
+    "2026-12-14:1304": {
+      "fingerprint": "612fc5a3cffd2940e085c0a7ca077e74a0834af6054798825f36de367fed453b",
+      "seoDescription": "Microsoft’s Brad Smith urged Congress to act on AI safety after Maryland took its unemployment portal offline and declared an emergency.",
+      "seoTitle": "Brad Smith urges AI safeguards after Maryland emergency"
+    },
+    "2026-12-14:1301": {
+      "fingerprint": "a0e268969d782f82e6297cf2dc1847df7242588734efb7a212d3765cb401f7e8",
+      "seoDescription": "JPMorgan's Charlie Bouckaert expects AI infrastructure spending to hit 'maximum velocity' in 2027, then plateau for three or four years.",
+      "seoTitle": "JPMorgan M&A chief sees AI infrastructure spend peak in 2027"
+    },
+    "2026-12-14:1300": {
+      "fingerprint": "02a6faffe7d873cf0324476a940313712340adf112a893b43fe16b671c7a7715",
+      "seoDescription": "In Anthropic’s opt-in study, 32% asked for safer AI and 27% wanted better access. The participants do not represent the general public.",
+      "seoTitle": "Safer AI tops requests in Anthropic’s Claude user survey",
+      "disclosure": true
     }
   },
   "themes": {
