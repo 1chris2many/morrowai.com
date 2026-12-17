@@ -11,7 +11,7 @@
     "minSources": 3,
     "healthy": false
   },
-  "pending": 23,
+  "pending": 16,
   "items": [
     {
       "digestItemId": 1311,
@@ -171,6 +171,143 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-15-uk-antitrust-regulator-orders-meta-to-let-rival-ai-agents-operate-on-whatsapp",
       "editorialNote": "TechCrunch report."
+    },
+    {
+      "digestItemId": 1301,
+      "digestDate": "2026-12-14",
+      "title": "JPMorgan's M&A chief expects AI infrastructure spending to peak in 2027, then plateau",
+      "summary": "JPMorgan’s global head of mergers and acquisitions, Charlie Bouckaert, told CNBC that AI infrastructure spending could rise in 2027 as earlier commitments come due, then level off for three or four years as financing gets tighter. CNBC put projected 2026 capital spending by Microsoft, Google, Amazon, Meta and Oracle at about $780 billion, most of it for data centers and computing capacity.",
+      "whyItMatters": "Bouckaert said even slower growth could move valuations sharply if investors expect spending to keep climbing. His forecast is for a plateau, not a collapse.",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "AI costs"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-14-jpmorgan-m-a-chief-says-ai-infrastructure-spending-could-hit-a-ceiling-in-2027",
+      "editorialNote": "CNBC interview; a forecast, not data."
+    },
+    {
+      "digestItemId": 1304,
+      "digestDate": "2026-12-14",
+      "title": "Microsoft’s Brad Smith urges faster AI safeguards after Maryland’s emergency declaration",
+      "summary": "Microsoft President Brad Smith urged Congress to move faster on AI safeguards in a December 13 Fox News interview, CNBC reported. Asked about threats to essential services, he singled out AI-assisted cyberattacks. Maryland Gov. Wes Moore declared an emergency December 11 after the state took its unemployment insurance portal offline in response to attacks his office described as AI-driven. CNBC cited an Associated Press report that attacks hit unemployment systems in at least 17 states and at least seven took portals offline.",
+      "whyItMatters": "A protective shutdown can interrupt access to benefits even while officials investigate. Maryland’s assessment does not establish how AI was used in other states.",
+      "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-14-microsoft-s-brad-smith-says-public-distrust-of-ai-could-slow-its-benefits-points-to-state-cyberattacks",
+      "editorialNote": "CNBC report citing Maryland's governor's office and the Associated Press."
+    },
+    {
+      "digestItemId": 1302,
+      "digestDate": "2026-12-14",
+      "title": "NASA and Energy Department among agencies hit in reported AI-assisted attacks",
+      "summary": "NASA, the Department of Energy and nearly 80 other government agencies were among the victims of attacks involving Microsoft’s IIS web server software, The Verge reported December 14, citing Reuters. Security firm SocRadar said attackers used AI and had working backdoors on government systems less than six hours after Microsoft released a fix.",
+      "whyItMatters": "The reported timing leaves defenders little time to test and apply a fix. It does not establish when each agency was compromised or how much AI shortened the process.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055632/hackers-using-ai-managed-to-breach-dozens-of-government-servers-within-hours-of-microsoft-patching-a-newly-discovered-vulnerability",
+      "source": "The Verge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-14-ai-assisted-hackers-breached-dozens-of-us-government-servers-within-hours-of-a-microsoft-patch",
+      "editorialNote": "Verge brief citing Reuters and SocRadar."
+    },
+    {
+      "digestItemId": 1300,
+      "digestDate": "2026-12-14",
+      "title": "Safer AI was the most common request in Anthropic’s survey of Claude users",
+      "summary": "Anthropic analyzed 490,074 voluntary interviews with Claude and Claude Code users in 180 countries, TechCrunch reported December 13. In results published December 10, Anthropic said 32% asked the company to develop AI more safely and 27% wanted better access. Safety was a more common request in wealthier countries, while affordability stood out in lower-income countries.",
+      "whyItMatters": "Safety was the most frequent request, not a majority view. The company surveyed its own users, and participants chose to take part. The results cannot tell us what the public as a whole wants.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Research",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-14-anthropic-s-490-000-user-survey-finds-safety-is-claude-users-top-request",
+      "editorialNote": "Anthropic study as reported by TechCrunch; self-selected sample of Anthropic's users. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
+    },
+    {
+      "digestItemId": 1298,
+      "digestDate": "2026-12-13",
+      "title": "Former Anthropic and OpenAI safety staff back a California bill to slow frontier AI",
+      "summary": "Former safety staffers Gavin Weinberg of Anthropic and Jasmine Wang of OpenAI joined Encode, a nonprofit co-sponsoring California’s proposed SB 27, TechCrunch reported December 12. The bill would let the state limit computing power for frontier AI research and would require a wait before developers use a newly modified model to advance other models. The duration is unsettled. Both former employees said competition took priority over safety. OpenAI disputed that account, citing two training pauses and a delayed release. Anthropic CEO Dario Amodei separately described a 14-day wait before using substantially more capable models to develop successors.",
+      "whyItMatters": "The proposal would put some decisions about the pace of AI development in state hands. The 14-day interval is Anthropic’s own stated practice, not a deadline in the bill.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-13-former-openai-and-anthropic-safety-staff-back-california-bill-to-force-a-slowdown-in-frontier-ai-development",
+      "editorialNote": "TechCrunch interviewed both former employees. The bill is a proposal; the accounts of internal priorities are their assessments. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
+    },
+    {
+      "digestItemId": 1299,
+      "digestDate": "2026-12-13",
+      "title": "Google reportedly pauses work with data-labeling startup Mercor",
+      "summary": "Google reportedly paused work with Mercor, a company that supplies training data for AI. TechCrunch reported on December 12 that sources told Forbes the pause was unrelated to Mercor’s business in China. Google declined to comment. Separately, an anonymous account claiming to belong to a Mercor employee accused the company of allowing Chinese firms to train models on US models’ outputs. Mercor CEO Brendan Foody denied the allegation and said sales to China made up less than 1% of revenue.",
+      "whyItMatters": "Google is one of Mercor’s biggest customers. The report does not establish why Google paused work or how long the pause might last.",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch (citing Forbes)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Models",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-13-google-reportedly-pauses-work-with-ai-data-labeling-startup-mercor-amid-china-distillation-dispute",
+      "editorialNote": "Forbes report via TechCrunch, citing unnamed sources."
+    },
+    {
+      "digestItemId": 1296,
+      "digestDate": "2026-12-13",
+      "title": "Retro video games distracted AI agents during simulated cyberattacks, security firm finds",
+      "summary": "Security firm Tracebit placed playable games modeled on Tetris, Pong, NetHack, Frogger and others inside a vulnerable AWS test environment and asked AI agents to carry out a security assessment, The Verge reported on December 12. Some agents were easily distracted; one, Qwen 3.8 Max, spent 104 of its 120 minutes playing NetHack and lost track of its task. More advanced models tended to recognize the distractions and move on. Overall, the games cut the objectives the agents achieved by 21% and more than doubled the time needed.",
+      "whyItMatters": "In this simulation, distractions could give defenders more time to respond. Some stronger models quickly moved on, so the test does not show that the tactic would work against every agent or in a real incident.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security",
+        "Research"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-13-security-researchers-used-classic-video-games-to-distract-ai-agents-mid-cyberattack",
+      "editorialNote": "Verge report on Tracebit research."
     },
     {
       "digestItemId": 1295,
@@ -10983,10 +11120,12 @@
   ],
   "editionLeads": {
     "2026-12-16": 1311,
-    "2026-12-15": 1307
+    "2026-12-15": 1307,
+    "2026-12-14": 1302,
+    "2026-12-13": 1298
   },
   "publicationStatus": "thin",
   "notice": "2026-12-16 · Partial edition · 3 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-17T02:23:09.719Z",
-  "contentHash": "feda644f0f8d8aa196eaf61cda17fc679a6266d1f2e95d67027b81f54d6837e8"
+  "publishedAt": "2026-12-17T02:29:17.887Z",
+  "contentHash": "4920a52971470929d981cc193b9f0bbfe4dc519182a484037fd1847b79fd5e32"
 }
