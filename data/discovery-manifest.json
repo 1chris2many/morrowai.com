@@ -505,13 +505,16 @@
     "2026-12-15:1306": "news/2026-12-15/federal-panel-consolidates-lawsuits-alleging-grok-generated-child-sexual-abuse-material-1306.html",
     "2026-12-15:1308": "news/2026-12-15/officials-reassured-nvidia-s-board-before-jensen-huang-s-return-new-york-times-reports-1308.html",
     "2026-12-15:1307": "news/2026-12-15/oracle-s-cloud-infrastructure-revenue-rose-146-as-its-ai-buildout-pushed-free-cash-flow-1307.html",
-    "2026-12-15:1305": "news/2026-12-15/uk-regulator-tells-meta-to-let-rival-ai-agents-operate-on-whatsapp-1305.html"
+    "2026-12-15:1305": "news/2026-12-15/uk-regulator-tells-meta-to-let-rival-ai-agents-operate-on-whatsapp-1305.html",
+    "2026-12-16:1311": "news/2026-12-16/four-states-ask-federal-court-to-require-independent-safety-checks-for-high-risk-ai-1311.html",
+    "2026-12-16:1310": "news/2026-12-16/nvidia-pauses-some-ai-chip-shipments-to-china-that-export-rules-still-allow-reuters-repo-1310.html",
+    "2026-12-16:1312": "news/2026-12-16/satellite-data-reveal-nitrogen-oxide-emissions-from-spacex-s-memphis-area-ai-data-center-1312.html"
   },
   "counts": {
-    "stories": 504,
-    "editions": 101,
+    "stories": 507,
+    "editions": 102,
     "themes": 11,
-    "sitemap": 624
+    "sitemap": 628
   },
   "files": {
     "news/2026-09-01.html": {
@@ -2911,7 +2914,7 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-12-15.html": {
-      "sha256": "e186cccda0665a6d9eefb5728e979a983364eb1bff3b84ba3724bf3437f0092e",
+      "sha256": "6c084438bc047a003de15c0f0e5f124c75bbba43d9d1214508e50c9b2c059a4e",
       "lastmod": "2026-12-17"
     },
     "news/2026-12-15/ai-testing-firm-irregular-raises-200-million-after-its-environment-was-linked-to-summer-1309.html": {
@@ -2932,6 +2935,22 @@
     },
     "news/2026-12-15/uk-regulator-tells-meta-to-let-rival-ai-agents-operate-on-whatsapp-1305.html": {
       "sha256": "43493e6278c7e6535b50ae6c01bf82031f8503eb08e002a332049c00e6005532",
+      "lastmod": "2026-12-17"
+    },
+    "news/2026-12-16.html": {
+      "sha256": "bb81c53bdaaf97a902ddda07e6d9314eb67c600b39c21c69c25ff3bf7cc0bcb2",
+      "lastmod": "2026-12-17"
+    },
+    "news/2026-12-16/four-states-ask-federal-court-to-require-independent-safety-checks-for-high-risk-ai-1311.html": {
+      "sha256": "fd3dcc2e313371c672f6ac1b0b53de60fb5d3d6f88a38c52c454eb3430ee0f22",
+      "lastmod": "2026-12-17"
+    },
+    "news/2026-12-16/nvidia-pauses-some-ai-chip-shipments-to-china-that-export-rules-still-allow-reuters-repo-1310.html": {
+      "sha256": "1fe19de806afcfef3f936604066acf0bb52555a30b221e895f4f494ebef3b014",
+      "lastmod": "2026-12-17"
+    },
+    "news/2026-12-16/satellite-data-reveal-nitrogen-oxide-emissions-from-spacex-s-memphis-area-ai-data-center-1312.html": {
+      "sha256": "8d6247abfd448bdb1a7c96412309a6707acbc5c422fa794669ebade032fdcdf2",
       "lastmod": "2026-12-17"
     },
     "themes/agent-economics.html": {
@@ -2979,10 +2998,10 @@
       "lastmod": "2026-12-12"
     },
     "sitemap.xml": {
-      "sha256": "fb8f855e0028d1e87a054358faeb59e848f3ea352a1f6fe308f1d26b0b8572a5"
+      "sha256": "c3e3db861b61eb983fe56ebc1a14d9086b7382228eb3ebf607c0ec9772794997"
     },
     "js/analytics-pages.js": {
-      "sha256": "7951e4ef780e5634930740dfe731007612cab9f035f56955509edb82c2f97c77"
+      "sha256": "1727cce0f646596d2378debc54d2d37db1238e12f0a747c942bab89682c82300"
     }
   }
 }

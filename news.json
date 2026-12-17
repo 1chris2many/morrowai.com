@@ -1,18 +1,77 @@
 {
   "version": 1,
-  "digestDate": "2026-12-15",
+  "digestDate": "2026-12-16",
   "latestSavedDigest": "2026-12-16",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 3,
+    "sourceCount": 3,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
-  "pending": 26,
+  "pending": 23,
   "items": [
+    {
+      "digestItemId": 1311,
+      "digestDate": "2026-12-16",
+      "title": "Four states ask federal court to require independent safety checks for high-risk AI",
+      "summary": "Rhode Island, Kentucky, New Mexico and New Hampshire sued AI developers in federal court in Rhode Island on December 16. Defendants include OpenAI, Anthropic, Meta, Google, SpaceX, DeepSeek, Alibaba, Moonshot AI and Z.ai entities. The states allege negligence and public nuisance. They want the developers to stop developing and releasing models capable of causing or materially enabling large-scale harm until independent monitors verify that they are reasonably safe.",
+      "whyItMatters": "The states are asking for oversight before release, including during internal testing. Under their proposal, the court would approve the monitors and the companies would pay them. These are requests, not court orders.",
+      "url": "https://nmdoj.gov/wp-content/uploads/1-Filed-Complaint-12.16.2026-1.pdf",
+      "source": "U.S. District Court for Rhode Island filings via New Mexico Department of Justice",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-16-four-us-states-sue-openai-anthropic-google-meta-and-spacex-to-halt-ultrahazardous-ai-development",
+      "editorialNote": "Complaint and motion for a preliminary injunction, Rhode Island v. OpenAI Foundation et al., D.R.I. 1:26-cv-00944, filed December 16, 2026. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
+    },
+    {
+      "digestItemId": 1310,
+      "digestDate": "2026-12-16",
+      "title": "Nvidia pauses some AI chip shipments to China that export rules still allow, Reuters reports",
+      "summary": "On December 15, TechCrunch cited a Reuters report based on unnamed sources that Nvidia would suspend sales to China of four chips still permitted under US export rules, including the L20, RTX Pro 5000 and RTX Pro 6000D. Separately, Nvidia reportedly canceled plans to ship a small number of RTX Pro 5500 chips in December, partly because the system would have exceeded US computing limits. ByteDance, Alibaba and Tencent had reportedly set aside more than $35 billion for the 5500 cards. That figure is not the value of the canceled shipments.",
+      "whyItMatters": "A pause on permitted chips would narrow buyers’ options beyond what US export controls require. The report does not establish why Nvidia would take that step.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch (citing Reuters)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Hardware",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-16-nvidia-pauses-shipments-of-several-ai-chips-to-china-despite-export-rule-compliance",
+      "editorialNote": "TechCrunch citing Reuters. Nvidia did not immediately respond to TechCrunch’s request for comment."
+    },
+    {
+      "digestItemId": 1312,
+      "digestDate": "2026-12-16",
+      "title": "Satellite data reveal nitrogen oxide emissions from SpaceX’s Memphis-area AI data center",
+      "summary": "In a study published December 8, MIT and Carbon Mapper researchers estimated that SpaceX’s Colossus 2 data center near Memphis emitted about 870 kilograms of nitrogen oxides per hour on average. That is about 19 times the rate they would expect with standard turbine emissions controls. They analyzed satellite observations from August 2025 through August 2026, spanning the site’s January 2026 startup. The highest estimated rate was 1,250 kilograms per hour in August 2026. As of July, 14 of 69 turbines had the controls.",
+      "whyItMatters": "Satellite observations offer an independent way to track pollution as the facility adds controls. The estimates cover one site and are not direct measurements at its smokestacks.",
+      "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "source": "MIT News",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "AI costs",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-16-satellite-data-shows-pollution-surge-at-spacex-s-memphis-ai-data-center",
+      "editorialNote": "MIT News, December 9, on the December 8 PNAS study (DOI 10.1073/pnas.2629795123)."
+    },
     {
       "digestItemId": 1309,
       "digestDate": "2026-12-15",
@@ -10923,10 +10982,11 @@
     }
   ],
   "editionLeads": {
+    "2026-12-16": 1311,
     "2026-12-15": 1307
   },
-  "publicationStatus": "delayed",
-  "notice": "2026-12-15 · 5 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-17T02:13:45.829Z",
-  "contentHash": "d3945f8d0d23527ab10e079764fd04a5082686b4b1c594f1299dbeebce21879d"
+  "publicationStatus": "thin",
+  "notice": "2026-12-16 · Partial edition · 3 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-17T02:23:09.719Z",
+  "contentHash": "feda644f0f8d8aa196eaf61cda17fc679a6266d1f2e95d67027b81f54d6837e8"
 }
