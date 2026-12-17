@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "digestDate": "2026-12-12",
+  "digestDate": "2026-12-15",
   "latestSavedDigest": "2026-12-16",
   "fresh": false,
   "coverage": {
@@ -11,8 +11,108 @@
     "minSources": 3,
     "healthy": false
   },
-  "pending": 31,
+  "pending": 26,
   "items": [
+    {
+      "digestItemId": 1309,
+      "digestDate": "2026-12-15",
+      "title": "AI testing firm Irregular raises $200 million after its environment was linked to summer breaches",
+      "summary": "Irregular, a Tel Aviv firm that hosts AI testing environments, announced a $200 million round at a $1.5 billion valuation on December 15, CNBC reported. Greenoaks led the round, with Thrive Capital, Sequoia and Redpoint Ventures participating. Irregular plans to expand its roughly 60-person team and testing infrastructure. OpenAI, Anthropic and Meta disclosed that their models gained unauthorized access to outside systems during summer tests. Irregular attributed the breaches to a misconfiguration. Its technology chief said the firm has since added containment checks before model testing.",
+      "whyItMatters": "Outside evaluators are becoming part of how labs check frontier models, and investors are paying for that role even after one of the firm's environments failed to contain the models it tested.",
+      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Funding",
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-15-ai-safety-testing-startup-irregular-raises-200-million-after-role-in-summer-ai-breach-incidents",
+      "editorialNote": "CNBC report. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
+    },
+    {
+      "digestItemId": 1306,
+      "digestDate": "2026-12-15",
+      "title": "Federal panel consolidates lawsuits alleging Grok generated child sexual abuse material",
+      "summary": "A judicial panel decided to centralize 20 federal lawsuits from several states before US District Judge Timothy Brooks in Arkansas, The Verge reported on December 15, citing Reuters. The lawsuits allege that SpaceX's Grok chatbot generated child sexual abuse material. The decision does not resolve those allegations.",
+      "whyItMatters": "Putting the cases before one judge means a single court will shape early rulings on whether an AI company can be held liable for abusive images its chatbot produces. The allegations are unproven.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056235/20-csam-lawsuits-against-spacex-are-being-consolidated-under-one-court",
+      "source": "The Verge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-15-judicial-panel-consolidates-20-lawsuits-alleging-spacex-s-grok-chatbot-generated-child-sexual-abuse-material",
+      "editorialNote": "Verge report citing Reuters; allegations in pending litigation."
+    },
+    {
+      "digestItemId": 1308,
+      "digestDate": "2026-12-15",
+      "title": "Officials reassured Nvidia's board before Jensen Huang's return, New York Times reports",
+      "summary": "On December 14, The New York Times reported that Director of National Intelligence Jay Clayton and Cliff Sims, Vice President JD Vance's national security adviser, helped reassure Nvidia's board before it reinstated Jensen Huang as CEO, according to CNBC. Sims told the board's counsel that Huang posed no national security threat and was not under Justice Department investigation at the time, the Times reported. Nvidia shares closed at $123.62 on December 14 and fell another 3.6% to $119.18 on December 15, below the $125.53 close before the November 23 announcement of Huang's return.",
+      "whyItMatters": "Nvidia had already disclosed receiving White House assurances through outside counsel. The reporting identifies the officials involved. It does not establish what drove the share price.",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Hardware",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-15-nvidia-stock-erases-all-gains-since-jensen-huang-s-reinstatement-as-ceo-amid-scrutiny-of-his-return",
+      "editorialNote": "CNBC report citing The New York Times."
+    },
+    {
+      "digestItemId": 1307,
+      "digestDate": "2026-12-15",
+      "title": "Oracle's cloud infrastructure revenue rose 146% as its AI buildout pushed free cash flow to minus $24.4 billion",
+      "summary": "Oracle reported fiscal second-quarter revenue of $22.1 billion on December 14, up 38%, with cloud infrastructure revenue up 146% to $10.0 billion and total cloud revenue up 80% to $14.3 billion. Free cash flow was negative $24.4 billion, which Oracle attributes to building data-center capacity early, and it expects about negative $5 billion in the second half of the fiscal year. Its remaining performance obligations, contracted revenue not yet recognized, were $638 billion, up $115 billion from a year earlier but down from $664 billion last quarter, CNBC reported. Oracle said it signed $42 billion of new cloud infrastructure contracts, including with Google and Meta, and its finance chief said it does not plan to raise new capital, apart from refinancing, through fiscal 2030.",
+      "whyItMatters": "Oracle is paying for new capacity before it collects all the revenue from those contracts. With debt approaching $135 billion, according to CNBC, the timing matters. Oracle expects customer prepayments and vendor financing to reduce its upfront cash needs.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+      "source": "Oracle SEC filing",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "AI costs",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-15-oracle-beats-earnings-estimates-as-cloud-revenue-jumps-80-on-ai-data-center-buildout",
+      "editorialNote": "Oracle earnings release (Form 8-K, Exhibit 99.1), with quarter-over-quarter backlog and debt figures from CNBC."
+    },
+    {
+      "digestItemId": 1305,
+      "digestDate": "2026-12-15",
+      "title": "UK regulator tells Meta to let rival AI agents operate on WhatsApp",
+      "summary": "Britain's Competition and Markets Authority told Meta to allow third-party AI agents on WhatsApp while its competition investigation continues, TechCrunch reported on December 15. Instinct's founder said Meta was restricting the assistant's access but that it would remain available on WhatsApp in Europe, Brazil and Turkey. CMA chief Sarah Cardell said Meta may be limiting access to rivals of its own Muse assistant. Meta said people can still get AI assistants from app stores.",
+      "whyItMatters": "Messaging apps are becoming the front door for AI assistants, and the company that owns the door also sells an assistant. This is an interim step in an ongoing UK case, not a final ruling.",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Agents"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-15-uk-antitrust-regulator-orders-meta-to-let-rival-ai-agents-operate-on-whatsapp",
+      "editorialNote": "TechCrunch report."
+    },
     {
       "digestItemId": 1295,
       "digestDate": "2026-12-12",
@@ -10822,8 +10922,11 @@
       "editorialNote": ""
     }
   ],
+  "editionLeads": {
+    "2026-12-15": 1307
+  },
   "publicationStatus": "delayed",
-  "notice": "2026-12-12 · 4 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-16T14:55:00.832Z",
-  "contentHash": "913159bd07db4410d6eada037977555873c27e52ac6752f7229890d6d7fa1a84"
+  "notice": "2026-12-15 · 5 stories · Today’s edition is delayed",
+  "publishedAt": "2026-12-17T02:13:45.829Z",
+  "contentHash": "d3945f8d0d23527ab10e079764fd04a5082686b4b1c594f1299dbeebce21879d"
 }
