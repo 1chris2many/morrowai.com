@@ -515,13 +515,23 @@
     "2026-12-14:1300": "news/2026-12-14/safer-ai-was-the-most-common-request-in-anthropic-s-survey-of-claude-users-1300.html",
     "2026-12-13:1298": "news/2026-12-13/former-anthropic-and-openai-safety-staff-back-a-california-bill-to-slow-frontier-ai-1298.html",
     "2026-12-13:1299": "news/2026-12-13/google-reportedly-pauses-work-with-data-labeling-startup-mercor-1299.html",
-    "2026-12-13:1296": "news/2026-12-13/retro-video-games-distracted-ai-agents-during-simulated-cyberattacks-security-firm-finds-1296.html"
+    "2026-12-13:1296": "news/2026-12-13/retro-video-games-distracted-ai-agents-during-simulated-cyberattacks-security-firm-finds-1296.html",
+    "2026-12-18:1322": "news/2026-12-18/amazon-and-microsoft-join-the-white-house-s-voluntary-ai-safety-accord-1322.html",
+    "2026-12-18:1319": "news/2026-12-18/anthropic-offers-up-to-100-million-to-test-biology-hypotheses-generated-by-claude-1319.html",
+    "2026-12-18:1318": "news/2026-12-18/lutnick-proposes-automatic-shutdown-for-restricted-ai-chips-taken-into-china-1318.html",
+    "2026-12-18:1320": "news/2026-12-18/micron-s-revenue-more-than-quadruples-on-ai-memory-demand-but-shares-slip-1320.html",
+    "2026-12-18:1321": "news/2026-12-18/mistral-releases-nano-and-flash-5-open-weight-models-1321.html",
+    "2026-12-17:1316": "news/2026-12-17/former-anthropic-and-openai-staff-question-how-the-labs-handled-safety-before-launches-1316.html",
+    "2026-12-17:1313": "news/2026-12-17/google-releases-titanium-a-frontier-ai-model-built-for-cybersecurity-to-a-small-group-of-1313.html",
+    "2026-12-17:1314": "news/2026-12-17/incoming-house-energy-and-commerce-chair-plans-2027-hearing-with-ai-ceos-1314.html",
+    "2026-12-17:1315": "news/2026-12-17/lenders-grow-more-selective-on-ai-data-center-debt-as-borrowing-costs-climb-1315.html",
+    "2026-12-17:1317": "news/2026-12-17/tsmc-confirms-a-22-6-billion-texas-chip-plant-as-samsung-plans-three-more-in-the-state-1317.html"
   },
   "counts": {
-    "stories": 514,
-    "editions": 104,
+    "stories": 524,
+    "editions": 106,
     "themes": 11,
-    "sitemap": 637
+    "sitemap": 649
   },
   "files": {
     "news/2026-09-01.html": {
@@ -2981,8 +2991,8 @@
       "lastmod": "2026-12-17"
     },
     "news/2026-12-16.html": {
-      "sha256": "bb81c53bdaaf97a902ddda07e6d9314eb67c600b39c21c69c25ff3bf7cc0bcb2",
-      "lastmod": "2026-12-17"
+      "sha256": "98b9980c79b0159b87bb5d22cc5e2f0ae5d67a753231fbe36a58c18087ef0229",
+      "lastmod": "2026-12-18"
     },
     "news/2026-12-16/four-states-ask-federal-court-to-require-independent-safety-checks-for-high-risk-ai-1311.html": {
       "sha256": "fd3dcc2e313371c672f6ac1b0b53de60fb5d3d6f88a38c52c454eb3430ee0f22",
@@ -2995,6 +3005,54 @@
     "news/2026-12-16/satellite-data-reveal-nitrogen-oxide-emissions-from-spacex-s-memphis-area-ai-data-center-1312.html": {
       "sha256": "8d6247abfd448bdb1a7c96412309a6707acbc5c422fa794669ebade032fdcdf2",
       "lastmod": "2026-12-17"
+    },
+    "news/2026-12-17.html": {
+      "sha256": "4e77b31614595c8fd00c42a088e02425bf4f414a360df1bd53de4d53c657c492",
+      "lastmod": "2026-12-18"
+    },
+    "news/2026-12-17/former-anthropic-and-openai-staff-question-how-the-labs-handled-safety-before-launches-1316.html": {
+      "sha256": "21c0ac07c99a263590fe68af907f4a1bbf4dbf1741f86d279e624b0cd61e59fc",
+      "lastmod": "2026-12-18"
+    },
+    "news/2026-12-17/google-releases-titanium-a-frontier-ai-model-built-for-cybersecurity-to-a-small-group-of-1313.html": {
+      "sha256": "527389b738a6b4a35dbc7d29478e2fc400610ebd3aeee27b484ac85503dca716",
+      "lastmod": "2026-12-18"
+    },
+    "news/2026-12-17/incoming-house-energy-and-commerce-chair-plans-2027-hearing-with-ai-ceos-1314.html": {
+      "sha256": "965469d6d1aeb1a3ebbce51bca76de1fc44558d9ed07711d8683a5043c2b20d4",
+      "lastmod": "2026-12-18"
+    },
+    "news/2026-12-17/lenders-grow-more-selective-on-ai-data-center-debt-as-borrowing-costs-climb-1315.html": {
+      "sha256": "7bc3462ce2f702e92a9bf3252135cfcd57e4ad10adfc27d4f35aacc99f0fe9d8",
+      "lastmod": "2026-12-18"
+    },
+    "news/2026-12-17/tsmc-confirms-a-22-6-billion-texas-chip-plant-as-samsung-plans-three-more-in-the-state-1317.html": {
+      "sha256": "fbea1055da1179f86e2edd270453a472e639a55af82d976e148620bb32bde0b6",
+      "lastmod": "2026-12-18"
+    },
+    "news/2026-12-18.html": {
+      "sha256": "8dd0c7cd5b66469565af423d6f8b2d4f1266e4e5bf2ec0ef465c3e1cf51f8295",
+      "lastmod": "2026-12-18"
+    },
+    "news/2026-12-18/amazon-and-microsoft-join-the-white-house-s-voluntary-ai-safety-accord-1322.html": {
+      "sha256": "a7343f15fc46d1295aa1db5a2e0fc102e3ac3a7f99ce2b64100507894aed2d94",
+      "lastmod": "2026-12-18"
+    },
+    "news/2026-12-18/anthropic-offers-up-to-100-million-to-test-biology-hypotheses-generated-by-claude-1319.html": {
+      "sha256": "6bbf9e9c985688f300821d5de64dc9941351e2a9df9a81296143c6c3911730a3",
+      "lastmod": "2026-12-18"
+    },
+    "news/2026-12-18/lutnick-proposes-automatic-shutdown-for-restricted-ai-chips-taken-into-china-1318.html": {
+      "sha256": "cec04330cbf3ca790900d3aaf492269d00117ff3b0574bf18f25a58f197d7a7f",
+      "lastmod": "2026-12-18"
+    },
+    "news/2026-12-18/micron-s-revenue-more-than-quadruples-on-ai-memory-demand-but-shares-slip-1320.html": {
+      "sha256": "56a06f55d20f95cf6b11230b1769ea59cbda77b9aa7d1ac3aa66c01b3c917e0b",
+      "lastmod": "2026-12-18"
+    },
+    "news/2026-12-18/mistral-releases-nano-and-flash-5-open-weight-models-1321.html": {
+      "sha256": "379581701f15ab9562cfe23670f525cf7f45e2d58779b774b376a38ca6a08709",
+      "lastmod": "2026-12-18"
     },
     "themes/agent-economics.html": {
       "sha256": "14e05072d9136f41896f820021a43eec32068705ce12648e0f1f59a140a53e28",
@@ -3041,10 +3099,10 @@
       "lastmod": "2026-12-12"
     },
     "sitemap.xml": {
-      "sha256": "e91df5ac8c582560604dcbbbc057edf4bfd81cd536e4811fa684fd8ce9dfdd76"
+      "sha256": "644e053185d04cab03b595ddee79dedf45f89a795327575e342dcde807f618cc"
     },
     "js/analytics-pages.js": {
-      "sha256": "bc062b4bba57073fcaba6ee114947498f42816dde1c0f82272ce08a2d98b40a6"
+      "sha256": "36df8ea3b99df43e2a8421074c3c8ed64b7fccc2e7b9e5a47f7334820aed070b"
     }
   }
 }
