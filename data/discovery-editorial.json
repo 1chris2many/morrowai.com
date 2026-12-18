@@ -548,6 +548,60 @@
       "seoDescription": "In Anthropic’s opt-in study, 32% asked for safer AI and 27% wanted better access. The participants do not represent the general public.",
       "seoTitle": "Safer AI tops requests in Anthropic’s Claude user survey",
       "disclosure": true
+    },
+    "2026-12-17:1316": {
+      "fingerprint": "3c97cf6569faa28287db302ea180c04a370e54c9f4d11d9c954decb79d84904e",
+      "seoDescription": "Former staff challenged Anthropic’s prelaunch security changes and OpenAI’s handling of safety reviews in filings in a four-state lawsuit.",
+      "seoTitle": "Ex-staff question safety reviews at OpenAI and Anthropic",
+      "disclosure": true
+    },
+    "2026-12-17:1313": {
+      "fingerprint": "5fd14d5ba5dc27b9acc6a565abf0bb5592c937746f02f5d4692ce54716c48507",
+      "seoDescription": "Google's Titanium is a cybersecurity frontier model for vetted partners; Google says partners found over 100 zero-days in 48 hours.",
+      "seoTitle": "Google releases Titanium, a frontier cybersecurity AI model"
+    },
+    "2026-12-17:1315": {
+      "fingerprint": "94e5c526ce947372dfe905c4fc86fcadd3db32a88351c2814642b444f345257c",
+      "seoDescription": "CNBC reports that Anthropic is sharing the interest cost on TeraWulf’s Kentucky bonds as lenders become more selective about AI data centers.",
+      "seoTitle": "Lenders get more selective on AI data-center debt",
+      "disclosure": true
+    },
+    "2026-12-17:1317": {
+      "fingerprint": "85d587551a60a7899312327c4e6a26f30354d047293f0f8e51ed267784164c17",
+      "seoDescription": "TSMC confirmed a $22.6 billion 2-nanometer plant in Brazos County, Texas, and Samsung announced three more Texas fabs, for $133 billion in the state.",
+      "seoTitle": "TSMC confirms $22.6B Texas fab; Samsung plans three more"
+    },
+    "2026-12-17:1314": {
+      "fingerprint": "e2b098603ea84f2fdfe57f72074c314bf1af8586aee1ad7eb22b3d7329793a93",
+      "seoDescription": "Frank Pallone plans a House hearing with frontier AI executives in early 2027. He did not name the executives.",
+      "seoTitle": "Pallone plans 2027 hearing with frontier AI CEOs"
+    },
+    "2026-12-18:1318": {
+      "fingerprint": "8ad08ba6a0e6c4f046889ff27b1bd278b6f576a06320ab9003411b72f4a7ab68",
+      "seoDescription": "Howard Lutnick says Commerce is drafting a rule to require automatic shutdown of export-restricted AI chips taken into China.",
+      "seoTitle": "Lutnick plans rule to disable AI chips smuggled into China"
+    },
+    "2026-12-18:1322": {
+      "fingerprint": "6c6cb27cc1328ee972cafe8913aa9351095b70701b9fc4c6947982988927a301",
+      "seoDescription": "Amazon and Microsoft joined the voluntary White House AI safety accord. Their timetable for implementing it was not specified.",
+      "seoTitle": "Amazon and Microsoft join White House AI safety accord",
+      "disclosure": true
+    },
+    "2026-12-18:1320": {
+      "fingerprint": "3ea926008d0e1a81f91d1801a75418bea4355458d696c4bae9ad3adf095f9245",
+      "seoDescription": "Micron’s fiscal first-quarter revenue rose to $63.61 billion from $13.64 billion a year earlier. Gross margin reached 86.7%.",
+      "seoTitle": "Micron revenue more than quadruples on AI memory demand"
+    },
+    "2026-12-18:1319": {
+      "fingerprint": "55d28764f88afea5b4a3cd493dcbd3c8ca61d75ac678896cf0f73fe94189c36d",
+      "seoDescription": "Anthropic published some of Claude’s biology hypotheses and is offering up to $100 million in grants for scientists to test them.",
+      "seoTitle": "Anthropic offers up to $100M to test Claude’s hypotheses",
+      "disclosure": true
+    },
+    "2026-12-18:1321": {
+      "fingerprint": "8697f473e98e4d8edb80c4c5bb13ad6630fd4c5b720183f388fca72738151ba8",
+      "seoDescription": "Mistral released Nano and Flash 5, two open-weight models developed with Nvidia. Mistral says Nano can run on a single H100.",
+      "seoTitle": "Mistral releases Nano and Flash 5 open-weight models"
     }
   },
   "themes": {
