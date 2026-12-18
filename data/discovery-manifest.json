@@ -3021,8 +3021,8 @@
       "lastmod": "2026-12-12"
     },
     "themes/evals.html": {
-      "sha256": "3e3b84f7ac637825ff10ec97653e5d967a94c293ec4746c913d218272381f67e",
-      "lastmod": "2026-12-12"
+      "sha256": "aa388708a00c4797faef2a76082f4998150e7f9f4879a5a8c143be98fb6fb7b4",
+      "lastmod": "2026-12-18"
     },
     "themes/open-weights.html": {
       "sha256": "3f8f06cb0cd9fc21e122b352436aedc53e2edee1062d6c2b836de4e33a9dc9c6",
@@ -3041,7 +3041,7 @@
       "lastmod": "2026-12-12"
     },
     "sitemap.xml": {
-      "sha256": "602d54db686df577ccf6983ef7fc7369ff79944cf386a06ecd7d3bfd912ba215"
+      "sha256": "e91df5ac8c582560604dcbbbc057edf4bfd81cd536e4811fa684fd8ce9dfdd76"
     },
     "js/analytics-pages.js": {
       "sha256": "bc062b4bba57073fcaba6ee114947498f42816dde1c0f82272ce08a2d98b40a6"
