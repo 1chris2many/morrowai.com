@@ -3055,12 +3055,12 @@
       "lastmod": "2026-12-18"
     },
     "themes/agent-economics.html": {
-      "sha256": "14e05072d9136f41896f820021a43eec32068705ce12648e0f1f59a140a53e28",
-      "lastmod": "2026-12-12"
+      "sha256": "e01ba8cb901f167b8071df5d0757cd5b8de86b3c5e6ff0e111ed5880784373d7",
+      "lastmod": "2026-12-19"
     },
     "themes/ai-infrastructure.html": {
-      "sha256": "43f1d3d625ed8a8a569273edb346361f2433a14a6618090a5fefbae3f9418084",
-      "lastmod": "2026-12-12"
+      "sha256": "4f3f5a2bb45e4d506da6e5e62c80e70d81a72966154e3b5aed84630ec932c877",
+      "lastmod": "2026-12-19"
     },
     "themes/ai-market-leadership.html": {
       "sha256": "a236bfac2042d6686420e9cf7d1add041133ecaabd05020e0b14231ac98708ec",
@@ -3091,15 +3091,15 @@
       "lastmod": "2026-12-12"
     },
     "themes/safety-vs-capability.html": {
-      "sha256": "c222005c4f8757cef5a2ed82ed8aba82de6d4db294579fc0bf552633e0671cc0",
-      "lastmod": "2026-12-12"
+      "sha256": "9aec81cb2c8f8f7717169e9361ee00e3c28386a92d6dbd2a9fa73868cf6096ac",
+      "lastmod": "2026-12-19"
     },
     "themes/workplace-agents.html": {
-      "sha256": "3f0f3944c5914da5a5aa369e3b7b55fed6a6754b16abc9f286123033c98c5427",
-      "lastmod": "2026-12-12"
+      "sha256": "52d6019dfb2ece7d74758164cf9d410ae8ef230c803d3707fdcf8e4a84ee2146",
+      "lastmod": "2026-12-19"
     },
     "sitemap.xml": {
-      "sha256": "644e053185d04cab03b595ddee79dedf45f89a795327575e342dcde807f618cc"
+      "sha256": "aa47c26bccadd1153425625437f5ed5092ad95e176068cc319807d5009491563"
     },
     "js/analytics-pages.js": {
       "sha256": "36df8ea3b99df43e2a8421074c3c8ed64b7fccc2e7b9e5a47f7334820aed070b"
