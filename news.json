@@ -6,7 +6,7 @@
   "coverage": {
     "count": 0,
     "sourceCount": 0,
-    "targetMin": 3,
+    "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
@@ -11324,6 +11324,6 @@
   },
   "publicationStatus": "delayed",
   "notice": "2026-12-18 · 5 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-20T14:56:14.049Z",
-  "contentHash": "9a5266ad026147856b37929d78980f151989bd083dd83162729de3dff1a3d7b4"
+  "publishedAt": "2026-12-21T08:11:16.210Z",
+  "contentHash": "9d284c95b8a195e5293a5c3b4e86b65af2b064aa85d44dc680fdaaa45353d3f7"
 }
