@@ -44,7 +44,7 @@ export function excerpt(raw,limit=155){
   // Extremely long first token/quotation: use no invented snippet.
   return '';
 }
-export function storyDescription(item,override){const first=firstSentence(item.summary);return first.length<=155?first:override?.seoDescription||excerpt(first);}
+export function storyDescription(item,override){const approved=override?.seoDescription;if(typeof approved==='string'&&approved.length>0&&approved.length<=155)return approved;const first=firstSentence(item.summary);return first.length<=155?first:excerpt(first);}
 function titleText(text){return text.length<=44?text+' | Useful AI Werks':text;}
 function rootLinks(html){return html.replace(/(href|src)="(?![a-z]+:|\/|#)([^"?]+)([^"]*)"/gi,(_,attr,path,tail)=>`${attr}="/${path.replace(/^\.\//,'')}${tail}"`);}
 const header='<a class="skip-link" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="/">USEFUL AI <span>WERKS</span></a><nav aria-label="Main navigation"><a href="/news.html">AI Digest</a><a href="/themes.html">Developing stories</a><a href="/perspectives.html">Perspectives</a><a href="/#team">Team</a><a href="/#contact">Work with Chris</a></nav></header>';

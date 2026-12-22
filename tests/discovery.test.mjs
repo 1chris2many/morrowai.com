@@ -81,7 +81,8 @@ test('metadata cannot inject markup; titles and summaries remain text',()=>{
 });
 test('descriptions use a complete sentence or approved copy, and fallback avoids cutting numbers and quotes',()=>{
   assert.equal(firstSentence('Revenue was $3.5 billion. Another sentence.'),'Revenue was $3.5 billion.');
-  assert.equal(storyDescription({summary:'Short first sentence. Second.'},{seoDescription:'Override.'}),'Short first sentence.');
+  assert.equal(storyDescription({summary:'Short first sentence. Second.'},{seoDescription:'Override.'}),'Override.');
+  assert.equal(storyDescription({summary:'Short first sentence. Second.'},undefined),'Short first sentence.');
   assert.equal(storyDescription({summary:'Long '.repeat(60)},{seoDescription:'Reviewed description.'}),'Reviewed description.');
   const raw='A company said “'+('a long quoted statement '.repeat(15))+'” and reported $3.5 billion.';
   const short=excerpt(raw);assert.ok(short.length<=155);assert.equal((short.match(/“/g)||[]).length,(short.match(/”/g)||[]).length);
