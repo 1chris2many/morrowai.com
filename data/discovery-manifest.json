@@ -542,13 +542,14 @@
     "2026-12-19:1328": "news/2026-12-19/new-york-fed-s-williams-says-ai-driven-demand-will-likely-require-higher-interest-rates-1328.html",
     "2026-12-19:1324": "news/2026-12-19/newsweek-sues-openai-over-alleged-use-of-journalism-to-train-chatgpt-1324.html",
     "2026-12-19:1327": "news/2026-12-19/nvidia-asks-cloud-providers-to-check-who-uses-rented-ai-chips-1327.html",
-    "2026-12-19:1323": "news/2026-12-19/two-banks-anthropic-forecasts-depend-on-faster-ai-research-1323.html"
+    "2026-12-19:1323": "news/2026-12-19/two-banks-anthropic-forecasts-depend-on-faster-ai-research-1323.html",
+    "2026-12-21:1333": "news/2026-12-21/anthropic-plans-to-block-some-ai-research-on-its-next-claude-opus-model-1333.html"
   },
   "counts": {
-    "stories": 541,
+    "stories": 542,
     "editions": 110,
     "themes": 11,
-    "sitemap": 670
+    "sitemap": 671
   },
   "files": {
     "news/2026-09-01.html": {
@@ -3112,23 +3113,27 @@
       "lastmod": "2026-12-22"
     },
     "news/2026-12-21.html": {
-      "sha256": "6ad5d3b2edf676109320442615ea6e76f57709f7a32b6fe3b29ef4c45ea21f56",
+      "sha256": "e03c7f600c2a1a9a0756bd49db72e3e34c7bdc6e2d719f884a280f5a4081da71",
       "lastmod": "2026-12-22"
     },
     "news/2026-12-21/amazon-lets-an-outside-ai-shopping-agent-use-its-recommendations-for-the-first-time-1336.html": {
-      "sha256": "3e16b9734629d06a225c64e7768c69a7967e26bb31569a55c3ad95129808a1d1",
+      "sha256": "bee9ead7243fd6c909268910e8a19d0a908c9dca39b00b698974c8215947bf64",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-21/anthropic-plans-to-block-some-ai-research-on-its-next-claude-opus-model-1333.html": {
+      "sha256": "53c664eb8c7564f97e5ef16797bad622a91cd49511d3872be2bdfe2c44d2e688",
       "lastmod": "2026-12-22"
     },
     "news/2026-12-21/nadella-warns-ai-powered-attacks-could-impose-a-permanent-tax-on-businesses-1334.html": {
-      "sha256": "4c4b6d40cdfdc0ce07e684ad114eb3b9ef9ae9d02704ce32e6c1ca93905c26a7",
+      "sha256": "e7e917a266504fe631b4ad5adb5131dcd286bf46fbff201ba8b8a3bca5ad4a62",
       "lastmod": "2026-12-22"
     },
     "news/2026-12-21/openai-opens-a-limited-access-program-for-its-new-gpt-ada-model-1335.html": {
-      "sha256": "bf951cb1701e768cbfba79ce96a42417bf77bd4fc363800a344d98341cfd2316",
+      "sha256": "a5849a912ec8d8a8cf3002d7db01151095453af985d7c48af67037c3a24f1cf8",
       "lastmod": "2026-12-22"
     },
     "news/2026-12-21/senate-unanimously-passes-new-ai-chip-export-controls-1332.html": {
-      "sha256": "0b66bba3457bb6e1f6b0a3894f74a2b866aa1a30d50f0e485a4a6ccf543d0817",
+      "sha256": "1ad17b45445505a09635e07f43bd91b85e20b6a60fe43ac2ff6f5902e6816ec4",
       "lastmod": "2026-12-22"
     },
     "news/2026-12-22.html": {
@@ -3200,10 +3205,10 @@
       "lastmod": "2026-12-19"
     },
     "sitemap.xml": {
-      "sha256": "4cd93ef894fe6033588e0d06dda298a2acb5ec8f3923747d8be3c25de7d148ba"
+      "sha256": "83274470bce86336a774008325a72790866b69c951fb0c924d5d5b2e82331a76"
     },
     "js/analytics-pages.js": {
-      "sha256": "a818ca853fb93787d148ecab7a17f19eff98e1c38d3352b5803a299122d0164b"
+      "sha256": "77ec11aef78c17b1051c08b976956f558efb6ed5e9bc0938f6da8f0d1d935dbf"
     }
   }
 }

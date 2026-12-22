@@ -21,12 +21,12 @@
       "healthy": true
     },
     "2026-12-21": {
-      "count": 4,
-      "sourceCount": 2,
+      "count": 5,
+      "sourceCount": 3,
       "targetMin": 5,
       "targetMax": 8,
       "minSources": 3,
-      "healthy": false
+      "healthy": true
     },
     "2026-12-20": {
       "count": 2,
@@ -893,7 +893,7 @@
       "healthy": false
     }
   },
-  "pending": 18,
+  "pending": 17,
   "items": [
     {
       "digestItemId": 1337,
@@ -1012,6 +1012,26 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-21-amazon-reverses-course-lets-ai-shopping-agent-instinct-access-its-site",
       "editorialNote": "CNBC report."
+    },
+    {
+      "digestItemId": 1333,
+      "digestDate": "2026-12-21",
+      "title": "Anthropic plans to block some AI research on its next Claude Opus model",
+      "summary": "Anthropic said on December 18 that its next Opus model will block work on pretraining large language models. The company says users will see when a block applies and can continue on an earlier model. Separately, since launching Claude Fable 5.2, Anthropic says it has changed training to slow gains in AI research capabilities in its public models. Its internal research models do not have these limits.",
+      "whyItMatters": "Anthropic says it can control who sees discoveries made inside its lab. The policy would give its own researchers access to capabilities that outside teams using the new model would lack.",
+      "editorialNote": "Based on Anthropic’s announcement. The effects are not independently verified. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Research"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-21-anthropic-expands-safeguards-barring-claude-from-helping-pre-train-new-ai-models"
     },
     {
       "digestItemId": 1334,
@@ -12541,6 +12561,6 @@
   },
   "publicationStatus": "current",
   "notice": "2026-12-22 · 5 stories",
-  "publishedAt": "2026-12-22T20:33:31.156Z",
-  "contentHash": "215c231966912debbc44b5418a118629ff9796c3c6afa96f8117aec15d6a0046"
+  "publishedAt": "2026-12-22T20:36:32.446Z",
+  "contentHash": "e35e296898d67ae981439c0d30914a97d3e3b0da87559deb70b11faeec872225"
 }
