@@ -552,8 +552,8 @@
   },
   "files": {
     "news/2026-09-01.html": {
-      "sha256": "4b869c6cfdd2f2319fc94fc7c7012168b0c91917cb0d41f11049bc477242ff04",
-      "lastmod": "2026-12-12"
+      "sha256": "ba7555aaaff578b8ab3fa540ec9560c2f710db397673ebba6ac00ceea174b625",
+      "lastmod": "2026-12-22"
     },
     "news/2026-09-01/bank-of-england-governor-warns-g20-that-frontier-ai-threatens-financial-stability-647.html": {
       "sha256": "e510a4fbc8112a0abdcd5bc52790a85951448be4fbe9d9648e167c8f4ecf09b5",
@@ -568,8 +568,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-09-02.html": {
-      "sha256": "1f859d709927a5978208569add41d7cbedfa08a543a7508764b9b540f4f5b34a",
-      "lastmod": "2026-12-12"
+      "sha256": "4fb34ed8a114af3a63e0b2e5c06b7a98f3eb5c44a1c1d6c359c098c035ecbdcc",
+      "lastmod": "2026-12-22"
     },
     "news/2026-09-02/anthropic-releases-fable-5-1-and-mythos-5-1-cutting-fable-cache-read-prices-75-654.html": {
       "sha256": "a6b3e738de781347f0a123487d095f10829dbbb8287377b05c65d36388140a50",
@@ -580,16 +580,16 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-09-03.html": {
-      "sha256": "9cf88d9a62902a8c3dfe25566973d49d80b453c21ab777b0b3e7843336b5dbf8",
-      "lastmod": "2026-12-12"
+      "sha256": "840fd7f5bfdae282397b7a5f0609010d485fef834af888cbf7e46d2460b7fe69",
+      "lastmod": "2026-12-22"
     },
     "news/2026-09-03/thesequence-asks-how-ai-companies-can-sustain-a-competitive-advantage-664.html": {
       "sha256": "ce06459eac22cb65035519cf15eaf416c673583f44785c3d9a976919622ce6cc",
       "lastmod": "2026-12-12"
     },
     "news/2026-09-04.html": {
-      "sha256": "b2e44d6c72bb425faca9881decdb03c5ec1316b376f20f89e62e8820c10c8a56",
-      "lastmod": "2026-12-12"
+      "sha256": "62dfba5ecf07ccac4dc36214ed981531df5db6ef76f827d358f5c0be85140548",
+      "lastmod": "2026-12-22"
     },
     "news/2026-09-04/openai-and-anthropic-disclosures-highlight-ai-cybersecurity-risks-673.html": {
       "sha256": "a30742f8b73fb325513912bd080d94dbf32a792050e703abc4b99f346bdde6d7",
@@ -604,16 +604,16 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-09-05.html": {
-      "sha256": "cfbb2f5b9e1587ddf59ee4d556c6cff4430bb95bd8d88a88bbd6336e5529d700",
-      "lastmod": "2026-12-12"
+      "sha256": "67beef7791d57a4dfb58b2f824f49e4486c8f0373dde233bda9a0b6b3a8f71ad",
+      "lastmod": "2026-12-22"
     },
     "news/2026-09-05/analyst-examines-nvidia-s-revenue-per-gigawatt-outlook-683.html": {
       "sha256": "cad0458daac3b8e2d7d408b3ae5e998fe6076f8930576bf506bdf172474ddb7f",
       "lastmod": "2026-12-12"
     },
     "news/2026-09-08.html": {
-      "sha256": "6fa6f86cfc2ec74480a265e41fda9f390cb86d429d1a3bbc03742b0ca798bb17",
-      "lastmod": "2026-12-12"
+      "sha256": "0121d5f3546860ce291f2c72a264e579aacc43363edafa18032bc1d996df8942",
+      "lastmod": "2026-12-22"
     },
     "news/2026-09-08/nvidia-agrees-to-buy-hugging-face-for-12-9-billion-709.html": {
       "sha256": "d62d5322000c0d08e235919c09d2f4d59cae25a34b5f4bcac0b28ef9a2831590",
@@ -628,8 +628,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-09-09.html": {
-      "sha256": "2c9bfb0cc85d01aec7d02dbb742e542ed69408cff0792d6e2dfe24faa525dc08",
-      "lastmod": "2026-12-12"
+      "sha256": "e882f452613553a195b9f1af13a937a6b87269c0d9ad6ed81eafae940781a746",
+      "lastmod": "2026-12-22"
     },
     "news/2026-09-09/anthropic-publishes-an-interactive-tool-modeling-ai-s-potential-economic-disruption-720.html": {
       "sha256": "0eaf1b3ece8ad1e7640e23baaa66f2d13e63e0b1284e67425d1714d99f29dbfd",
@@ -640,8 +640,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-09-10.html": {
-      "sha256": "74650b002f133734ccc74b4dc2c940d3d34d9269822019ed976e6e8a3247aeaa",
-      "lastmod": "2026-12-12"
+      "sha256": "302d9ce33b5aa8985d95ed1360d3c45a6ac383c0d0034d5a33731fe66da03234",
+      "lastmod": "2026-12-22"
     },
     "news/2026-09-10/google-commits-roughly-15b-13b-to-finnish-ai-infrastructure-backed-by-a-22-year-nuclear-730.html": {
       "sha256": "e84acb887e4792e2e968ebfb0a837d3799375f01960437756fddd0d8707325f3",
@@ -652,8 +652,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-09-11.html": {
-      "sha256": "d7e3f9392aedae3a6ab7efc7a6fda1c394253ef8fa2db0c20be924d5fc0fcc44",
-      "lastmod": "2026-12-12"
+      "sha256": "f7a816a6462312bc6a3fed1db5a0a841974eb88458f3a4c29f9aaf69cd7d71c1",
+      "lastmod": "2026-12-22"
     },
     "news/2026-09-11/companies-use-open-models-and-task-routing-to-reduce-ai-costs-741.html": {
       "sha256": "abbb7cfeb53ec91ac1d5e4260fcad29ff50bce9e66d5fc0edb0391a06371622d",
@@ -668,8 +668,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-09-12.html": {
-      "sha256": "5777b7e753e498b04420aaeca6976ef88d1cfff64827d377a7e5b4e4ed8cb381",
-      "lastmod": "2026-12-12"
+      "sha256": "4345ba37cff7930ca10328ee5ea03c9572a98b050d8e034722983b304c7617ed",
+      "lastmod": "2026-12-22"
     },
     "news/2026-09-12/anthropic-reports-claude-code-use-in-a-guided-weapons-project-751.html": {
       "sha256": "cf282888f176a0c3359b54001961dc4674b058cda6991184c1e6d647936f2afc",
@@ -684,16 +684,16 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-09-13.html": {
-      "sha256": "e27dabb66775f149203e9f483e0dc862a340a0fcb5499efae82c3188a597ba89",
-      "lastmod": "2026-12-12"
+      "sha256": "c5b81f366bfb774ce0c666c9953792c9cb5ec911aebb53b6d4ff6b9984f422fa",
+      "lastmod": "2026-12-22"
     },
     "news/2026-09-13/anthropic-ceo-calls-for-a-slower-pace-of-ai-development-761.html": {
       "sha256": "a2f9da8adbc1161f086022691764b79e882c838c565883c692d7200a04bd651e",
       "lastmod": "2026-12-12"
     },
     "news/2026-09-15.html": {
-      "sha256": "f094b9b92261c8dece33581de4a2d38cf750f62ea6f802dce57320fa7c60f0ca",
-      "lastmod": "2026-12-12"
+      "sha256": "52afe0adfd77afc0726e0aea010023f86540c313fb0773aa6ca0822afdfbeb77",
+      "lastmod": "2026-12-22"
     },
     "news/2026-09-15/deepseek-releases-v4-1-flash-with-image-understanding-and-smaller-context-caches-768.html": {
       "sha256": "e4c459a80c2a6160c80344e8fab4d43f46c4af305750a45dd896e85d0652f71a",
@@ -708,8 +708,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-09-16.html": {
-      "sha256": "426cca90fa728128c0c5527b88f0b1b456920b0133c778892daee5759e912ae0",
-      "lastmod": "2026-12-12"
+      "sha256": "03e6323600f037dbe82d821ce110f9f85947322e7eb84aa4b2cc8e9d087f0bdc",
+      "lastmod": "2026-12-22"
     },
     "news/2026-09-16/jensen-huang-argues-for-voluntary-ai-safety-measures-over-new-regulation-776.html": {
       "sha256": "8a7edd85fe38e3cd3ff885c1dc9715e7df121aeb44e13517838f457e61046d72",
@@ -720,8 +720,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-09-17.html": {
-      "sha256": "c6b6fa204c557448d31deb7230200884584fe618b6a3f3ab414e8a2bd47d6b9c",
-      "lastmod": "2026-12-12"
+      "sha256": "3b17cb940b2f55793f96a11901e3235ab20ee9bc71d5db6a112dd6d4ac8379c7",
+      "lastmod": "2026-12-22"
     },
     "news/2026-09-17/microsoft-shares-lessons-from-its-internal-ai-rollout-784.html": {
       "sha256": "b47cd333af5f8cb6084ba45d46081ea4a0f82767fd5e39c026ca4100ce4c60b1",
@@ -1380,8 +1380,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-10-11.html": {
-      "sha256": "584dd00822bb90579a4219ae0e018f801e3b3419025de7c782f58628d0b0efb3",
-      "lastmod": "2026-12-12"
+      "sha256": "01105fd4ad2f9aeaa534056b20c3b114ec98c94021bd4be723f8cd2a8d36ca5a",
+      "lastmod": "2026-12-22"
     },
     "news/2026-10-11/microsoft-ceo-calls-for-an-ai-emergency-brake-950.html": {
       "sha256": "e4afe1f26ddbca3d45dfa7256de9426dfd15c4ccb0408118e83030e4cc73e806",
@@ -1412,8 +1412,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-10-13.html": {
-      "sha256": "5621c8dd48a8d9c7e1cfac9b4fadf0175db1b66fe45a47b016cb6f5beb7f3fc0",
-      "lastmod": "2026-12-12"
+      "sha256": "5d8f805e9228cf06fe8f73735da51c7888c490c7e883cf024e4188d8100601b2",
+      "lastmod": "2026-12-22"
     },
     "news/2026-10-13/amex-introduces-a-framework-to-verify-ai-agents-purchases-957.html": {
       "sha256": "3fc4030a6ca569dfbc06d30e6b49a1bcae5661728d2b74a62c7e5b01bec20388",
@@ -2084,8 +2084,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-11-07.html": {
-      "sha256": "7fa1c2670042f71be2952b3a436c69c348a1efc1ff01ec6ac1d5687918b48d19",
-      "lastmod": "2026-12-12"
+      "sha256": "b8663ac71b7e9b135bf2917ee0792e28695ce47d60276e6e9091e58b22dc70bc",
+      "lastmod": "2026-12-22"
     },
     "news/2026-11-07/google-acquires-crusoe-s-prepared-wyoming-data-center-site-1100.html": {
       "sha256": "49e9e7457e16de16b986e34e4fa16054bbe94113722e3e87e41cba4b9945f359",
@@ -2288,8 +2288,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-11-15.html": {
-      "sha256": "59106584beaeafc89f1f12064ae87340644514d8f1251c04c5232ee7a14e7e06",
-      "lastmod": "2026-12-12"
+      "sha256": "68cda7ae4a39b924933625def49c1ece295c68a4f4e2ec475a7fbd225d059fdd",
+      "lastmod": "2026-12-22"
     },
     "news/2026-11-15/ai-tops-fed-survey-of-financial-stability-risks-1147.html": {
       "sha256": "85fe658da5dcea0a2d664d92f2c9d8fad73ab634b4f790f431f94102967931cd",
@@ -2308,8 +2308,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-11-16.html": {
-      "sha256": "991d9d4adfa8ae82c6ba8991f1ebe32a53c21780a273cee0509245af1a7a4957",
-      "lastmod": "2026-12-12"
+      "sha256": "fb33a66be92445ce6f2fae016f006ddc04fbd49176ba6e73f5d29e9e15a210a8",
+      "lastmod": "2026-12-22"
     },
     "news/2026-11-16/apple-opens-a-study-of-how-people-understand-and-use-health-ai-1149.html": {
       "sha256": "375e14777df80b0bc9dc0cf7b72478276275bd680cc4a0df935c611498793a2b",
@@ -2432,8 +2432,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-11-20.html": {
-      "sha256": "85c46946d30280d109ae16880ed261b75e85c48eca6b9b7127d7d9ce53b0b934",
-      "lastmod": "2026-12-12"
+      "sha256": "7b0c0b47ba31f5a1f97aa882ca9fa6308574aa874314a988f50fb8c904d216a7",
+      "lastmod": "2026-12-22"
     },
     "news/2026-11-20/signal-adds-screen-capture-defenses-against-mobile-ai-assistants-1176.html": {
       "sha256": "e5c7276b36600e17231a0c64e5a886c1c4310853d4403eb80194230497021935",
@@ -2512,8 +2512,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-11-23.html": {
-      "sha256": "62cb4b706db392429ef47e70b8d048c3c7955754dd18e9158f81ec2949f4319b",
-      "lastmod": "2026-12-12"
+      "sha256": "003d5c2da7bcf2536c434aad85baa9e26036bd5ac7aac8396996c6ca91bd31d2",
+      "lastmod": "2026-12-22"
     },
     "news/2026-11-23/amazon-signs-a-deal-to-buy-decart-s-chip-optimization-technology-and-hire-its-founders-1196.html": {
       "sha256": "ed5eef331118d19160b1182b196d2f891b645f85554e9df9d3a0a7cc8c691e2e",
@@ -2556,8 +2556,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-11-25.html": {
-      "sha256": "bac067dae17389931984db12381f1dabf1ed909f23662d668f03da88e8ec6c39",
-      "lastmod": "2026-12-12"
+      "sha256": "3d33442d5f545de2fda49dbd8123516c903beabb9e9c8ecd009c9b0bb5c41f7d",
+      "lastmod": "2026-12-22"
     },
     "news/2026-11-25/cognition-releases-swe-2-1-and-reports-four-new-vulnerabilities-in-its-training-sandbox-1204.html": {
       "sha256": "8c7dc52d80bba7d4b5e5f36514952d25838b61c253d3bc1b945ac21a9f164773",
@@ -2596,8 +2596,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-11-27.html": {
-      "sha256": "1ef83e0e73f4343411576a0ff34a39eb5585b8dbe45fc3f7b6099c6c2c5a8188",
-      "lastmod": "2026-12-12"
+      "sha256": "8b9e1a96399fa66987c2b2fafc8cebd928da9ed3c4862f61a44f7356b432a8da",
+      "lastmod": "2026-12-22"
     },
     "news/2026-11-27/bank-of-england-says-ai-borrowing-is-deepening-links-across-the-financial-system-1214.html": {
       "sha256": "a66cb85128095c90b1b8cd5da9519944cdd05f9f5b84a8f0c24e608a61ba761c",
@@ -2616,8 +2616,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-11-28.html": {
-      "sha256": "d1aaa31bb8b17dbcf925367cee13518a75a5d358c7a5a2dc669c82523392bb94",
-      "lastmod": "2026-12-12"
+      "sha256": "f4e46996c3d600a1961a087f58d6b869161296e07e7478e717108d36e03c5a1b",
+      "lastmod": "2026-12-22"
     },
     "news/2026-11-28/nvidia-s-blackwell-chips-turn-up-in-chinese-data-centers-tied-to-megaspeed-bloomberg-rep-1217.html": {
       "sha256": "80c396b9336c45417a4bfb9d5a45203c130732ae260cfb271b17d22da8e738e5",
@@ -2636,8 +2636,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-11-29.html": {
-      "sha256": "bd5111c91a4cf887f127eb5c00a606e10f387b74ac5d080f363a9a4e6688dae5",
-      "lastmod": "2026-12-12"
+      "sha256": "c537c6c7c9a21e1c181067b3c34e11714b50e6095a9d1058bd60123d7b28748d",
+      "lastmod": "2026-12-22"
     },
     "news/2026-11-29/ai-data-center-construction-is-pulling-skilled-workers-away-from-local-building-cnbc-rep-1221.html": {
       "sha256": "b38b26e6ae6c8d93fd796f477caaeb7a33e6d3dbfcf852e4d99f9e41932e940d",
@@ -2652,8 +2652,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-11-30.html": {
-      "sha256": "0bc3da1928d8d4f901b8f43c9e766a4e142b68b15ed93c90646ea3ee3204c9d5",
-      "lastmod": "2026-12-12"
+      "sha256": "210bfb740addc132fd752a9328c52bd7ccae8b80b20f1098ddae7391b0306aaa",
+      "lastmod": "2026-12-22"
     },
     "news/2026-11-30/aws-adds-agent-native-docs-sheets-and-slides-to-its-quick-workspace-1223.html": {
       "sha256": "8279e4a7af7ef7122d9dd150c3c8aa5922d80f1d2ab97e9e98c1b9d793cd00ed",
@@ -2712,8 +2712,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-12-02.html": {
-      "sha256": "3c88301aca8e0204c4e5a7135163b08bf8bc1adb001559d1a446518de8e553b1",
-      "lastmod": "2026-12-12"
+      "sha256": "e0d2084064465f3f5acc3b41402c80bc602919ec0362a5c48d026b9fdf681290",
+      "lastmod": "2026-12-22"
     },
     "news/2026-12-02/amazon-releases-ergo-an-open-weight-model-for-coding-and-agent-work-1237.html": {
       "sha256": "da643124a82a537412f0c060f458926393e37cd15f849dae67aa1264cf4c9975",
@@ -2728,8 +2728,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-12-03.html": {
-      "sha256": "c61167e7b5f35a4016378a812205602fe5ca12bd9df51d50129969e6870f7ffa",
-      "lastmod": "2026-12-12"
+      "sha256": "0b3b0f98ff3befb6065180f8ec57d0d0ac0a7299697afb796040cb7f37cadf9a",
+      "lastmod": "2026-12-22"
     },
     "news/2026-12-03/nvidia-and-spacex-design-a-vera-rubin-computing-platform-for-orbital-data-centers-1242.html": {
       "sha256": "2d9c451b01c15a7e200de20d338bd234cb20e6627d9aeca14e270628dc2e63ba",
@@ -2948,8 +2948,8 @@
       "lastmod": "2026-12-12"
     },
     "news/2026-12-13.html": {
-      "sha256": "193102d83c0be3dba66cff29aaaa43c9c4ca2c925b76592d764f0d9a085cb74d",
-      "lastmod": "2026-12-17"
+      "sha256": "8f63dab198afbae5914ab0cf13103e0a2596c039856576ad04d985b9f1b57267",
+      "lastmod": "2026-12-22"
     },
     "news/2026-12-13/former-anthropic-and-openai-safety-staff-back-a-california-bill-to-slow-frontier-ai-1298.html": {
       "sha256": "745890e586877dc8d702b5da74358ce2b13a4e307ffc6bfdbcc280cc74e4baa9",
@@ -2964,8 +2964,8 @@
       "lastmod": "2026-12-17"
     },
     "news/2026-12-14.html": {
-      "sha256": "949790269ffbfe318f3ea56f3d582c69d6673b7a26e8913a67f79a5706fb248e",
-      "lastmod": "2026-12-17"
+      "sha256": "eba7cdbc40162c9f6941a84f99230ab1bbd8c3b0362d6cddb42fd558c4f54a7b",
+      "lastmod": "2026-12-22"
     },
     "news/2026-12-14/jpmorgan-s-m-a-chief-expects-ai-infrastructure-spending-to-peak-in-2027-then-plateau-1301.html": {
       "sha256": "5097581a3a1ae83a17055e511421580817942c8c0397a5924d73e623d54ff595",
@@ -3008,8 +3008,8 @@
       "lastmod": "2026-12-17"
     },
     "news/2026-12-16.html": {
-      "sha256": "98b9980c79b0159b87bb5d22cc5e2f0ae5d67a753231fbe36a58c18087ef0229",
-      "lastmod": "2026-12-18"
+      "sha256": "ab62530a68aa4e39bf8d21c7b0e878aa7e45c7453458673c730b29cfdaf8bf55",
+      "lastmod": "2026-12-22"
     },
     "news/2026-12-16/four-states-ask-federal-court-to-require-independent-safety-checks-for-high-risk-ai-1311.html": {
       "sha256": "fcfbc5914881d7d0cc4326cfa5004e7f61d8ff89686ebae358d0a3e1bdd25d2e",
@@ -3100,7 +3100,7 @@
       "lastmod": "2026-12-22"
     },
     "news/2026-12-20.html": {
-      "sha256": "490317529f9dd30040e8fca6c7b5b04a2a92f3560188dbcaa0c018a6604215e8",
+      "sha256": "1a017cb453ffc8f3526e85c25c8d365ebf7c07c6fa82bf3da0ed8ce683a4636e",
       "lastmod": "2026-12-22"
     },
     "news/2026-12-20/faa-controller-alleges-a-rushed-ai-rollout-is-confusing-air-traffic-controllers-1329.html": {
@@ -3112,7 +3112,7 @@
       "lastmod": "2026-12-22"
     },
     "news/2026-12-21.html": {
-      "sha256": "60b3ad425a436dafe8000704eb9898311f85ae45702ad4dd3587f32cf3a544ff",
+      "sha256": "6ad5d3b2edf676109320442615ea6e76f57709f7a32b6fe3b29ef4c45ea21f56",
       "lastmod": "2026-12-22"
     },
     "news/2026-12-21/amazon-lets-an-outside-ai-shopping-agent-use-its-recommendations-for-the-first-time-1336.html": {
@@ -3200,7 +3200,7 @@
       "lastmod": "2026-12-19"
     },
     "sitemap.xml": {
-      "sha256": "02b0267801746677d7f21f1a7d101b9e6c4f788cf9ba37c8c3230fe656f83a98"
+      "sha256": "4cd93ef894fe6033588e0d06dda298a2acb5ec8f3923747d8be3c25de7d148ba"
     },
     "js/analytics-pages.js": {
       "sha256": "a818ca853fb93787d148ecab7a17f19eff98e1c38d3352b5803a299122d0164b"
