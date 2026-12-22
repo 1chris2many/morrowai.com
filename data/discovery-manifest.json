@@ -525,13 +525,23 @@
     "2026-12-17:1313": "news/2026-12-17/google-releases-titanium-a-frontier-ai-model-built-for-cybersecurity-to-a-small-group-of-1313.html",
     "2026-12-17:1314": "news/2026-12-17/incoming-house-energy-and-commerce-chair-plans-2027-hearing-with-ai-ceos-1314.html",
     "2026-12-17:1315": "news/2026-12-17/lenders-grow-more-selective-on-ai-data-center-debt-as-borrowing-costs-climb-1315.html",
-    "2026-12-17:1317": "news/2026-12-17/tsmc-confirms-a-22-6-billion-texas-chip-plant-as-samsung-plans-three-more-in-the-state-1317.html"
+    "2026-12-17:1317": "news/2026-12-17/tsmc-confirms-a-22-6-billion-texas-chip-plant-as-samsung-plans-three-more-in-the-state-1317.html",
+    "2026-12-22:1337": "news/2026-12-22/anthropic-releases-claude-sonnet-and-opus-5-6-adding-editable-3d-models-1337.html",
+    "2026-12-22:1340": "news/2026-12-22/google-removes-cloud-post-that-said-ai-answers-send-fewer-readers-to-sources-1340.html",
+    "2026-12-22:1339": "news/2026-12-22/house-sends-ai-chip-export-controls-to-trump-and-chip-stocks-fall-1339.html",
+    "2026-12-22:1341": "news/2026-12-22/sap-enters-exclusive-talks-to-buy-ai-planning-startup-pigment-1341.html",
+    "2026-12-22:1338": "news/2026-12-22/senate-democrats-ask-the-justice-department-to-scrutinize-nvidia-s-hugging-face-deal-1338.html",
+    "2026-12-21:1336": "news/2026-12-21/amazon-lets-an-outside-ai-shopping-agent-use-its-recommendations-for-the-first-time-1336.html",
+    "2026-12-21:1334": "news/2026-12-21/nadella-warns-ai-powered-attacks-could-impose-a-permanent-tax-on-businesses-1334.html",
+    "2026-12-21:1335": "news/2026-12-21/openai-opens-a-limited-access-program-for-its-new-gpt-ada-model-1335.html",
+    "2026-12-21:1332": "news/2026-12-21/senate-unanimously-passes-new-ai-chip-export-controls-1332.html",
+    "2026-12-20:1329": "news/2026-12-20/faa-controller-alleges-a-rushed-ai-rollout-is-confusing-air-traffic-controllers-1329.html"
   },
   "counts": {
-    "stories": 524,
-    "editions": 106,
+    "stories": 534,
+    "editions": 109,
     "themes": 11,
-    "sitemap": 649
+    "sitemap": 662
   },
   "files": {
     "news/2026-09-01.html": {
@@ -3031,8 +3041,8 @@
       "lastmod": "2026-12-18"
     },
     "news/2026-12-18.html": {
-      "sha256": "8dd0c7cd5b66469565af423d6f8b2d4f1266e4e5bf2ec0ef465c3e1cf51f8295",
-      "lastmod": "2026-12-18"
+      "sha256": "7c5cd5f353b644d7e54920f617999c817281ecea147b8a91435bcc5cedea0183",
+      "lastmod": "2026-12-22"
     },
     "news/2026-12-18/amazon-and-microsoft-join-the-white-house-s-voluntary-ai-safety-accord-1322.html": {
       "sha256": "a7343f15fc46d1295aa1db5a2e0fc102e3ac3a7f99ce2b64100507894aed2d94",
@@ -3053,6 +3063,58 @@
     "news/2026-12-18/mistral-releases-nano-and-flash-5-open-weight-models-1321.html": {
       "sha256": "379581701f15ab9562cfe23670f525cf7f45e2d58779b774b376a38ca6a08709",
       "lastmod": "2026-12-18"
+    },
+    "news/2026-12-20.html": {
+      "sha256": "2c5cb37c47a528bf4baabe3c7be0ae8d50bfd424fdd483e81f066fe634cd73fb",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-20/faa-controller-alleges-a-rushed-ai-rollout-is-confusing-air-traffic-controllers-1329.html": {
+      "sha256": "7121717bd74646388342ae80bf0c105ce6257a2953fa8fec76c74bcba5191bab",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-21.html": {
+      "sha256": "60b3ad425a436dafe8000704eb9898311f85ae45702ad4dd3587f32cf3a544ff",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-21/amazon-lets-an-outside-ai-shopping-agent-use-its-recommendations-for-the-first-time-1336.html": {
+      "sha256": "3466f107644640c249bc411eaf2ce75fc85b4cd71134092c4c5309649eb6e2b5",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-21/nadella-warns-ai-powered-attacks-could-impose-a-permanent-tax-on-businesses-1334.html": {
+      "sha256": "4c4b6d40cdfdc0ce07e684ad114eb3b9ef9ae9d02704ce32e6c1ca93905c26a7",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-21/openai-opens-a-limited-access-program-for-its-new-gpt-ada-model-1335.html": {
+      "sha256": "bf951cb1701e768cbfba79ce96a42417bf77bd4fc363800a344d98341cfd2316",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-21/senate-unanimously-passes-new-ai-chip-export-controls-1332.html": {
+      "sha256": "0b66bba3457bb6e1f6b0a3894f74a2b866aa1a30d50f0e485a4a6ccf543d0817",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-22.html": {
+      "sha256": "2b5f9872025005c0a5159d6cb719ab9763e2de02685bcdc17f943d692250166a",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-22/anthropic-releases-claude-sonnet-and-opus-5-6-adding-editable-3d-models-1337.html": {
+      "sha256": "b4ab5852eda2b7bd0f219ac214cc68b72be9a6da0927c1e6a5c513fced5fce2f",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-22/google-removes-cloud-post-that-said-ai-answers-send-fewer-readers-to-sources-1340.html": {
+      "sha256": "5bb48422812605b19b8ecf0a804f88ed17df3c1f0eae33c43f5276822fe109a8",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-22/house-sends-ai-chip-export-controls-to-trump-and-chip-stocks-fall-1339.html": {
+      "sha256": "d30dfddf3ab833a221b014020af18cab14ad9998bebdb8dc2e9cc2c3f71bc978",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-22/sap-enters-exclusive-talks-to-buy-ai-planning-startup-pigment-1341.html": {
+      "sha256": "bb02a72e83c9052d828bb2aa09c2dec45928978e9ca98f4be8f7391fa6d13ca6",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-22/senate-democrats-ask-the-justice-department-to-scrutinize-nvidia-s-hugging-face-deal-1338.html": {
+      "sha256": "ae84acc5ecaf2bd65fa710c132e0d030266c9854ea7ad99ae955b4035fb77ce8",
+      "lastmod": "2026-12-22"
     },
     "themes/agent-economics.html": {
       "sha256": "e01ba8cb901f167b8071df5d0757cd5b8de86b3c5e6ff0e111ed5880784373d7",
@@ -3099,10 +3161,10 @@
       "lastmod": "2026-12-19"
     },
     "sitemap.xml": {
-      "sha256": "aa47c26bccadd1153425625437f5ed5092ad95e176068cc319807d5009491563"
+      "sha256": "3112b892d2fb9f0af6093c768b7d44497d3807ceec1204e0c970d98df00a0e39"
     },
     "js/analytics-pages.js": {
-      "sha256": "36df8ea3b99df43e2a8421074c3c8ed64b7fccc2e7b9e5a47f7334820aed070b"
+      "sha256": "5627baaf91a35ce374ff9abf5376e20d2b0c4ee7984896db1980a8cff8ee7dee"
     }
   }
 }

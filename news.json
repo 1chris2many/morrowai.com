@@ -1,18 +1,215 @@
 {
   "version": 1,
-  "digestDate": "2026-12-18",
+  "digestDate": "2026-12-22",
   "latestSavedDigest": "2026-12-22",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 5,
+    "sourceCount": 3,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": false
+    "healthy": true
   },
-  "pending": 35,
+  "pending": 25,
   "items": [
+    {
+      "digestItemId": 1337,
+      "digestDate": "2026-12-22",
+      "title": "Anthropic releases Claude Sonnet and Opus 5.6, adding editable 3D models",
+      "summary": "Anthropic released Claude Sonnet 5.6 and Opus 5.6 on December 21, about three months after the 5.5 versions, reporting higher benchmark scores on coding and legal work, TechCrunch reported. A new \"3D Build\" artifact lets Claude generate 3D models that can be edited and exported to CAD software. Anthropic said it strengthened safeguards for cybersecurity, biology, cryptography research and LLM pretraining tasks, and kept prices unchanged.",
+      "whyItMatters": "A designer can take a generated object into a CAD program and keep editing it. How well the feature handles specialist design work remains an open question.",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Models"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-22-anthropic-releases-claude-sonnet-and-opus-5-6-with-new-3d-modeling-tools-and-added-safeguards",
+      "editorialNote": "TechCrunch report on Anthropic's release. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
+    },
+    {
+      "digestItemId": 1340,
+      "digestDate": "2026-12-22",
+      "title": "Google removes Cloud post that said AI answers send fewer readers to sources",
+      "summary": "A December 15 Google Cloud post said fewer people follow links to sources when AI tools summarize pages directly. Search Engine Roundtable spotted the post, The Verge reported on December 22. Google told The Verge that the post addressed specific crawler use cases, overstated its scope and did not reflect Google Search guidance.",
+      "whyItMatters": "An article can appear as a source for an AI answer without gaining a visit. The deleted post did not quantify the effect on publishers’ overall search traffic.",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "AI costs",
+        "Models"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-22-google-admits-ai-search-results-are-sharply-cutting-click-throughs-to-websites",
+      "editorialNote": "Verge report citing Search Engine Roundtable."
+    },
+    {
+      "digestItemId": 1339,
+      "digestDate": "2026-12-22",
+      "title": "House sends AI chip export controls to Trump, and chip stocks fall",
+      "summary": "The House voted 331–0 on December 21 to send President Trump a package of chip export restrictions including the MATCH Act, CNBC reported. The bill could push US allies to tighten controls on chipmaking equipment sold to China. Shares of Nvidia, AMD, Intel, Qualcomm and ASML fell about 3% to 7% at the US open the following day.",
+      "whyItMatters": "ASML said the vote did not immediately change its operations, but warned that restrictions on servicing equipment in China could worsen shortages and encourage local alternatives.",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-22-chip-stocks-tumble-after-house-passes-match-act-sending-ai-export-controls-to-trump-s-desk",
+      "editorialNote": "CNBC report."
+    },
+    {
+      "digestItemId": 1341,
+      "digestDate": "2026-12-22",
+      "title": "SAP enters exclusive talks to buy AI planning startup Pigment",
+      "summary": "SAP said on December 22 it has entered exclusive negotiations to acquire Pigment, a Paris-based startup whose AI agent helps finance teams analyze company data, CNBC reported. A person briefed on the matter put the price at about $3 billion, which would be SAP's largest deal since it bought Qualtrics for $8 billion in 2019. The deal is expected to close in the first half of 2027. Pigment raised $250 million in October at a $2.3 billion valuation.",
+      "whyItMatters": "SAP plans to combine its planning tools with Pigment’s software. The reported price would exceed Pigment’s October valuation, but the companies did not disclose terms.",
+      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Funding",
+        "Agents"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-22-sap-enters-exclusive-talks-to-buy-ai-planning-startup-pigment-for-about-3-billion",
+      "editorialNote": "CNBC report; price from a person briefed on the matter."
+    },
+    {
+      "digestItemId": 1338,
+      "digestDate": "2026-12-22",
+      "title": "Senate Democrats ask the Justice Department to scrutinize Nvidia's Hugging Face deal",
+      "summary": "Senators Chuck Schumer, Elizabeth Warren, Maria Cantwell and Adam Schiff asked the Justice Department to scrutinize Nvidia’s proposed $13 billion acquisition of Hugging Face, The Verge reported on December 21. They warned the deal could give Nvidia even more power.",
+      "whyItMatters": "Hugging Face is where much of the open-model ecosystem lives; ownership by the dominant chipmaker raises the question of neutral access. A letter from senators is pressure, not a decision.",
+      "url": "https://www.theverge.com/policy/1060563/top-democrats-warn-nvidias-hugging-face-deal-could-consolidate-its-power",
+      "source": "The Verge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Funding"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-22-top-senate-democrats-ask-doj-to-scrutinize-nvidia-s-13-billion-hugging-face-acquisition",
+      "editorialNote": "Verge report."
+    },
+    {
+      "digestItemId": 1336,
+      "digestDate": "2026-12-21",
+      "title": "Amazon lets an outside AI shopping agent use its recommendations for the first time",
+      "summary": "Amazon announced its first shopping partnership with an outside AI platform on December 21, CNBC reported. Instinct can show recommendations from Alexa in its app and in text chats, potentially including ads. Shoppers still have to complete purchases on Amazon’s website or app.",
+      "whyItMatters": "Amazon had blocked outside agents from showing its products in chats. The Instinct deal lets Amazon reach shoppers in another company’s app while retaining control of checkout.",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Agents"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-21-amazon-reverses-course-lets-ai-shopping-agent-instinct-access-its-site",
+      "editorialNote": "CNBC report."
+    },
+    {
+      "digestItemId": 1334,
+      "digestDate": "2026-12-21",
+      "title": "Nadella warns AI-powered attacks could impose a “permanent tax” on businesses",
+      "summary": "Microsoft CEO Satya Nadella warned in a December 20 LinkedIn post that faster AI attacks could force companies to spend more just to maintain existing defenses, CNBC reported the next day. He proposed giving security teams earlier access to powerful AI tools and pricing defensive tools closer to their operating costs.",
+      "whyItMatters": "Nadella’s proposal addresses both when defenders get access and how much they pay to use the tools. He was advocating a pricing policy, not announcing one.",
+      "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security",
+        "AI costs"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-21-microsoft-ceo-warns-ai-powered-cyberattacks-could-impose-a-permanent-tax-on-businesses",
+      "editorialNote": "CNBC report on a LinkedIn post."
+    },
+    {
+      "digestItemId": 1335,
+      "digestDate": "2026-12-21",
+      "title": "OpenAI opens a limited-access program for its new GPT-Ada model",
+      "summary": "OpenAI announced Voyager on December 21, a program giving select companies and researchers access to capabilities not broadly available, starting with a new model, GPT-Ada, CNBC reported. OpenAI says GPT-Ada has shown gains internally in chip design, robotics, software engineering, and animation and game design, and that AMD, Epic Games, Shopify, Higgsfield AI and Diode Computers have been testing it. Sam Altman said lessons from the program will shape the models OpenAI later releases broadly.",
+      "whyItMatters": "The limited rollout gives partners a chance to test GPT-Ada on real projects before other developers can try it. OpenAI reports third-party safety testing, but the performance examples come from its own work.",
+      "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Models",
+        "Research"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-21-openai-launches-voyager-giving-select-partners-early-access-to-gpt-ada",
+      "editorialNote": "OpenAI announcement as reported by CNBC."
+    },
+    {
+      "digestItemId": 1332,
+      "digestDate": "2026-12-21",
+      "title": "Senate unanimously passes new AI chip export controls",
+      "summary": "The US Senate unanimously passed a bill combining provisions of the AI Overwatch Act, the Chip Security Act and the Match Act, TechCrunch reported on December 20, citing CNBC. The bill would restrict sales of advanced AI chips and chipmaking equipment to countries including China and Iran and require companies to track advanced chips.",
+      "whyItMatters": "Companies would have to keep track of where advanced chips end up, beyond checking the initial buyer. Senate passage alone did not make that requirement law.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-21-us-senate-unanimously-passes-new-ai-chip-export-controls",
+      "editorialNote": "TechCrunch report."
+    },
+    {
+      "digestItemId": 1329,
+      "digestDate": "2026-12-20",
+      "title": "FAA controller alleges a rushed AI rollout is confusing air traffic controllers",
+      "summary": "FAA air traffic controller Michael Rejent told Congress in a whistleblower disclosure that the agency rushed the rollout of its SMART AI tool, TechCrunch reported on December 19. He described instances where its advice conflicted with local experts’ recommendations, adding to controllers’ workload. His lawyers said he saw potential benefits in the system.",
+      "whyItMatters": "When a tool contradicts a local expert, controllers have to decide which advice to follow. The disclosure raises questions about how the FAA prepared staff for those disagreements.",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-20-faa-whistleblower-says-rushed-ai-rollout-is-confusing-air-traffic-controllers",
+      "editorialNote": "TechCrunch report on a whistleblower disclosure."
+    },
     {
       "digestItemId": 1322,
       "digestDate": "2026-12-18",
@@ -11315,6 +11512,8 @@
     }
   ],
   "editionLeads": {
+    "2026-12-22": 1339,
+    "2026-12-21": 1332,
     "2026-12-18": 1318,
     "2026-12-17": 1316,
     "2026-12-16": 1311,
@@ -11322,8 +11521,8 @@
     "2026-12-14": 1302,
     "2026-12-13": 1298
   },
-  "publicationStatus": "delayed",
-  "notice": "2026-12-18 · 5 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-22T14:56:20.258Z",
-  "contentHash": "6bd892284af83ec6b9b601928ffc6289f3080322aec6101a1d080837ee1b7744"
+  "publicationStatus": "current",
+  "notice": "2026-12-22 · 5 stories",
+  "publishedAt": "2026-12-22T20:10:19.768Z",
+  "contentHash": "3c67387b698f9c98fa6510ad27e02497aae0989e4c37e8724469e743737034ba"
 }
