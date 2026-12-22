@@ -690,6 +690,12 @@
       "seoDescription": "Claude Sonnet and Opus 5.6 add a 3D Build feature for editable, CAD-exportable models and stronger safeguards, at unchanged prices.",
       "seoTitle": "Anthropic releases Claude Sonnet and Opus 5.6",
       "disclosure": true
+    },
+    "2026-12-21:1333": {
+      "fingerprint": "a287190b1fdaf5ca6902bd528685cb4ec9a20a41b461d0d7d05e59ce469a0f4d",
+      "seoDescription": "Anthropic says its next Opus model will block research on pretraining large language models. The limits exclude its internal research models.",
+      "seoTitle": "Anthropic plans pretraining limits for its next Claude Opus",
+      "disclosure": true
     }
   },
   "themes": {

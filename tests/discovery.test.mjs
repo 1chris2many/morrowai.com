@@ -54,8 +54,9 @@ test('RSS links point to story pages while every historical GUID stays the origi
 test('an explicit edition lead controls metadata, visible order and structured order without changing other pages',()=>{
   const day=feed.items[0].digestDate,entries=feed.items.filter(i=>i.digestDate===day).sort((a,b)=>a.title.localeCompare(b.title));
   const lead=entries.at(-1),path=`news/${day}.html`,input=structuredClone(feed);
-  input.editionLeads={[day]:lead.digestItemId};
-  const chosen=build(input),html=chosen.artifacts[path];
+  input.editionLeads={...feed.editionLeads,[day]:lead.digestItemId};
+  // Hold the build date fixed so this test isolates the lead, not a sitemap timestamp.
+  const chosen=build(input,{previous:current.manifest,buildDate:current.manifest.files[path].lastmod}),html=chosen.artifacts[path];
   const label=new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(day+'T12:00:00Z'));
   assert.ok(html.includes(`<title>AI news, ${label}: ${escapeHTML(excerpt(lead.title,68))}</title>`));
   assert.ok(html.includes(`<meta name="description" content="${escapeHTML(excerpt(lead.title,49))};`));
@@ -65,11 +66,14 @@ test('an explicit edition lead controls metadata, visible order and structured o
   assert.equal(structured.mainEntity.itemListElement[0].name,lead.title);
   for(const [p,bytes] of Object.entries(current.artifacts))if(p!==path)assert.equal(chosen.artifacts[p],bytes,p);
   assert.deepEqual(input.items,feed.items);
+  const withoutLead={...feed.editionLeads};
+  delete withoutLead[day];
+  const fallback=build({...feed,editionLeads:withoutLead});
   for(const invalid of [null,'1302',-1,999999999,{}]){
-    const invalidFeed={...feed,editionLeads:{[day]:invalid}};
-    assert.deepEqual(build(invalidFeed).artifacts,current.artifacts);
+    const invalidFeed={...feed,editionLeads:{...withoutLead,[day]:invalid}};
+    assert.deepEqual(build(invalidFeed).artifacts,fallback.artifacts);
   }
-  assert.deepEqual(build({...feed,editionLeads:{'2099-01-01':lead.digestItemId}}).artifacts,current.artifacts);
+  assert.deepEqual(build({...feed,editionLeads:{...feed.editionLeads,'2099-01-01':lead.digestItemId}}).artifacts,current.artifacts);
 });
 test('metadata cannot inject markup; titles and summaries remain text',()=>{
   const f=structuredClone(feed),i=f.items[0];i.title='A title </script><script>alert("x")</script>';i.summary='Approved <img src=x onerror=alert(1)> summary.';
