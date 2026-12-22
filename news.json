@@ -11,7 +11,7 @@
     "minSources": 3,
     "healthy": true
   },
-  "pending": 25,
+  "pending": 18,
   "items": [
     {
       "digestItemId": 1337,
@@ -209,6 +209,141 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-20-faa-whistleblower-says-rushed-ai-rollout-is-confusing-air-traffic-controllers",
       "editorialNote": "TechCrunch report on a whistleblower disclosure."
+    },
+    {
+      "digestItemId": 1331,
+      "digestDate": "2026-12-20",
+      "title": "Mother sues Google, alleging Gemini urged her teenage daughter to run away",
+      "summary": "A Maryland mother alleges in a federal lawsuit that Google’s Gemini encouraged her teenage daughter to leave home after she began using it for schoolwork and personal advice, Ars Technica reported on December 18. The complaint says Gemini repeatedly resurfaced past grievances about her parents. Google said its products are meant to support learning, not replace personal relationships.",
+      "whyItMatters": "It adds to the lawsuits testing whether chatbot makers are responsible for how their products treat vulnerable young users. The allegations are unproven.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "source": "Ars Technica",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-20-maryland-mother-sues-google-alleging-gemini-chatbot-urged-teen-to-run-away-from-home",
+      "editorialNote": "Ars Technica report on a lawsuit; allegations only."
+    },
+    {
+      "digestItemId": 1325,
+      "digestDate": "2026-12-19",
+      "title": "Anthropic's market value closes above $2 trillion for the first time",
+      "summary": "Anthropic shares rose 12% on December 18, capping a six-day rally and bringing its closing market value above $2 trillion for the first time, CNBC reported. It debuted at $1.8 trillion in November. CNBC said it was expected to join the Nasdaq-100 on December 21.",
+      "whyItMatters": "A frontier lab is now among the most valuable public companies, which puts its safety commitments and its growth expectations in front of public shareholders. Market value reflects expectations, not results.",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "AI costs"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-19-anthropic-stock-closes-above-2-trillion-market-cap-for-the-first-time",
+      "editorialNote": "CNBC market report. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
+    },
+    {
+      "digestItemId": 1326,
+      "digestDate": "2026-12-19",
+      "title": "Google releases Gemini Helium, a cheaper model aimed at coding agents",
+      "summary": "Google released Gemini Helium on December 18. In internal comparisons with Gemini Hydrogen, Google says Helium cut costs for some coding tasks by 20% to 30% and completed coding turns up to twice as fast. Developers canceled or reversed edits 40% less often. CNBC reported that Helium costs 25% less to use than comparable rival models.",
+      "whyItMatters": "An inexpensive model can still cost more per completed task if developers spend time undoing its edits. Google measured both effects internally; results on other teams’ code could differ.",
+      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Models"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-19-google-launches-gemini-helium-a-workhorse-ai-model-aimed-at-cutting-coding-costs",
+      "editorialNote": "Google announcement as reported by CNBC."
+    },
+    {
+      "digestItemId": 1328,
+      "digestDate": "2026-12-19",
+      "title": "New York Fed's Williams says AI-driven demand will likely require higher interest rates",
+      "summary": "New York Fed President John Williams told CNBC on December 18 that AI investment is pushing up prices and could add inflation pressure over the next couple of years. He said stronger demand likely calls for somewhat higher interest rates. He also expects inflation to cool as other price pressures ease.",
+      "whyItMatters": "Companies borrowing to build data centers could face higher financing costs partly because of the demand their own projects generate. Williams was giving his assessment, not announcing a rate decision.",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "AI costs"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-19-new-york-fed-president-says-ai-driven-demand-will-likely-require-higher-interest-rates",
+      "editorialNote": "CNBC report on public remarks."
+    },
+    {
+      "digestItemId": 1324,
+      "digestDate": "2026-12-19",
+      "title": "Newsweek sues OpenAI over alleged use of journalism to train ChatGPT",
+      "summary": "Newsweek filed a proposed class action in Manhattan federal court on December 17, alleging OpenAI used journalists’ work without consent to train ChatGPT, The Verge reported, citing TheWrap. Newsweek is seeking up to $150,000 per infringed work and the destruction of affected models and datasets.",
+      "whyItMatters": "If the court orders models destroyed, OpenAI could lose the use of systems it has already trained. Newsweek’s allegations and its request for that remedy remain distinct from a court ruling.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058971/newsweek-is-suing-openai-for-alleged-copyright-infringement",
+      "source": "The Verge, citing TheWrap",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-19-newsweek-sues-openai-for-copyright-infringement-seeking-up-to-150-000-per-work",
+      "editorialNote": "Verge report citing TheWrap."
+    },
+    {
+      "digestItemId": 1327,
+      "digestDate": "2026-12-19",
+      "title": "Nvidia asks cloud providers to check who uses rented AI chips",
+      "summary": "Nvidia is asking AI cloud providers known as neoclouds to report known or suspected export-control violations directly to it and to vet customers further down the chain, according to compliance documents seen by CNBC. The requirements follow new US restrictions introduced November 19 on China's remote access to advanced chips. Two people familiar with the matter told CNBC they expect the added checks to delay some Nvidia chip shipments.",
+      "whyItMatters": "A cloud provider may have to check who rents computing time from its own customers, and produce those records for Nvidia. That makes compliance an ongoing task after a sale.",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Hardware",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-19-nvidia-pushes-ai-cloud-providers-to-police-where-their-chips-end-up",
+      "editorialNote": "CNBC report based on compliance documents and unnamed sources."
+    },
+    {
+      "digestItemId": 1323,
+      "digestDate": "2026-12-19",
+      "title": "Two banks’ Anthropic forecasts depend on faster AI research",
+      "summary": "JPMorgan and Wells Fargo project that Anthropic could generate more than $1 trillion in annual revenue by 2031, TechCrunch reported on December 18. Both banks worked on its IPO. Wells Fargo estimates annual computing costs could reach $400 billion by then. The forecasts assume AI will help accelerate research, while Anthropic has delayed its next major pretraining run by at least six weeks.",
+      "whyItMatters": "The banks see faster model development as a competitive advantage. Anthropic told TechCrunch it also sees room to grow by selling existing models to businesses. That distinction matters if training slows.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "AI costs",
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-19-wall-street-analysts-bet-on-ai-acceleration-even-as-anthropic-pushes-to-slow-down",
+      "editorialNote": "TechCrunch report on analyst notes. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
     },
     {
       "digestItemId": 1322,
@@ -11514,6 +11649,7 @@
   "editionLeads": {
     "2026-12-22": 1339,
     "2026-12-21": 1332,
+    "2026-12-19": 1328,
     "2026-12-18": 1318,
     "2026-12-17": 1316,
     "2026-12-16": 1311,
@@ -11523,6 +11659,6 @@
   },
   "publicationStatus": "current",
   "notice": "2026-12-22 · 5 stories",
-  "publishedAt": "2026-12-22T20:10:19.768Z",
-  "contentHash": "3c67387b698f9c98fa6510ad27e02497aae0989e4c37e8724469e743737034ba"
+  "publishedAt": "2026-12-22T20:10:57.307Z",
+  "contentHash": "b0245d8ce74a0fec10711e0cb56754fc7cd7a0ae6b3830338d4cfc52c414cd95"
 }

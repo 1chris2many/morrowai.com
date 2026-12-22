@@ -535,13 +535,20 @@
     "2026-12-21:1334": "news/2026-12-21/nadella-warns-ai-powered-attacks-could-impose-a-permanent-tax-on-businesses-1334.html",
     "2026-12-21:1335": "news/2026-12-21/openai-opens-a-limited-access-program-for-its-new-gpt-ada-model-1335.html",
     "2026-12-21:1332": "news/2026-12-21/senate-unanimously-passes-new-ai-chip-export-controls-1332.html",
-    "2026-12-20:1329": "news/2026-12-20/faa-controller-alleges-a-rushed-ai-rollout-is-confusing-air-traffic-controllers-1329.html"
+    "2026-12-20:1329": "news/2026-12-20/faa-controller-alleges-a-rushed-ai-rollout-is-confusing-air-traffic-controllers-1329.html",
+    "2026-12-20:1331": "news/2026-12-20/mother-sues-google-alleging-gemini-urged-her-teenage-daughter-to-run-away-1331.html",
+    "2026-12-19:1325": "news/2026-12-19/anthropic-s-market-value-closes-above-2-trillion-for-the-first-time-1325.html",
+    "2026-12-19:1326": "news/2026-12-19/google-releases-gemini-helium-a-cheaper-model-aimed-at-coding-agents-1326.html",
+    "2026-12-19:1328": "news/2026-12-19/new-york-fed-s-williams-says-ai-driven-demand-will-likely-require-higher-interest-rates-1328.html",
+    "2026-12-19:1324": "news/2026-12-19/newsweek-sues-openai-over-alleged-use-of-journalism-to-train-chatgpt-1324.html",
+    "2026-12-19:1327": "news/2026-12-19/nvidia-asks-cloud-providers-to-check-who-uses-rented-ai-chips-1327.html",
+    "2026-12-19:1323": "news/2026-12-19/two-banks-anthropic-forecasts-depend-on-faster-ai-research-1323.html"
   },
   "counts": {
-    "stories": 534,
-    "editions": 109,
+    "stories": 541,
+    "editions": 110,
     "themes": 11,
-    "sitemap": 662
+    "sitemap": 670
   },
   "files": {
     "news/2026-09-01.html": {
@@ -3041,7 +3048,7 @@
       "lastmod": "2026-12-18"
     },
     "news/2026-12-18.html": {
-      "sha256": "7c5cd5f353b644d7e54920f617999c817281ecea147b8a91435bcc5cedea0183",
+      "sha256": "9958006d762dc3363cba2c621d7091fbabadb9bf71627040dd4ec786d62eb86b",
       "lastmod": "2026-12-22"
     },
     "news/2026-12-18/amazon-and-microsoft-join-the-white-house-s-voluntary-ai-safety-accord-1322.html": {
@@ -3064,12 +3071,44 @@
       "sha256": "379581701f15ab9562cfe23670f525cf7f45e2d58779b774b376a38ca6a08709",
       "lastmod": "2026-12-18"
     },
+    "news/2026-12-19.html": {
+      "sha256": "468c9360077a8b57dc1f23aca45723ffc746fc1150407f538e70c88c2da5f025",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-19/anthropic-s-market-value-closes-above-2-trillion-for-the-first-time-1325.html": {
+      "sha256": "8385f2e82bff1759edc4c8ba489151a130c0de510f2f373697909eee104bdc76",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-19/google-releases-gemini-helium-a-cheaper-model-aimed-at-coding-agents-1326.html": {
+      "sha256": "a4abcb84f5637e441b63ec1c914efbedd436662142eb49353e1d6659b29b597e",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-19/new-york-fed-s-williams-says-ai-driven-demand-will-likely-require-higher-interest-rates-1328.html": {
+      "sha256": "dfc4b194ebb54754bcc2a28ad5d3cf4227f1b6c71155c0d2faf85a47b99e04e2",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-19/newsweek-sues-openai-over-alleged-use-of-journalism-to-train-chatgpt-1324.html": {
+      "sha256": "28b24643faaa4518d9cc0a346e2cd403eb690061bb55003ebbffcf9e290e273c",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-19/nvidia-asks-cloud-providers-to-check-who-uses-rented-ai-chips-1327.html": {
+      "sha256": "ad134a54e0191cbb90631f7d2f6960fd5319a23c79aa918d2ca538bdca32f4c1",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-19/two-banks-anthropic-forecasts-depend-on-faster-ai-research-1323.html": {
+      "sha256": "1a4bed0e95b5e9123c5d8096241c671e1730876e4c336494770f3b94c2fafb63",
+      "lastmod": "2026-12-22"
+    },
     "news/2026-12-20.html": {
-      "sha256": "2c5cb37c47a528bf4baabe3c7be0ae8d50bfd424fdd483e81f066fe634cd73fb",
+      "sha256": "490317529f9dd30040e8fca6c7b5b04a2a92f3560188dbcaa0c018a6604215e8",
       "lastmod": "2026-12-22"
     },
     "news/2026-12-20/faa-controller-alleges-a-rushed-ai-rollout-is-confusing-air-traffic-controllers-1329.html": {
-      "sha256": "7121717bd74646388342ae80bf0c105ce6257a2953fa8fec76c74bcba5191bab",
+      "sha256": "84d1ef8ed4f1620c009ba08ae507a110623da2b6971ec15fcc69f3088f0ec452",
+      "lastmod": "2026-12-22"
+    },
+    "news/2026-12-20/mother-sues-google-alleging-gemini-urged-her-teenage-daughter-to-run-away-1331.html": {
+      "sha256": "f306cb43c8457e925b33dd3e50ecb5001a75c48b1ba20183eae72e6c1ea00295",
       "lastmod": "2026-12-22"
     },
     "news/2026-12-21.html": {
@@ -3161,10 +3200,10 @@
       "lastmod": "2026-12-19"
     },
     "sitemap.xml": {
-      "sha256": "3112b892d2fb9f0af6093c768b7d44497d3807ceec1204e0c970d98df00a0e39"
+      "sha256": "78838ffc733aa304e6da85fb2df78181c56e357596f7ae23fc146ca0bec0acb3"
     },
     "js/analytics-pages.js": {
-      "sha256": "5627baaf91a35ce374ff9abf5376e20d2b0c4ee7984896db1980a8cff8ee7dee"
+      "sha256": "a818ca853fb93787d148ecab7a17f19eff98e1c38d3352b5803a299122d0164b"
     }
   }
 }
