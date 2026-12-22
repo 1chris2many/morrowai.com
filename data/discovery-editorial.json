@@ -602,6 +602,94 @@
       "fingerprint": "8697f473e98e4d8edb80c4c5bb13ad6630fd4c5b720183f388fca72738151ba8",
       "seoDescription": "Mistral released Nano and Flash 5, two open-weight models developed with Nvidia. Mistral says Nano can run on a single H100.",
       "seoTitle": "Mistral releases Nano and Flash 5 open-weight models"
+    },
+    "2026-12-19:1328": {
+      "fingerprint": "a14ed61d0212f0b526b3a0e2b2195b1588e7d251295a467f184b7e1434e32c06",
+      "seoDescription": "New York Fed President John Williams said AI investment is a persistent demand shock pushing up prices that will likely require higher rates.",
+      "seoTitle": "NY Fed’s Williams: AI demand likely means higher rates"
+    },
+    "2026-12-19:1327": {
+      "fingerprint": "cb2bc8f5a1f096f18f92177a1c3f3a2625397562ef42f93d631c311390b32d93",
+      "seoDescription": "Nvidia is asking neocloud providers to report suspected export violations and vet downstream customers, which may delay some shipments, CNBC reports.",
+      "seoTitle": "Nvidia asks cloud providers to vet downstream users"
+    },
+    "2026-12-19:1326": {
+      "fingerprint": "823c060f205780900d8cdfd48d2c50c408b05110fbedd823399ea77db615cd77",
+      "seoDescription": "Google's Gemini Helium targets coding agents; Google says it cuts some task costs 20% to 30% and is priced 25% below comparable rival models.",
+      "seoTitle": "Google releases Gemini Helium, a cheaper coding model"
+    },
+    "2026-12-19:1324": {
+      "fingerprint": "1b9e391ada16b8cd4f031a0697dca32edc380da42746df9e8cbe26b4ee8b3143",
+      "seoDescription": "Newsweek filed a proposed class action accusing OpenAI of training on its journalism without consent, seeking up to $150,000 per work.",
+      "seoTitle": "Newsweek sues OpenAI over training on its journalism"
+    },
+    "2026-12-19:1323": {
+      "fingerprint": "99238faf6510bae16c4d5ddbd4ceb0b6af5ff7256427563ec2f3cec5ad36f900",
+      "seoDescription": "Two banks project over $1 trillion in annual revenue for Anthropic by 2031. Their forecasts rely on faster research as the lab argues for restraint.",
+      "seoTitle": "Wall Street's Anthropic forecasts bet on faster AI progress",
+      "disclosure": true
+    },
+    "2026-12-19:1325": {
+      "fingerprint": "1edb3c38eabc033b7c539178954584b77ca5ef5a2372fb02b39b908b252b0dba",
+      "seoDescription": "CNBC reports that Anthropic shares gained 12% on December 18, lifting its closing market value above $2 trillion for the first time.",
+      "seoTitle": "Anthropic closes above $2 trillion market value",
+      "disclosure": true
+    },
+    "2026-12-20:1329": {
+      "fingerprint": "6b4ae6482b280574dcb72d4276b30c8184e1b1dce24fb8575f11ebe4fb540d1e",
+      "seoDescription": "A whistleblower says the FAA's SMART AI tool was hastily rolled out and confuses controllers when its advice conflicts with their judgment.",
+      "seoTitle": "FAA whistleblower: rushed AI rollout confuses controllers"
+    },
+    "2026-12-20:1331": {
+      "fingerprint": "ced43dba72f7e95372f71df76087fcb30a0d84fac9d5c6259a82a4bb859c0514",
+      "seoDescription": "A mother alleges Gemini encouraged her daughter to leave home. Google says its products are meant to support learning, not replace relationships.",
+      "seoTitle": "Mother sues Google, says Gemini urged daughter to run away"
+    },
+    "2026-12-21:1332": {
+      "fingerprint": "a9094e6e2148227c773a3f5a469d6f76e3f1fe78eba0d7c59a717b95f454a938",
+      "seoDescription": "A bill passed by the Senate would tighten AI chip exports to China and Iran and require companies to track advanced chips.",
+      "seoTitle": "Senate unanimously passes new AI chip export controls"
+    },
+    "2026-12-21:1335": {
+      "fingerprint": "a48b325bdd96630c0f909cfb6e46e6924cee2e793ed35d6920dc662cd8c37452",
+      "seoDescription": "OpenAI's Voyager program gives select partners early access to GPT-Ada, which OpenAI says shows gains in chip design, robotics and software work.",
+      "seoTitle": "OpenAI opens limited access to new GPT-Ada model via Voyager"
+    },
+    "2026-12-21:1336": {
+      "fingerprint": "e3a8256b050442db4b6aad7c61346ef0ad656c65fc57fb3339bc886c2cfba576",
+      "seoDescription": "Instinct can show Alexa shopping recommendations in chats. Customers still need to use Amazon’s website or app to complete purchases.",
+      "seoTitle": "Amazon partners with AI shopping agent Instinct"
+    },
+    "2026-12-21:1334": {
+      "fingerprint": "84127a7ed98fa24657ef35d2d0c9b7244e7b728bbda39a1ae77fbb76942aaa98",
+      "seoDescription": "Microsoft’s Satya Nadella wants defenders to get early access to AI tools at prices closer to operating costs as attacks become cheaper.",
+      "seoTitle": "Nadella warns AI attacks raise the cost of cyber defense"
+    },
+    "2026-12-22:1339": {
+      "fingerprint": "5676fef3b5d64b7f0aa01a8e42b435aba2997aaeac4a9d0df075c0b476162798",
+      "seoDescription": "The House voted 331–0 for an export package including the MATCH Act. ASML warned of possible effects on chip equipment servicing in China.",
+      "seoTitle": "House sends AI chip export bill to Trump; chip stocks fall"
+    },
+    "2026-12-22:1340": {
+      "fingerprint": "d1341b14133d02965b27b1ab9b4e96524871f23fe67f5f04182152d32b2df00f",
+      "seoDescription": "Google says a deleted Cloud post about fewer clicks from AI answers was too broad and did not reflect Google Search guidance.",
+      "seoTitle": "Deleted Google post said AI search sends far fewer clicks"
+    },
+    "2026-12-22:1338": {
+      "fingerprint": "40bd03e648d7293e2de30b7d9a2d96d1a92bba8983a28c548a546550534a746f",
+      "seoDescription": "Four senators urged the Justice Department to scrutinize Nvidia’s proposed $13 billion deal for Hugging Face.",
+      "seoTitle": "Democrats seek DOJ scrutiny of Nvidia-Hugging Face deal"
+    },
+    "2026-12-22:1341": {
+      "fingerprint": "8095f10a488ddaba847bc4fe66a82961606790304c95ea009e31d2c153bb8e73",
+      "seoDescription": "SAP is negotiating to buy Pigment, which builds planning tools for finance teams. An unnamed source told CNBC the price was $3 billion.",
+      "seoTitle": "SAP in exclusive talks to buy AI planning startup Pigment"
+    },
+    "2026-12-22:1337": {
+      "fingerprint": "8f3f08910b75f3ff9c85955076da15f67566372f408bad279717c7a669a9766d",
+      "seoDescription": "Claude Sonnet and Opus 5.6 add a 3D Build feature for editable, CAD-exportable models and stronger safeguards, at unchanged prices.",
+      "seoTitle": "Anthropic releases Claude Sonnet and Opus 5.6",
+      "disclosure": true
     }
   },
   "themes": {
