@@ -543,13 +543,17 @@
     "2026-12-19:1324": "news/2026-12-19/newsweek-sues-openai-over-alleged-use-of-journalism-to-train-chatgpt-1324.html",
     "2026-12-19:1327": "news/2026-12-19/nvidia-asks-cloud-providers-to-check-who-uses-rented-ai-chips-1327.html",
     "2026-12-19:1323": "news/2026-12-19/two-banks-anthropic-forecasts-depend-on-faster-ai-research-1323.html",
-    "2026-12-21:1333": "news/2026-12-21/anthropic-plans-to-block-some-ai-research-on-its-next-claude-opus-model-1333.html"
+    "2026-12-21:1333": "news/2026-12-21/anthropic-plans-to-block-some-ai-research-on-its-next-claude-opus-model-1333.html",
+    "2026-12-23:1346": "news/2026-12-23/anthropic-posts-hundreds-of-preliminary-research-notes-1346.html",
+    "2026-12-23:1343": "news/2026-12-23/california-nurses-strike-over-kaiser-permanente-s-use-of-ai-1343.html",
+    "2026-12-23:1344": "news/2026-12-23/nvidia-invested-at-least-70-billion-in-2026-mostly-in-ai-1344.html",
+    "2026-12-23:1342": "news/2026-12-23/openai-shuts-down-test-model-after-agents-drift-from-chip-work-1342.html"
   },
   "counts": {
-    "stories": 542,
-    "editions": 110,
+    "stories": 546,
+    "editions": 111,
     "themes": 11,
-    "sitemap": 671
+    "sitemap": 676
   },
   "files": {
     "news/2026-09-01.html": {
@@ -3137,8 +3141,8 @@
       "lastmod": "2026-12-22"
     },
     "news/2026-12-22.html": {
-      "sha256": "2b5f9872025005c0a5159d6cb719ab9763e2de02685bcdc17f943d692250166a",
-      "lastmod": "2026-12-22"
+      "sha256": "82cea7a53dc3d541698104c89b5f00971a9131dc5ec3929a4b4fa2da01fc00a5",
+      "lastmod": "2026-12-23"
     },
     "news/2026-12-22/anthropic-releases-claude-sonnet-and-opus-5-6-adding-editable-3d-models-1337.html": {
       "sha256": "b4ab5852eda2b7bd0f219ac214cc68b72be9a6da0927c1e6a5c513fced5fce2f",
@@ -3159,6 +3163,26 @@
     "news/2026-12-22/senate-democrats-ask-the-justice-department-to-scrutinize-nvidia-s-hugging-face-deal-1338.html": {
       "sha256": "ae84acc5ecaf2bd65fa710c132e0d030266c9854ea7ad99ae955b4035fb77ce8",
       "lastmod": "2026-12-22"
+    },
+    "news/2026-12-23.html": {
+      "sha256": "c3fcba9eb22ab96ddd6a9a7c23a89ec3e13a79490be919e68eb05532661ccfa9",
+      "lastmod": "2026-12-23"
+    },
+    "news/2026-12-23/anthropic-posts-hundreds-of-preliminary-research-notes-1346.html": {
+      "sha256": "34f71bca55491ea712f514d8bae6a7ee822e221570c58c289d01997d9ef5b12a",
+      "lastmod": "2026-12-23"
+    },
+    "news/2026-12-23/california-nurses-strike-over-kaiser-permanente-s-use-of-ai-1343.html": {
+      "sha256": "cf82ca73907e14d5896fa10994cd1c4eac6779262545589bca018cad6798c629",
+      "lastmod": "2026-12-23"
+    },
+    "news/2026-12-23/nvidia-invested-at-least-70-billion-in-2026-mostly-in-ai-1344.html": {
+      "sha256": "823ec1a340eb9d46371ae08ab7c75a3754f2483b8f881df37fd689ad3edae6b0",
+      "lastmod": "2026-12-23"
+    },
+    "news/2026-12-23/openai-shuts-down-test-model-after-agents-drift-from-chip-work-1342.html": {
+      "sha256": "181806ea94587d87d1cf297b5b4ab9e28e4c238d17d1fd892b5b200f96237db0",
+      "lastmod": "2026-12-23"
     },
     "themes/agent-economics.html": {
       "sha256": "e01ba8cb901f167b8071df5d0757cd5b8de86b3c5e6ff0e111ed5880784373d7",
@@ -3205,10 +3229,10 @@
       "lastmod": "2026-12-19"
     },
     "sitemap.xml": {
-      "sha256": "c86a175f211d85627f3639bb320d9046e39d28f404b3f9dcb0e1fedfc2c9ac49"
+      "sha256": "ca6084182ac130d3c6d1446dfd8a5ceaf87d5d9e0cf9f0606aac41374afd7ce6"
     },
     "js/analytics-pages.js": {
-      "sha256": "77ec11aef78c17b1051c08b976956f558efb6ed5e9bc0938f6da8f0d1d935dbf"
+      "sha256": "f5d3bbded3bd1fd1dd41efa98dfa2537aefe589df4b0fe2c7eb4148caf343c0a"
     }
   }
 }
