@@ -901,7 +901,7 @@
       "healthy": false
     }
   },
-  "pending": 18,
+  "pending": 19,
   "items": [
     {
       "digestItemId": 1346,
@@ -12649,6 +12649,6 @@
   },
   "publicationStatus": "partial",
   "notice": "2026-12-23 · Partial edition · 4 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-23T15:17:15.525Z",
-  "contentHash": "8bf793e3726ebc73e03e978938f7eaab0da122853c7b84065db5324cf6b7bb77"
+  "publishedAt": "2026-12-23T16:26:23.477Z",
+  "contentHash": "0ad99356d435e892bf3355b9c8db8fa19f592449ead85a536d85931beaf04a42"
 }
