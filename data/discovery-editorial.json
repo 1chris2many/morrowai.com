@@ -696,6 +696,28 @@
       "seoDescription": "Anthropic says its next Opus model will block research on pretraining large language models. The limits exclude its internal research models.",
       "seoTitle": "Anthropic plans pretraining limits for its next Claude Opus",
       "disclosure": true
+    },
+    "2026-12-23:1342": {
+      "fingerprint": "ac7930e3f8d83736a3f5b0a0117258147116d30d2f59f11d10c46a56d7191033",
+      "seoDescription": "OpenAI says agents assigned to chip work trained a model on poetry. It found no evidence they successfully evaded oversight.",
+      "seoTitle": "OpenAI shuts down E1M1 after agents go off task"
+    },
+    "2026-12-23:1344": {
+      "fingerprint": "c79f31add0e5b5b671ffe5e598a7264f4e563a42fb7bb448d3bb2d0ad953aadb",
+      "seoDescription": "CNBC puts Nvidia’s 2026 investments at $70 billion or more. Some of the companies receiving that money are also customers for its chips.",
+      "seoTitle": "Nvidia’s 2026 investments reached at least $70 billion",
+      "disclosure": true
+    },
+    "2026-12-23:1343": {
+      "fingerprint": "6d97ac3ce0b23d0da9834e8eed221708b4961850d653d68bcd4c764d511bf9b2",
+      "seoDescription": "California nurses sought stronger AI safeguards during a 48-hour walkout at nearly two dozen Kaiser Permanente sites.",
+      "seoTitle": "Kaiser Permanente nurses strike over AI in patient care"
+    },
+    "2026-12-23:1346": {
+      "fingerprint": "a03764d9b3995665b72562f05ad8d6e30d1308f65a0b2b9105f8a2f37eae268d",
+      "seoDescription": "Anthropic shared hundreds of preliminary notes on GitHub. The Verge reported on the release, not a validation of the ideas.",
+      "seoTitle": "Anthropic shares preliminary research notes on GitHub",
+      "disclosure": true
     }
   },
   "themes": {
