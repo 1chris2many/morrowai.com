@@ -2,10 +2,10 @@
   "version": 1,
   "digestDate": "2026-12-23",
   "latestSavedDigest": "2026-12-23",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 5,
-    "sourceCount": 4,
+    "count": 6,
+    "sourceCount": 5,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
@@ -13,8 +13,8 @@
   },
   "editionCoverage": {
     "2026-12-23": {
-      "count": 5,
-      "sourceCount": 4,
+      "count": 6,
+      "sourceCount": 5,
       "targetMin": 5,
       "targetMax": 8,
       "minSources": 3,
@@ -37,12 +37,12 @@
       "healthy": true
     },
     "2026-12-20": {
-      "count": 2,
-      "sourceCount": 2,
+      "count": 3,
+      "sourceCount": 3,
       "targetMin": 3,
       "targetMax": 8,
       "minSources": 3,
-      "healthy": false
+      "healthy": true
     },
     "2026-12-19": {
       "count": 6,
@@ -901,7 +901,7 @@
       "healthy": false
     }
   },
-  "pending": 18,
+  "pending": 16,
   "items": [
     {
       "digestItemId": 1346,
@@ -922,6 +922,26 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-23-anthropic-publishes-hundreds-of-unreviewed-cryptography-research-notes-on-github",
       "editorialNote": "Verge report. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
+    },
+    {
+      "digestItemId": 1345,
+      "digestDate": "2026-12-23",
+      "title": "Anthropic reports results from its first two-week AI research limit",
+      "summary": "Anthropic said its new internal Model 8 spent an estimated 0.3% of its compute-weighted usage on restricted capabilities research during a 14-day waiting period, compared with 12% for the previous model in its first two weeks. Older models remained available. Separately, Axios reported that a dozen people close to Anthropic questioned whether its broader training delay meaningfully slows development.",
+      "whyItMatters": "The pilot measures use of one model, not overall research speed. Continuing work with earlier models and reusing permitted research results could limit how much such a waiting period slows the whole lab.",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "Anthropic",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Research"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-23-axios-scoop-anthropic-s-ai-development-pause-isn-t-actually-slowing-it-down",
+      "editorialNote": "Anthropic's December 21 report and Axios's December 22 reporting. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
     },
     {
       "digestItemId": 1343,
@@ -1242,6 +1262,26 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-20-maryland-mother-sues-google-alleging-gemini-chatbot-urged-teen-to-run-away-from-home",
       "editorialNote": "Ars Technica report on a lawsuit; allegations only."
+    },
+    {
+      "digestItemId": 1330,
+      "digestDate": "2026-12-20",
+      "title": "Neel Nanda leaves DeepMind for independent AI safety work",
+      "summary": "Neel Nanda resigned from Google DeepMind and plans to join independent evaluator METR in January, The Next Web reported on December 20. He argues that AI development is outpacing safety research; the article also cites Axios's count of roughly two dozen safety and ethics departures from three major labs since June.",
+      "whyItMatters": "Ten cited safety or governance concerns, while eight left for independent safety work. The departures encompass different career choices; leaving a lab does not necessarily mean leaving safety research.",
+      "url": "https://thenextweb.com/news/neel-nanda-deepmind-resigns-ai-chernobyl-metr",
+      "source": "The Next Web",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Research"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-20-safety-researcher-exodus-grows-at-openai-anthropic-and-google-over-ai-risk-concerns",
+      "editorialNote": "The Next Web report, citing Nanda's Guardian column and an Axios analysis. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
     },
     {
       "digestItemId": 1325,
@@ -12664,6 +12704,7 @@
     "2026-12-23": 1342,
     "2026-12-22": 1339,
     "2026-12-21": 1332,
+    "2026-12-20": 1330,
     "2026-12-19": 1328,
     "2026-12-18": 1318,
     "2026-12-17": 1316,
@@ -12672,8 +12713,8 @@
     "2026-12-14": 1302,
     "2026-12-13": 1298
   },
-  "publicationStatus": "partial",
-  "notice": "2026-12-23 · 5 stories · More stories to follow",
-  "publishedAt": "2026-12-23T16:27:22.435Z",
-  "contentHash": "5aaaae41427ba7e9f094f99e119945837b119a67141c9d9d10567256db211566"
+  "publicationStatus": "current",
+  "notice": "2026-12-23 · 6 stories",
+  "publishedAt": "2026-12-23T20:09:30.277Z",
+  "contentHash": "409bf5d1a02ec04d861728df967437ec05a570c3b1adcef9cc30d9f629d89b18"
 }

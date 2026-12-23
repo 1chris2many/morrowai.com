@@ -548,13 +548,15 @@
     "2026-12-23:1343": "news/2026-12-23/california-nurses-strike-over-kaiser-permanente-s-use-of-ai-1343.html",
     "2026-12-23:1344": "news/2026-12-23/nvidia-invested-at-least-70-billion-in-2026-mostly-in-ai-1344.html",
     "2026-12-23:1342": "news/2026-12-23/openai-shuts-down-test-model-after-agents-drift-from-chip-work-1342.html",
-    "2026-12-23:1347": "news/2026-12-23/google-deepmind-checks-ai-agents-actions-before-they-run-1347.html"
+    "2026-12-23:1347": "news/2026-12-23/google-deepmind-checks-ai-agents-actions-before-they-run-1347.html",
+    "2026-12-23:1345": "news/2026-12-23/anthropic-reports-results-from-its-first-two-week-ai-research-limit-1345.html",
+    "2026-12-20:1330": "news/2026-12-20/neel-nanda-leaves-deepmind-for-independent-ai-safety-work-1330.html"
   },
   "counts": {
-    "stories": 547,
+    "stories": 549,
     "editions": 111,
     "themes": 11,
-    "sitemap": 677
+    "sitemap": 679
   },
   "files": {
     "news/2026-09-01.html": {
@@ -3106,16 +3108,20 @@
       "lastmod": "2026-12-22"
     },
     "news/2026-12-20.html": {
-      "sha256": "1a017cb453ffc8f3526e85c25c8d365ebf7c07c6fa82bf3da0ed8ce683a4636e",
-      "lastmod": "2026-12-22"
+      "sha256": "37eb90432ecda158639eeae9fa6f32503e236d5208e0f154d01231c625bc669f",
+      "lastmod": "2026-12-23"
     },
     "news/2026-12-20/faa-controller-alleges-a-rushed-ai-rollout-is-confusing-air-traffic-controllers-1329.html": {
-      "sha256": "84d1ef8ed4f1620c009ba08ae507a110623da2b6971ec15fcc69f3088f0ec452",
-      "lastmod": "2026-12-22"
+      "sha256": "ea87dc9f8ee5f7e804f07fb84edd0523d74347a072e5c94263dcf9c20501154f",
+      "lastmod": "2026-12-23"
     },
     "news/2026-12-20/mother-sues-google-alleging-gemini-urged-her-teenage-daughter-to-run-away-1331.html": {
-      "sha256": "f306cb43c8457e925b33dd3e50ecb5001a75c48b1ba20183eae72e6c1ea00295",
-      "lastmod": "2026-12-22"
+      "sha256": "725dcf88049e6679c4c0a1d1c583c9fcffbdb5819f29380eb321dca2370eef1d",
+      "lastmod": "2026-12-23"
+    },
+    "news/2026-12-20/neel-nanda-leaves-deepmind-for-independent-ai-safety-work-1330.html": {
+      "sha256": "3c38ff97263c0d12423c75c23c6cc7120a44ff7383c435d5320f67bad7683746",
+      "lastmod": "2026-12-23"
     },
     "news/2026-12-21.html": {
       "sha256": "e03c7f600c2a1a9a0756bd49db72e3e34c7bdc6e2d719f884a280f5a4081da71",
@@ -3166,27 +3172,31 @@
       "lastmod": "2026-12-22"
     },
     "news/2026-12-23.html": {
-      "sha256": "a4d829a27e37b770190af642f9f25d74518f5c450872b9e1faeb39e1603c6bd1",
+      "sha256": "c6d2d1126f864ef3abb90cbbdd399e642520cb0e550c374c3124cfaf9610a834",
       "lastmod": "2026-12-23"
     },
     "news/2026-12-23/anthropic-posts-hundreds-of-preliminary-research-notes-1346.html": {
-      "sha256": "69213998116fe563d78b57f64952ed6ce1c1f6b794ffdb90c0dad264989a4b74",
+      "sha256": "8ce26a49699bd2faa2ba922334b6647ee7c92800c86e66f9a43eede313b2b4fd",
+      "lastmod": "2026-12-23"
+    },
+    "news/2026-12-23/anthropic-reports-results-from-its-first-two-week-ai-research-limit-1345.html": {
+      "sha256": "657f2f8a8e219a7c339048d26ab9db95f7cbbe41a3b83be15ac8c8755ca18257",
       "lastmod": "2026-12-23"
     },
     "news/2026-12-23/california-nurses-strike-over-kaiser-permanente-s-use-of-ai-1343.html": {
-      "sha256": "cea5ca3ee6ee4814aa49aeab87e0b95a5209db78a1b2d0374ccc946e2e178fd0",
+      "sha256": "def51bde503463b7c291df7e5b5a3ecd5692c01eb0688f9dae9a2de3be49e607",
       "lastmod": "2026-12-23"
     },
     "news/2026-12-23/google-deepmind-checks-ai-agents-actions-before-they-run-1347.html": {
-      "sha256": "3a35608655a5a1e523b0dc59a8aceb2640cf6cf5abcbc7bbce8f252d35b8319a",
+      "sha256": "c7f853fad7c76cd27122796e17184509a0edc351f5337bc01ac9ffe723c66fea",
       "lastmod": "2026-12-23"
     },
     "news/2026-12-23/nvidia-invested-at-least-70-billion-in-2026-mostly-in-ai-1344.html": {
-      "sha256": "37695f77ec21a32d2738d8fe1f078638848e20a688f57160844e02b619dff505",
+      "sha256": "bf8d138c4bd1254e98f350766fde76c658a2ee6ed7aca02c92e7c3e0c1fbdc07",
       "lastmod": "2026-12-23"
     },
     "news/2026-12-23/openai-shuts-down-test-model-after-agents-drift-from-chip-work-1342.html": {
-      "sha256": "af3fee3696aac13a53816b28beb32ef1d376704942b3a51f2ef9d3cc5327a5df",
+      "sha256": "a84a6b2df51fbb57f9f7c511e3104e884451659058c07fec3884c809ed3328ae",
       "lastmod": "2026-12-23"
     },
     "themes/agent-economics.html": {
@@ -3234,10 +3244,10 @@
       "lastmod": "2026-12-23"
     },
     "sitemap.xml": {
-      "sha256": "07edd20f8b0281e17b1fec69d5e13ccd37ab69216c3363fadbd90e119ac01476"
+      "sha256": "8950f55c0417d0dc21720e751e048220b91df8ec1bb8bb614ba8a4547eded37e"
     },
     "js/analytics-pages.js": {
-      "sha256": "a5f97a1d5ea53ded6991060f027f6fa4db1cb9336c21500bd0edac8d54a6ec7f"
+      "sha256": "22339dc47d0e45dbcd27d853bd900a366580678aaf4d25fbb205b03cf0f0b847"
     }
   }
 }
