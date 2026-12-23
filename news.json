@@ -4,21 +4,21 @@
   "latestSavedDigest": "2026-12-23",
   "fresh": false,
   "coverage": {
-    "count": 4,
-    "sourceCount": 3,
+    "count": 5,
+    "sourceCount": 4,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": false
+    "healthy": true
   },
   "editionCoverage": {
     "2026-12-23": {
-      "count": 4,
-      "sourceCount": 3,
+      "count": 5,
+      "sourceCount": 4,
       "targetMin": 5,
       "targetMax": 8,
       "minSources": 3,
-      "healthy": false
+      "healthy": true
     },
     "2026-12-22": {
       "count": 5,
@@ -901,7 +901,7 @@
       "healthy": false
     }
   },
-  "pending": 19,
+  "pending": 18,
   "items": [
     {
       "digestItemId": 1346,
@@ -941,6 +941,31 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-23-kaiser-permanente-nurses-strike-over-ai-use-in-patient-care-decisions",
       "editorialNote": "Verge report citing ABC10."
+    },
+    {
+      "digestItemId": 1347,
+      "digestDate": "2026-12-23",
+      "title": "Google DeepMind checks AI agents’ actions before they run",
+      "summary": "Google DeepMind described a system on December 21 that checks what an AI agent is about to do. It can stop a risky action or ask for approval before the agent sends data to an unfamiliar site. In Gray Swan’s tests on Gemini 3.8 Flash, Google reports that adding the oversight agent to existing safeguards reduced the average attack success rate across three rounds from 0.999% to 0.445%.",
+      "whyItMatters": "The starting point matters. Google’s launch post puts the improvement at nearly threefold over existing safeguards. Its technical report shows that comparison holds only against no runtime defense, when the rate was 1.287%. In live use, the system flagged 1.43% of internal tool calls. Google says those calls lack the labels needed to measure how many attacks succeeded.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security",
+        "Agents"
+      ],
+      "themes": [
+        {
+          "id": "workplace-agents",
+          "name": "Agents at work"
+        }
+      ],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-23-google-deepmind-details-a-security-agent-that-checks-ai-agents-actions-before-they-run",
+      "editorialNote": "Source: Google DeepMind’s launch post and technical report, tables 5.1 and 6.4."
     },
     {
       "digestItemId": 1344,
@@ -12648,7 +12673,7 @@
     "2026-12-13": 1298
   },
   "publicationStatus": "partial",
-  "notice": "2026-12-23 · Partial edition · 4 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-23T16:26:23.477Z",
-  "contentHash": "0ad99356d435e892bf3355b9c8db8fa19f592449ead85a536d85931beaf04a42"
+  "notice": "2026-12-23 · 5 stories · More stories to follow",
+  "publishedAt": "2026-12-23T16:27:22.435Z",
+  "contentHash": "5aaaae41427ba7e9f094f99e119945837b119a67141c9d9d10567256db211566"
 }

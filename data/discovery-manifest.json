@@ -547,13 +547,14 @@
     "2026-12-23:1346": "news/2026-12-23/anthropic-posts-hundreds-of-preliminary-research-notes-1346.html",
     "2026-12-23:1343": "news/2026-12-23/california-nurses-strike-over-kaiser-permanente-s-use-of-ai-1343.html",
     "2026-12-23:1344": "news/2026-12-23/nvidia-invested-at-least-70-billion-in-2026-mostly-in-ai-1344.html",
-    "2026-12-23:1342": "news/2026-12-23/openai-shuts-down-test-model-after-agents-drift-from-chip-work-1342.html"
+    "2026-12-23:1342": "news/2026-12-23/openai-shuts-down-test-model-after-agents-drift-from-chip-work-1342.html",
+    "2026-12-23:1347": "news/2026-12-23/google-deepmind-checks-ai-agents-actions-before-they-run-1347.html"
   },
   "counts": {
-    "stories": 546,
+    "stories": 547,
     "editions": 111,
     "themes": 11,
-    "sitemap": 676
+    "sitemap": 677
   },
   "files": {
     "news/2026-09-01.html": {
@@ -3165,23 +3166,27 @@
       "lastmod": "2026-12-22"
     },
     "news/2026-12-23.html": {
-      "sha256": "c3fcba9eb22ab96ddd6a9a7c23a89ec3e13a79490be919e68eb05532661ccfa9",
+      "sha256": "a4d829a27e37b770190af642f9f25d74518f5c450872b9e1faeb39e1603c6bd1",
       "lastmod": "2026-12-23"
     },
     "news/2026-12-23/anthropic-posts-hundreds-of-preliminary-research-notes-1346.html": {
-      "sha256": "34f71bca55491ea712f514d8bae6a7ee822e221570c58c289d01997d9ef5b12a",
+      "sha256": "69213998116fe563d78b57f64952ed6ce1c1f6b794ffdb90c0dad264989a4b74",
       "lastmod": "2026-12-23"
     },
     "news/2026-12-23/california-nurses-strike-over-kaiser-permanente-s-use-of-ai-1343.html": {
-      "sha256": "cf82ca73907e14d5896fa10994cd1c4eac6779262545589bca018cad6798c629",
+      "sha256": "cea5ca3ee6ee4814aa49aeab87e0b95a5209db78a1b2d0374ccc946e2e178fd0",
+      "lastmod": "2026-12-23"
+    },
+    "news/2026-12-23/google-deepmind-checks-ai-agents-actions-before-they-run-1347.html": {
+      "sha256": "3a35608655a5a1e523b0dc59a8aceb2640cf6cf5abcbc7bbce8f252d35b8319a",
       "lastmod": "2026-12-23"
     },
     "news/2026-12-23/nvidia-invested-at-least-70-billion-in-2026-mostly-in-ai-1344.html": {
-      "sha256": "823ec1a340eb9d46371ae08ab7c75a3754f2483b8f881df37fd689ad3edae6b0",
+      "sha256": "37695f77ec21a32d2738d8fe1f078638848e20a688f57160844e02b619dff505",
       "lastmod": "2026-12-23"
     },
     "news/2026-12-23/openai-shuts-down-test-model-after-agents-drift-from-chip-work-1342.html": {
-      "sha256": "181806ea94587d87d1cf297b5b4ab9e28e4c238d17d1fd892b5b200f96237db0",
+      "sha256": "af3fee3696aac13a53816b28beb32ef1d376704942b3a51f2ef9d3cc5327a5df",
       "lastmod": "2026-12-23"
     },
     "themes/agent-economics.html": {
@@ -3225,14 +3230,14 @@
       "lastmod": "2026-12-19"
     },
     "themes/workplace-agents.html": {
-      "sha256": "52d6019dfb2ece7d74758164cf9d410ae8ef230c803d3707fdcf8e4a84ee2146",
-      "lastmod": "2026-12-19"
+      "sha256": "6472cf5556f2e617be31ff3f86dbc84a6fd5389683f9801b1f8a3323beeb116c",
+      "lastmod": "2026-12-23"
     },
     "sitemap.xml": {
-      "sha256": "ca6084182ac130d3c6d1446dfd8a5ceaf87d5d9e0cf9f0606aac41374afd7ce6"
+      "sha256": "07edd20f8b0281e17b1fec69d5e13ccd37ab69216c3363fadbd90e119ac01476"
     },
     "js/analytics-pages.js": {
-      "sha256": "f5d3bbded3bd1fd1dd41efa98dfa2537aefe589df4b0fe2c7eb4148caf343c0a"
+      "sha256": "a5f97a1d5ea53ded6991060f027f6fa4db1cb9336c21500bd0edac8d54a6ec7f"
     }
   }
 }
