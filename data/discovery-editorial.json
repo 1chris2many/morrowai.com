@@ -730,6 +730,11 @@
       "seoDescription": "Anthropic delayed a training run by at least six weeks. Sources told Axios that ongoing research could make up some of that time.",
       "seoTitle": "Axios sources question Anthropic’s training delay",
       "disclosure": true
+    },
+    "2026-12-23:1347": {
+      "fingerprint": "97b266486fd37be5cd7588777b9c3300277aa096ccae9abde6abdbd723c1a71b",
+      "seoDescription": "Google says adding oversight to existing safeguards cut the average attack success rate from 0.999% to 0.445% in tests on Gemini 3.8 Flash.",
+      "seoTitle": "Google DeepMind adds security checks for AI agents"
     }
   },
   "themes": {
