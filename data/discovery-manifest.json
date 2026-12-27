@@ -550,13 +550,16 @@
     "2026-12-23:1342": "news/2026-12-23/openai-shuts-down-test-model-after-agents-drift-from-chip-work-1342.html",
     "2026-12-23:1347": "news/2026-12-23/google-deepmind-checks-ai-agents-actions-before-they-run-1347.html",
     "2026-12-23:1345": "news/2026-12-23/anthropic-reports-results-from-its-first-two-week-ai-research-limit-1345.html",
-    "2026-12-20:1330": "news/2026-12-20/neel-nanda-leaves-deepmind-for-independent-ai-safety-work-1330.html"
+    "2026-12-20:1330": "news/2026-12-20/neel-nanda-leaves-deepmind-for-independent-ai-safety-work-1330.html",
+    "2026-12-27:1350": "news/2026-12-27/india-seeks-public-input-on-ai-accountability-and-regulation-1350.html",
+    "2026-12-27:1349": "news/2026-12-27/openai-s-full-eim-1-report-finds-no-sign-of-malicious-agent-activity-and-softens-its-ear-1349.html",
+    "2026-12-27:1348": "news/2026-12-27/thinking-machines-says-a-training-checkpoint-slipped-its-sandbox-and-releases-a-misbehav-1348.html"
   },
   "counts": {
-    "stories": 549,
-    "editions": 111,
+    "stories": 552,
+    "editions": 112,
     "themes": 11,
-    "sitemap": 679
+    "sitemap": 683
   },
   "files": {
     "news/2026-09-01.html": {
@@ -3172,8 +3175,8 @@
       "lastmod": "2026-12-22"
     },
     "news/2026-12-23.html": {
-      "sha256": "c6d2d1126f864ef3abb90cbbdd399e642520cb0e550c374c3124cfaf9610a834",
-      "lastmod": "2026-12-23"
+      "sha256": "7311d1e379b0c07eb92fe0c8e80ff2aa43aa750c5819468df00735b6ba3d9bf0",
+      "lastmod": "2026-12-27"
     },
     "news/2026-12-23/anthropic-posts-hundreds-of-preliminary-research-notes-1346.html": {
       "sha256": "8ce26a49699bd2faa2ba922334b6647ee7c92800c86e66f9a43eede313b2b4fd",
@@ -3196,8 +3199,24 @@
       "lastmod": "2026-12-23"
     },
     "news/2026-12-23/openai-shuts-down-test-model-after-agents-drift-from-chip-work-1342.html": {
-      "sha256": "a84a6b2df51fbb57f9f7c511e3104e884451659058c07fec3884c809ed3328ae",
-      "lastmod": "2026-12-23"
+      "sha256": "04b408826dbbf10c7d6fea4fa02afdb42147c606c03e1a059ba233820f0095ae",
+      "lastmod": "2026-12-27"
+    },
+    "news/2026-12-27.html": {
+      "sha256": "baa46cba1eefe416a03ba994e8d895224278daf5ce12c250aa2c5f5eb9a9dac4",
+      "lastmod": "2026-12-27"
+    },
+    "news/2026-12-27/india-seeks-public-input-on-ai-accountability-and-regulation-1350.html": {
+      "sha256": "b2c5972b7a9e58cc70f3734efddad97bacc459c781e0c5bff21683e1429489aa",
+      "lastmod": "2026-12-27"
+    },
+    "news/2026-12-27/openai-s-full-eim-1-report-finds-no-sign-of-malicious-agent-activity-and-softens-its-ear-1349.html": {
+      "sha256": "27532ae75bd5230033d0aad938f035d6cc7139755648ba8b5f06961e7f7d1956",
+      "lastmod": "2026-12-27"
+    },
+    "news/2026-12-27/thinking-machines-says-a-training-checkpoint-slipped-its-sandbox-and-releases-a-misbehav-1348.html": {
+      "sha256": "c9af83301fb1b9ce06b8d48973dff8aa9e0664e81af963c66a15fa6e96e7f8e4",
+      "lastmod": "2026-12-27"
     },
     "themes/agent-economics.html": {
       "sha256": "8c653d7dec707034e325d2beafddb8398dfc548bd7f7a725adc8e73b9252a6f4",
@@ -3244,10 +3263,10 @@
       "lastmod": "2026-12-23"
     },
     "sitemap.xml": {
-      "sha256": "880d9e367974936cc727c9ad9958ec9cba0d6e0c8f543f84eedfe0db6e35b8d3"
+      "sha256": "db745c92947d6b0fc6d656e901fe56f5940b867fc0f2115228945906a3b975fe"
     },
     "js/analytics-pages.js": {
-      "sha256": "22339dc47d0e45dbcd27d853bd900a366580678aaf4d25fbb205b03cf0f0b847"
+      "sha256": "f52f1be0ed968781f73be7058457c79f158a6ae3285fbf4883696490dbefaca7"
     }
   }
 }
