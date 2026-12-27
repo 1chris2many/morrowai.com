@@ -3200,12 +3200,12 @@
       "lastmod": "2026-12-23"
     },
     "themes/agent-economics.html": {
-      "sha256": "e01ba8cb901f167b8071df5d0757cd5b8de86b3c5e6ff0e111ed5880784373d7",
-      "lastmod": "2026-12-19"
+      "sha256": "8c653d7dec707034e325d2beafddb8398dfc548bd7f7a725adc8e73b9252a6f4",
+      "lastmod": "2026-12-27"
     },
     "themes/ai-infrastructure.html": {
-      "sha256": "4f3f5a2bb45e4d506da6e5e62c80e70d81a72966154e3b5aed84630ec932c877",
-      "lastmod": "2026-12-19"
+      "sha256": "05747849bde129080789c26eebe5672f59d6f214f11d36aa1466e8edc4f5313f",
+      "lastmod": "2026-12-27"
     },
     "themes/ai-market-leadership.html": {
       "sha256": "a236bfac2042d6686420e9cf7d1add041133ecaabd05020e0b14231ac98708ec",
@@ -3224,8 +3224,8 @@
       "lastmod": "2026-12-12"
     },
     "themes/evals.html": {
-      "sha256": "aa388708a00c4797faef2a76082f4998150e7f9f4879a5a8c143be98fb6fb7b4",
-      "lastmod": "2026-12-18"
+      "sha256": "03a8f4b7dea2bf7b05b3502cb7f47ca5285145ba00e66959d0ba0f1acbaf6ab4",
+      "lastmod": "2026-12-27"
     },
     "themes/open-weights.html": {
       "sha256": "5c0e518dd73331eeac220f1910ca43b4703b899429dfe5a6556e1183d5312c51",
@@ -3244,7 +3244,7 @@
       "lastmod": "2026-12-23"
     },
     "sitemap.xml": {
-      "sha256": "8950f55c0417d0dc21720e751e048220b91df8ec1bb8bb614ba8a4547eded37e"
+      "sha256": "880d9e367974936cc727c9ad9958ec9cba0d6e0c8f543f84eedfe0db6e35b8d3"
     },
     "js/analytics-pages.js": {
       "sha256": "22339dc47d0e45dbcd27d853bd900a366580678aaf4d25fbb205b03cf0f0b847"
