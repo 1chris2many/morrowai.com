@@ -1,17 +1,25 @@
 {
   "version": 1,
-  "digestDate": "2026-12-27",
+  "digestDate": "2026-12-28",
   "latestSavedDigest": "2026-12-28",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 3,
+    "sourceCount": 3,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
   "editionCoverage": {
+    "2026-12-28": {
+      "count": 3,
+      "sourceCount": 3,
+      "targetMin": 5,
+      "targetMax": 8,
+      "minSources": 3,
+      "healthy": false
+    },
     "2026-12-27": {
       "count": 3,
       "sourceCount": 3,
@@ -909,8 +917,71 @@
       "healthy": false
     }
   },
-  "pending": 18,
+  "pending": 16,
   "items": [
+    {
+      "digestItemId": 1351,
+      "digestDate": "2026-12-28",
+      "title": "Sam Altman renews call for a federal agency to oversee advanced AI",
+      "summary": "In a December 23 post, OpenAI CEO Sam Altman proposed creating a federal agency focused on the few companies developing AI systems that could plausibly cause catastrophic harm. He said the agency should protect people from serious harm while keeping AI widely accessible. Altman also said OpenAI had voluntarily slowed improvements to its models to focus on safety and security, the Associated Press reported.",
+      "whyItMatters": "The largely voluntary agreement AI companies signed with President Trump in September already called for safety audits. A regulator would still need to decide what counts as evidence that a system is safe. Former Google DeepMind researcher Neel Nanda told the AP he backs a federal agency but warned that unsafe models might fool the tests.",
+      "url": "https://abcnews.com/Technology/wireStory/openais-altman-warns-ai-reached-turning-point-urges-139170410",
+      "source": "Associated Press (via ABC News)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-28-openai-s-altman-warns-ai-has-reached-a-turning-point-urges-federal-oversight",
+      "editorialNote": "The Associated Press reported this story on December 24. Published via ABC News. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
+    },
+    {
+      "digestItemId": 1353,
+      "digestDate": "2026-12-28",
+      "title": "SoftBank puts SB Energy’s IPO on hold, Bloomberg reports",
+      "summary": "SoftBank has paused plans to take SB Energy public, Bloomberg reported on December 25, citing people familiar with the matter. The unit is developing a $500 billion data center campus in Piketon, Ohio, where OpenAI signed a 20-year lease worth $430 billion. SoftBank declined to comment, while SB Energy said it still expects the first phase to open in 2028.",
+      "whyItMatters": "A long-term lease gives SB Energy a customer, but the company needs money to build before much of that revenue arrives. It aims to borrow about 90% of the project cost. Nvidia's credit guarantee of up to $105 billion depends on SB Energy financing and completing the underlying infrastructure.",
+      "editorialNote": "Reported by Bloomberg on December 25, 2026, via Energy Connects.",
+      "url": "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+      "source": "Bloomberg (via Energy Connects)",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Funding"
+      ],
+      "themes": [
+        {
+          "id": "ai-infrastructure",
+          "name": "AI infrastructure"
+        }
+      ],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-28-softbank-puts-sb-energy-s-ipo-on-hold-bloomberg-reports"
+    },
+    {
+      "digestItemId": 1352,
+      "digestDate": "2026-12-28",
+      "title": "Trump says he’ll let the AI chip export bill become law without signing it",
+      "summary": "President Donald Trump said on December 27 that he would let the Export Controls Modernization Act of 2026 become law without his signature, CNBC reported. He argued that the bill would damage relations with China. The measure would ban sales of Nvidia’s advanced Blackwell chips to China and require the administration to notify Congress when it approves certain other chip sales to China.",
+      "whyItMatters": "For chipmakers, the bill would change more than which sales Washington can approve. Exported chips would need location checks or other safeguards against diversion. Even a sale to an authorized buyer would raise a second question: how can the seller tell if the chips end up elsewhere?",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-28-trump-says-he-won-t-sign-ai-chip-export-bill-but-will-let-it-become-law",
+      "editorialNote": "CNBC reporting by Terri Cullen, with contributions from Luke Fountain and The Associated Press."
+    },
     {
       "digestItemId": 1350,
       "digestDate": "2026-12-27",
@@ -12769,6 +12840,7 @@
     }
   ],
   "editionLeads": {
+    "2026-12-28": 1352,
     "2026-12-27": 1348,
     "2026-12-23": 1342,
     "2026-12-22": 1339,
@@ -12782,8 +12854,8 @@
     "2026-12-14": 1302,
     "2026-12-13": 1298
   },
-  "publicationStatus": "delayed",
-  "notice": "2026-12-27 · 3 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-28T14:56:38.617Z",
-  "contentHash": "cb2e5e7d993387d91f3f66a245216020d1449c51a8e3501a51dee0e7144cfb9c"
+  "publicationStatus": "thin",
+  "notice": "2026-12-28 · Partial edition · 3 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-28T15:25:55.144Z",
+  "contentHash": "8d80fbda4cb0950aa896617d29de4a2ec6dbb4da92cdb5e3c35134d4daf3137c"
 }

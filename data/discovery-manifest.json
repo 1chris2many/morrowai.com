@@ -553,13 +553,16 @@
     "2026-12-20:1330": "news/2026-12-20/neel-nanda-leaves-deepmind-for-independent-ai-safety-work-1330.html",
     "2026-12-27:1350": "news/2026-12-27/india-seeks-public-input-on-ai-accountability-and-regulation-1350.html",
     "2026-12-27:1349": "news/2026-12-27/openai-s-full-eim-1-report-finds-no-sign-of-malicious-agent-activity-and-softens-its-ear-1349.html",
-    "2026-12-27:1348": "news/2026-12-27/thinking-machines-says-a-training-checkpoint-slipped-its-sandbox-and-releases-a-misbehav-1348.html"
+    "2026-12-27:1348": "news/2026-12-27/thinking-machines-says-a-training-checkpoint-slipped-its-sandbox-and-releases-a-misbehav-1348.html",
+    "2026-12-28:1351": "news/2026-12-28/sam-altman-renews-call-for-a-federal-agency-to-oversee-advanced-ai-1351.html",
+    "2026-12-28:1353": "news/2026-12-28/softbank-puts-sb-energy-s-ipo-on-hold-bloomberg-reports-1353.html",
+    "2026-12-28:1352": "news/2026-12-28/trump-says-he-ll-let-the-ai-chip-export-bill-become-law-without-signing-it-1352.html"
   },
   "counts": {
-    "stories": 552,
-    "editions": 112,
+    "stories": 555,
+    "editions": 113,
     "themes": 11,
-    "sitemap": 683
+    "sitemap": 687
   },
   "files": {
     "news/2026-09-01.html": {
@@ -3203,8 +3206,8 @@
       "lastmod": "2026-12-27"
     },
     "news/2026-12-27.html": {
-      "sha256": "baa46cba1eefe416a03ba994e8d895224278daf5ce12c250aa2c5f5eb9a9dac4",
-      "lastmod": "2026-12-27"
+      "sha256": "155adfcabf19b5d20732b82c9a64e1958f9e2eb11c27cd9f41f40b327f8f1303",
+      "lastmod": "2026-12-28"
     },
     "news/2026-12-27/india-seeks-public-input-on-ai-accountability-and-regulation-1350.html": {
       "sha256": "b2c5972b7a9e58cc70f3734efddad97bacc459c781e0c5bff21683e1429489aa",
@@ -3218,13 +3221,29 @@
       "sha256": "c9af83301fb1b9ce06b8d48973dff8aa9e0664e81af963c66a15fa6e96e7f8e4",
       "lastmod": "2026-12-27"
     },
+    "news/2026-12-28.html": {
+      "sha256": "3f09451b4e85cc0490ea5555b8447aa19300619a87eb88dee1d2e438f517ee6f",
+      "lastmod": "2026-12-28"
+    },
+    "news/2026-12-28/sam-altman-renews-call-for-a-federal-agency-to-oversee-advanced-ai-1351.html": {
+      "sha256": "706b91cc26d88bfc37c90ea66ea97897b425454720409afe6fa3a93e56db0e4c",
+      "lastmod": "2026-12-28"
+    },
+    "news/2026-12-28/softbank-puts-sb-energy-s-ipo-on-hold-bloomberg-reports-1353.html": {
+      "sha256": "5e49a6607cd5039a3bfca785d429110908dbc7b2aa9bed7601bf02790f5fcd97",
+      "lastmod": "2026-12-28"
+    },
+    "news/2026-12-28/trump-says-he-ll-let-the-ai-chip-export-bill-become-law-without-signing-it-1352.html": {
+      "sha256": "dd28182241affbb39829c2dc59d3b375247430bd58bbfa1bf2ad456858924401",
+      "lastmod": "2026-12-28"
+    },
     "themes/agent-economics.html": {
       "sha256": "8c653d7dec707034e325d2beafddb8398dfc548bd7f7a725adc8e73b9252a6f4",
       "lastmod": "2026-12-27"
     },
     "themes/ai-infrastructure.html": {
-      "sha256": "05747849bde129080789c26eebe5672f59d6f214f11d36aa1466e8edc4f5313f",
-      "lastmod": "2026-12-27"
+      "sha256": "a870cbeaaa0fb2d8fe72c6ff63abad8ee1a52472e5a21575b9d2050106f81464",
+      "lastmod": "2026-12-28"
     },
     "themes/ai-market-leadership.html": {
       "sha256": "a236bfac2042d6686420e9cf7d1add041133ecaabd05020e0b14231ac98708ec",
@@ -3263,10 +3282,10 @@
       "lastmod": "2026-12-23"
     },
     "sitemap.xml": {
-      "sha256": "db745c92947d6b0fc6d656e901fe56f5940b867fc0f2115228945906a3b975fe"
+      "sha256": "a88ea23146388cfc4c6df8f28a6cb72cb0b085c1cadbe3af225a4e58c544af6d"
     },
     "js/analytics-pages.js": {
-      "sha256": "f52f1be0ed968781f73be7058457c79f158a6ae3285fbf4883696490dbefaca7"
+      "sha256": "8703055e3b72288576a3faa3d21928c22645090de2986cff4a36eafb77307ec0"
     }
   }
 }
