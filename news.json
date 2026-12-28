@@ -2,7 +2,7 @@
   "version": 1,
   "digestDate": "2026-12-28",
   "latestSavedDigest": "2026-12-28",
-  "fresh": true,
+  "fresh": false,
   "coverage": {
     "count": 3,
     "sourceCount": 3,
@@ -917,7 +917,7 @@
       "healthy": false
     }
   },
-  "pending": 16,
+  "pending": 17,
   "items": [
     {
       "digestItemId": 1351,
@@ -12854,8 +12854,8 @@
     "2026-12-14": 1302,
     "2026-12-13": 1298
   },
-  "publicationStatus": "thin",
+  "publicationStatus": "partial",
   "notice": "2026-12-28 · Partial edition · 3 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-28T15:25:55.144Z",
-  "contentHash": "8d80fbda4cb0950aa896617d29de4a2ec6dbb4da92cdb5e3c35134d4daf3137c"
+  "publishedAt": "2026-12-28T16:26:38.783Z",
+  "contentHash": "4b3c9bdb85571c088e915748b7512f1bf767d02ffba00d9c86dedef9ec661a1b"
 }
