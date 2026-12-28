@@ -735,6 +735,22 @@
       "fingerprint": "97b266486fd37be5cd7588777b9c3300277aa096ccae9abde6abdbd723c1a71b",
       "seoDescription": "Google says adding oversight to existing safeguards cut the average attack success rate from 0.999% to 0.445% in tests on Gemini 3.8 Flash.",
       "seoTitle": "Google DeepMind adds security checks for AI agents"
+    },
+    "2026-12-28:1352": {
+      "fingerprint": "28dd6798cd62b7c7d6ceb4964a65855e96797c587dfbb42fcf38ed9bb4bf66a1",
+      "seoDescription": "Trump says he’ll let the bill become law without signing it. It would bar advanced Blackwell chip sales to China and require safeguards against diversion.",
+      "seoTitle": "Trump says he’ll let AI chip bill become law unsigned"
+    },
+    "2026-12-28:1351": {
+      "fingerprint": "da6df2198043419af55534f673060784440169d801657c124c32cc0f2e429148",
+      "seoDescription": "Altman wants federal oversight of the most powerful AI systems. Former DeepMind researcher Neel Nanda backs an agency but questions how to test safety.",
+      "seoTitle": "OpenAI’s Sam Altman renews call for a US AI regulator",
+      "disclosure": true
+    },
+    "2026-12-28:1353": {
+      "fingerprint": "74b33d6ddaeeebb82e552e87bea9ef7932959938a2f3da536ad5f375ad4b76f2",
+      "seoDescription": "Bloomberg reports a pause in SB Energy’s IPO plans. The company says the first phase of its Ohio data center project remains on track for 2028.",
+      "seoTitle": "SoftBank pauses SB Energy IPO plans, Bloomberg reports"
     }
   },
   "themes": {
