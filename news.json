@@ -2,10 +2,10 @@
   "version": 1,
   "digestDate": "2026-12-28",
   "latestSavedDigest": "2026-12-28",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 3,
-    "sourceCount": 3,
+    "count": 4,
+    "sourceCount": 4,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
@@ -13,8 +13,8 @@
   },
   "editionCoverage": {
     "2026-12-28": {
-      "count": 3,
-      "sourceCount": 3,
+      "count": 4,
+      "sourceCount": 4,
       "targetMin": 5,
       "targetMax": 8,
       "minSources": 3,
@@ -917,7 +917,7 @@
       "healthy": false
     }
   },
-  "pending": 17,
+  "pending": 16,
   "items": [
     {
       "digestItemId": 1351,
@@ -937,6 +937,26 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-28-openai-s-altman-warns-ai-has-reached-a-turning-point-urges-federal-oversight",
       "editorialNote": "The Associated Press reported this story on December 24. Published via ABC News. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
+    },
+    {
+      "digestItemId": 1354,
+      "digestDate": "2026-12-28",
+      "title": "Singapore charges Megaspeed over alleged plot to transfer Nvidia chip servers illegally",
+      "summary": "Singapore police said on December 28 that Megaspeed International faces two charges over an alleged conspiracy with Aperia International to transfer 576 servers illegally to Superphi. The servers contained Nvidia chips and were worth about US$161.84 million, police said. Megaspeed is the seventh company charged in the investigation, which has also led to charges against five people.",
+      "whyItMatters": "The earlier fraud charges against Aperia concerned declarations it made when buying the servers. Investigators are now tracing who acquired and transferred them after the purchase. Police named an alleged recipient but did not identify a destination country. The charges are not convictions.",
+      "editorialNote": "Singapore Police Force news release, December 28, 2026.",
+      "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+      "source": "Singapore Police Force",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-28-singapore-charges-megaspeed-over-alleged-plot-to-transfer-nvidia-chip-servers-illegally"
     },
     {
       "digestItemId": 1353,
@@ -12854,8 +12874,8 @@
     "2026-12-14": 1302,
     "2026-12-13": 1298
   },
-  "publicationStatus": "partial",
-  "notice": "2026-12-28 · Partial edition · 3 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-28T16:26:38.783Z",
-  "contentHash": "4b3c9bdb85571c088e915748b7512f1bf767d02ffba00d9c86dedef9ec661a1b"
+  "publicationStatus": "thin",
+  "notice": "2026-12-28 · Partial edition · 4 stories from 4 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-28T16:28:58.589Z",
+  "contentHash": "529788499dbf2d0d26c83f1ff102f8f03e9dc1a3c05151a289bd659ee6da976d"
 }

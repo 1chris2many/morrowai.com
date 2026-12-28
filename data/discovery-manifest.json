@@ -556,13 +556,14 @@
     "2026-12-27:1348": "news/2026-12-27/thinking-machines-says-a-training-checkpoint-slipped-its-sandbox-and-releases-a-misbehav-1348.html",
     "2026-12-28:1351": "news/2026-12-28/sam-altman-renews-call-for-a-federal-agency-to-oversee-advanced-ai-1351.html",
     "2026-12-28:1353": "news/2026-12-28/softbank-puts-sb-energy-s-ipo-on-hold-bloomberg-reports-1353.html",
-    "2026-12-28:1352": "news/2026-12-28/trump-says-he-ll-let-the-ai-chip-export-bill-become-law-without-signing-it-1352.html"
+    "2026-12-28:1352": "news/2026-12-28/trump-says-he-ll-let-the-ai-chip-export-bill-become-law-without-signing-it-1352.html",
+    "2026-12-28:1354": "news/2026-12-28/singapore-charges-megaspeed-over-alleged-plot-to-transfer-nvidia-chip-servers-illegally-1354.html"
   },
   "counts": {
-    "stories": 555,
+    "stories": 556,
     "editions": 113,
     "themes": 11,
-    "sitemap": 687
+    "sitemap": 688
   },
   "files": {
     "news/2026-09-01.html": {
@@ -3222,19 +3223,23 @@
       "lastmod": "2026-12-27"
     },
     "news/2026-12-28.html": {
-      "sha256": "3f09451b4e85cc0490ea5555b8447aa19300619a87eb88dee1d2e438f517ee6f",
+      "sha256": "62fae1c92835b81b30a25ae394cea6a0538f396d114271c0a877abe7cba7c37f",
       "lastmod": "2026-12-28"
     },
     "news/2026-12-28/sam-altman-renews-call-for-a-federal-agency-to-oversee-advanced-ai-1351.html": {
-      "sha256": "706b91cc26d88bfc37c90ea66ea97897b425454720409afe6fa3a93e56db0e4c",
+      "sha256": "0ca2641b94b45cc5ac2f3811053ce7ead4e7fd98f45368863c6ae93c022005fa",
+      "lastmod": "2026-12-28"
+    },
+    "news/2026-12-28/singapore-charges-megaspeed-over-alleged-plot-to-transfer-nvidia-chip-servers-illegally-1354.html": {
+      "sha256": "1d0f3391271f556aadcf8a14c2ad5999b2543e4e5e74e6815e5d2aa336e18da3",
       "lastmod": "2026-12-28"
     },
     "news/2026-12-28/softbank-puts-sb-energy-s-ipo-on-hold-bloomberg-reports-1353.html": {
-      "sha256": "5e49a6607cd5039a3bfca785d429110908dbc7b2aa9bed7601bf02790f5fcd97",
+      "sha256": "1b2c1f4753019230785565b0639785a4cecdee5bb8324604f0f797cdb6d84594",
       "lastmod": "2026-12-28"
     },
     "news/2026-12-28/trump-says-he-ll-let-the-ai-chip-export-bill-become-law-without-signing-it-1352.html": {
-      "sha256": "dd28182241affbb39829c2dc59d3b375247430bd58bbfa1bf2ad456858924401",
+      "sha256": "d1a38b04640c4e37ab27a1fc855391013acb64a6fb78cd5d8653b7277e85f725",
       "lastmod": "2026-12-28"
     },
     "themes/agent-economics.html": {
@@ -3282,10 +3287,10 @@
       "lastmod": "2026-12-23"
     },
     "sitemap.xml": {
-      "sha256": "a88ea23146388cfc4c6df8f28a6cb72cb0b085c1cadbe3af225a4e58c544af6d"
+      "sha256": "ad7d54031f0c704c5b1f7c7d3120e4712de76f0e6a1e8c33e4e00362b15eabc9"
     },
     "js/analytics-pages.js": {
-      "sha256": "8703055e3b72288576a3faa3d21928c22645090de2986cff4a36eafb77307ec0"
+      "sha256": "acab9104d96815e5857c9ff698801801528a23b978950ec3cbd08397ee8ab23d"
     }
   }
 }
