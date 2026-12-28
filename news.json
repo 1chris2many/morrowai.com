@@ -2,14 +2,14 @@
   "version": 1,
   "digestDate": "2026-12-27",
   "latestSavedDigest": "2026-12-27",
-  "fresh": true,
+  "fresh": false,
   "coverage": {
-    "count": 3,
-    "sourceCount": 3,
-    "targetMin": 3,
+    "count": 0,
+    "sourceCount": 0,
+    "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": true
+    "healthy": false
   },
   "editionCoverage": {
     "2026-12-27": {
@@ -12782,8 +12782,8 @@
     "2026-12-14": 1302,
     "2026-12-13": 1298
   },
-  "publicationStatus": "recovery",
-  "notice": "2026-12-27 · Recovery edition · 3 stories about earlier developments. Original event dates appear on each card; current-day coverage remains unverified.",
-  "publishedAt": "2026-12-27T23:49:47.302Z",
-  "contentHash": "fd0a04c6093a00c084b1bcff112d8d5e1d724bdc25b937079d81888aae272f11"
+  "publicationStatus": "delayed",
+  "notice": "2026-12-27 · 3 stories · Today’s edition is delayed",
+  "publishedAt": "2026-12-28T08:11:37.596Z",
+  "contentHash": "f5f46263161ca6c9180f2a469b683ececda0cdd2b1adf1ad896e28a5fd62032e"
 }
