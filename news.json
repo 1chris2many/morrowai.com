@@ -2,23 +2,23 @@
   "version": 1,
   "digestDate": "2026-12-29",
   "latestSavedDigest": "2026-12-29",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 4,
-    "sourceCount": 4,
+    "count": 5,
+    "sourceCount": 5,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": false
+    "healthy": true
   },
   "editionCoverage": {
     "2026-12-29": {
-      "count": 4,
-      "sourceCount": 4,
+      "count": 5,
+      "sourceCount": 5,
       "targetMin": 5,
       "targetMax": 8,
       "minSources": 3,
-      "healthy": false
+      "healthy": true
     },
     "2026-12-28": {
       "count": 5,
@@ -925,7 +925,7 @@
       "healthy": false
     }
   },
-  "pending": 17,
+  "pending": 16,
   "items": [
     {
       "digestItemId": 1360,
@@ -983,6 +983,25 @@
       "reviewed": true,
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-29-munich-researchers-plan-to-share-10-000-self-driving-test-scenarios"
+    },
+    {
+      "digestItemId": 1358,
+      "digestDate": "2026-12-29",
+      "title": "Samsung to showcase AI for materials research and live translation at CES 2027",
+      "summary": "Samsung said on December 29 that 15 startups will exhibit at its C-Lab showcase in Las Vegas from January 6 to 9. NanoForge AI plans to show how it uses AI and robots to design and make new materials. SconAI will demonstrate SconChat, which interprets speech in real time.",
+      "whyItMatters": "Samsung has already worked with NanoForge AI to test whether its technology could be used in industry. One measure of progress would be how much faster a lab could test a new design. The Korea Times reported no figures for that comparison.",
+      "editorialNote": "The Korea Times reported the announcement on December 29. The demonstrations are planned for January 2027.",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261229/samsung-to-showcase-15-startups-at-ces-2027",
+      "source": "The Korea Times",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Research"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-29-samsung-to-showcase-ai-for-materials-research-and-live-translation-at-ces-2027"
     },
     {
       "digestItemId": 1357,
@@ -12978,8 +12997,8 @@
     "2026-12-14": 1302,
     "2026-12-13": 1298
   },
-  "publicationStatus": "partial",
-  "notice": "2026-12-29 · Partial edition · 4 stories from 4 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-29T20:25:07.157Z",
-  "contentHash": "5d90f748cbb5b7ed7a56761a7e77114ef703278d299861d99a4aebcaf4e3a988"
+  "publicationStatus": "current",
+  "notice": "2026-12-29 · 5 stories",
+  "publishedAt": "2026-12-29T20:35:02.725Z",
+  "contentHash": "ad7cbc5a9169dea21d5586659993f2da284d10e47d44fcbade5d21ac0a78e0bd"
 }
