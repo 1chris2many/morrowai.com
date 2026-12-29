@@ -761,6 +761,32 @@
       "fingerprint": "fa12ca15587fb4c68e7f5c61536126e16f13c3edfc9e955a2111c9267d16732d",
       "seoDescription": "China’s industry ministry lists industrial datasets, trusted data sharing and AI computing clusters among its priorities for 2027.",
       "seoTitle": "China outlines 2027 plans for AI in manufacturing"
+    },
+    "2026-12-29:1356": {
+      "fingerprint": "6692386ee985f190c05a4fe3ab4da494de0cf66b1363a0deb155d13eaf1f54f6",
+      "seoDescription": "Frank Pallone named the heads of Anthropic, Google and Alphabet, Meta, OpenAI and SpaceX as witnesses for a February 2027 House hearing.",
+      "seoTitle": "House AI hearing set for February 9 with five CEOs listed",
+      "disclosure": true
+    },
+    "2026-12-29:1357": {
+      "fingerprint": "369b512af91c5fdbf448a0632146634ef3a4f25834561a98c8e0850ba6f7eec6",
+      "seoDescription": "SK hynix says its first HBM4E production run uses eight layers, distinct from the 12-layer samples it supplied in June.",
+      "seoTitle": "SK hynix starts mass production of 32 GB HBM4E memory"
+    },
+    "2026-12-29:1358": {
+      "fingerprint": "0707a3b36402355fbadf04ca762ad0e8a10752c93d215f511e738190bdeef014",
+      "seoDescription": "NanoForge AI plans to show how it pairs materials design with robotics, while SconAI will demonstrate live speech interpretation.",
+      "seoTitle": "Samsung names 15 C-Lab startups for CES 2027"
+    },
+    "2026-12-29:1359": {
+      "fingerprint": "dca11d3386df12f365f391795ed5015825cc2d1f8226e5380edce97d58cc4cb0",
+      "seoDescription": "SimForge and the Technical University of Munich plan to share simulated driving encounters based on streets in Munich.",
+      "seoTitle": "Munich team plans 10,000 tests for self-driving systems"
+    },
+    "2026-12-29:1360": {
+      "fingerprint": "44346ac9ec02f132bc136d99f7f13565539a95ac45abc7c051b94ed338b664c9",
+      "seoDescription": "Coforge says its new insurance service links AI output to sources and leaves approval with the insurer’s experts.",
+      "seoTitle": "Coforge introduces AI agents for insurance product launches"
     }
   },
   "themes": {
