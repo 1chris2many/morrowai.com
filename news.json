@@ -1,17 +1,25 @@
 {
   "version": 1,
-  "digestDate": "2026-12-28",
-  "latestSavedDigest": "2026-12-28",
+  "digestDate": "2026-12-29",
+  "latestSavedDigest": "2026-12-29",
   "fresh": false,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 4,
+    "sourceCount": 4,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
   "editionCoverage": {
+    "2026-12-29": {
+      "count": 4,
+      "sourceCount": 4,
+      "targetMin": 5,
+      "targetMax": 8,
+      "minSources": 3,
+      "healthy": false
+    },
     "2026-12-28": {
       "count": 5,
       "sourceCount": 5,
@@ -917,8 +925,84 @@
       "healthy": false
     }
   },
-  "pending": 16,
+  "pending": 17,
   "items": [
+    {
+      "digestItemId": 1360,
+      "digestDate": "2026-12-29",
+      "title": "Coforge launches AI agents to help insurers expand into new states",
+      "summary": "Coforge launched a service on December 29 for property, casualty and specialty insurers introducing new products or entering new states. The company says its AI agents draw on regulatory and industry sources, follow each insurer’s rules and show where their answers came from. It says the insurer’s own experts approve the results.",
+      "whyItMatters": "A reviewer could check whether an answer relies on a rule from the right state. Coforge promises faster launches at lower cost but gave no figures for how much time or money insurers saved.",
+      "editorialNote": "Coforge describes the workflow. Expert review by an insurer is separate from regulatory approval.",
+      "url": "https://news.coforge.com/newsroom/press-release/coforge-launches-agentic-state-and-product-rollout-to-help-insurers-turn-new-markets-into-revenue-faster",
+      "source": "Coforge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Agents"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-29-coforge-launches-ai-agents-to-help-insurers-expand-into-new-states"
+    },
+    {
+      "digestItemId": 1356,
+      "digestDate": "2026-12-29",
+      "title": "House panel sets February 9 AI hearing and names five CEOs",
+      "summary": "Incoming House Energy and Commerce Committee chairman Frank Pallone announced on December 29 that the committee will hold a hearing with the CEOs of leading frontier AI companies on February 9, 2027. The release lists five witnesses: Dario Amodei of Anthropic, Sundar Pichai of Google and Alphabet, Mark Zuckerberg of Meta, Sam Altman of OpenAI and Elon Musk of SpaceX.",
+      "whyItMatters": "Pallone said Congress has a responsibility to establish governing rules for AI and promised \"strong, enforceable guardrails.\" The release lists the five as witnesses but does not say whether each has agreed to appear.",
+      "editorialNote": "Committee Democrats' press release. Follow-up to story 1314. The hearing has not yet taken place. OpenAI models contributed to this article. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models.",
+      "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "source": "House Energy and Commerce Committee Democrats",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-29-house-panel-sets-february-9-ai-hearing-and-names-five-ceos"
+    },
+    {
+      "digestItemId": 1359,
+      "digestDate": "2026-12-29",
+      "title": "Munich researchers plan to share 10,000 self-driving test scenarios",
+      "summary": "The Technical University of Munich and SimForge announced plans on December 29 to share a virtual model of Munich streets and 10,000 driving scenarios. The team used recordings from the university’s research vehicle to recreate encounters, then varied traffic, lighting and weather while keeping the road layout fixed.",
+      "whyItMatters": "A pedestrian stepping off the curb a second earlier can turn an easy stop into a hard one. Researchers could test several driving systems against the same variations and compare where each struggles.",
+      "editorialNote": "The team announced a planned release. The tests are simulations, not evidence of safer driving on public roads.",
+      "url": "https://www.prnewswire.com/news-releases/tum-and-simforge-to-open-source-munich-digital-twin-and-10-000-autonomous-driving-scenarios-built-on-nvidia-open-models-and-libraries-302975808.html",
+      "source": "SimForge via PR Newswire",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Research"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-29-munich-researchers-plan-to-share-10-000-self-driving-test-scenarios"
+    },
+    {
+      "digestItemId": 1357,
+      "digestDate": "2026-12-29",
+      "title": "SK hynix starts making 32 GB stacks of HBM4E memory for AI chips",
+      "summary": "SK hynix said on December 27 that it had begun mass production of HBM4E, its latest high-bandwidth memory for AI processors. The first version stacks eight memory chips for a total of 32 GB. In June, the company had sent customers samples of a different design with 12 layers and 48 GB.",
+      "whyItMatters": "Customers can now test production units in their own systems. SK hynix says demand shifted toward the smaller stack. Its announcement names no buyers and gives no shipment volumes.",
+      "editorialNote": "Company announcement dated December 27. Production and customer testing do not establish volume shipments.",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "source": "SK hynix",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-29-sk-hynix-starts-making-32-gb-stacks-of-hbm4e-memory-for-ai-chips"
+    },
     {
       "digestItemId": 1355,
       "digestDate": "2026-12-28",
@@ -12879,6 +12963,7 @@
     }
   ],
   "editionLeads": {
+    "2026-12-29": 1356,
     "2026-12-28": 1352,
     "2026-12-27": 1348,
     "2026-12-23": 1342,
@@ -12893,8 +12978,8 @@
     "2026-12-14": 1302,
     "2026-12-13": 1298
   },
-  "publicationStatus": "delayed",
-  "notice": "2026-12-28 · 5 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-29T08:11:40.740Z",
-  "contentHash": "bd964dc82d0c351d5452bacc488e93b065ede329a651a59bea2a2d816e18761f"
+  "publicationStatus": "partial",
+  "notice": "2026-12-29 · Partial edition · 4 stories from 4 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-29T20:25:07.157Z",
+  "contentHash": "5d90f748cbb5b7ed7a56761a7e77114ef703278d299861d99a4aebcaf4e3a988"
 }

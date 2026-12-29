@@ -558,13 +558,17 @@
     "2026-12-28:1353": "news/2026-12-28/softbank-puts-sb-energy-s-ipo-on-hold-bloomberg-reports-1353.html",
     "2026-12-28:1352": "news/2026-12-28/trump-says-he-ll-let-the-ai-chip-export-bill-become-law-without-signing-it-1352.html",
     "2026-12-28:1354": "news/2026-12-28/singapore-charges-megaspeed-over-alleged-plot-to-transfer-nvidia-chip-servers-illegally-1354.html",
-    "2026-12-28:1355": "news/2026-12-28/china-puts-industrial-ai-data-and-computing-clusters-on-its-2027-agenda-1355.html"
+    "2026-12-28:1355": "news/2026-12-28/china-puts-industrial-ai-data-and-computing-clusters-on-its-2027-agenda-1355.html",
+    "2026-12-29:1360": "news/2026-12-29/coforge-launches-ai-agents-to-help-insurers-expand-into-new-states-1360.html",
+    "2026-12-29:1356": "news/2026-12-29/house-panel-sets-february-9-ai-hearing-and-names-five-ceos-1356.html",
+    "2026-12-29:1359": "news/2026-12-29/munich-researchers-plan-to-share-10-000-self-driving-test-scenarios-1359.html",
+    "2026-12-29:1357": "news/2026-12-29/sk-hynix-starts-making-32-gb-stacks-of-hbm4e-memory-for-ai-chips-1357.html"
   },
   "counts": {
-    "stories": 557,
-    "editions": 113,
+    "stories": 561,
+    "editions": 114,
     "themes": 11,
-    "sitemap": 689
+    "sitemap": 694
   },
   "files": {
     "news/2026-09-01.html": {
@@ -3224,8 +3228,8 @@
       "lastmod": "2026-12-27"
     },
     "news/2026-12-28.html": {
-      "sha256": "eaa4f8ec06736d970acbd8bd7e877d5c117511c432b52e4ee4b4862705b6f6f2",
-      "lastmod": "2026-12-28"
+      "sha256": "f2d6bb5b0f1fe7afde8d64fc2c3c80de8fe6bff4af11c4c58ab1b8373fdf6917",
+      "lastmod": "2026-12-29"
     },
     "news/2026-12-28/china-puts-industrial-ai-data-and-computing-clusters-on-its-2027-agenda-1355.html": {
       "sha256": "c3359600a271e63f43fc5aeba766b05d924f6bbac6dfc07f483270e1c732a4ac",
@@ -3246,6 +3250,26 @@
     "news/2026-12-28/trump-says-he-ll-let-the-ai-chip-export-bill-become-law-without-signing-it-1352.html": {
       "sha256": "64d7d4eeb53db842140853fc91340f9cf362d09a9cadfbeebd90a753a71550c8",
       "lastmod": "2026-12-28"
+    },
+    "news/2026-12-29.html": {
+      "sha256": "bb8c5f89bc91ebd07774dd21705410137f211459aef05f60f4f2dc157b51be36",
+      "lastmod": "2026-12-29"
+    },
+    "news/2026-12-29/coforge-launches-ai-agents-to-help-insurers-expand-into-new-states-1360.html": {
+      "sha256": "74053cc36504a22b06528a6a250b3dbdaed065489875c5ecb6731aba81aa1454",
+      "lastmod": "2026-12-29"
+    },
+    "news/2026-12-29/house-panel-sets-february-9-ai-hearing-and-names-five-ceos-1356.html": {
+      "sha256": "a64900a30e236a75682fdbde93445e0786621e0ca2e0105e5d00bca6b4741dfb",
+      "lastmod": "2026-12-29"
+    },
+    "news/2026-12-29/munich-researchers-plan-to-share-10-000-self-driving-test-scenarios-1359.html": {
+      "sha256": "648799c99a2378967a94c0668090a04a86144414225722967229f2db24c7a529",
+      "lastmod": "2026-12-29"
+    },
+    "news/2026-12-29/sk-hynix-starts-making-32-gb-stacks-of-hbm4e-memory-for-ai-chips-1357.html": {
+      "sha256": "26e24660579b22de082cf546cc7b033559f8b5796834b72c80cb0e8f203d2333",
+      "lastmod": "2026-12-29"
     },
     "themes/agent-economics.html": {
       "sha256": "8c653d7dec707034e325d2beafddb8398dfc548bd7f7a725adc8e73b9252a6f4",
@@ -3292,10 +3316,10 @@
       "lastmod": "2026-12-23"
     },
     "sitemap.xml": {
-      "sha256": "6ca76f92961a6a6c392bf4220f7f7e6c9500dd9e2fc8b2efbb369fc7997f8a6a"
+      "sha256": "5c58e2387ba9b4f0f0ac3971f51ccdda423ba7eec7c9d3ef66f593586e814787"
     },
     "js/analytics-pages.js": {
-      "sha256": "d00fa6fffa6ef0d3bf5d26dba4cba463d56716b24c89d6738b5b8d4ebe327ed0"
+      "sha256": "e9433801f9187ea93e3b881e48e33fd86aaf067d584c03922b2d8e532dba4b98"
     }
   }
 }
