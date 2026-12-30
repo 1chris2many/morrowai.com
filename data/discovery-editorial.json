@@ -787,6 +787,17 @@
       "fingerprint": "44346ac9ec02f132bc136d99f7f13565539a95ac45abc7c051b94ed338b664c9",
       "seoDescription": "Coforge says its new insurance service links AI output to sources and leaves approval with the insurer’s experts.",
       "seoTitle": "Coforge introduces AI agents for insurance product launches"
+    },
+    "2026-12-30:1362": {
+      "fingerprint": "230ee964a88c9541cf4071405b3212166fdba97823851233ec6bae2a08d46e2c",
+      "seoDescription": "PitchBook counted 139 Nvidia investment deals in 2026, excluding NVentures. Some deals brought Nvidia back to companies it had funded before.",
+      "seoTitle": "Nvidia joined 139 investment deals in 2026, per PitchBook"
+    },
+    "2026-12-30:1363": {
+      "fingerprint": "aa67a859e026b66aa59af542a3796f93ac92d5422488d4830d2ba11609910812",
+      "seoDescription": "Anthropic ended a test aimed at account resellers. A researcher found keyboard and mouse activity counters but no evidence of keystroke recording.",
+      "seoTitle": "Anthropic removes Claude Desktop’s device scanner",
+      "disclosure": true
     }
   },
   "themes": {
