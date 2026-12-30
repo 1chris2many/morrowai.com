@@ -565,13 +565,15 @@
     "2026-12-29:1357": "news/2026-12-29/sk-hynix-starts-making-32-gb-stacks-of-hbm4e-memory-for-ai-chips-1357.html",
     "2026-12-29:1358": "news/2026-12-29/samsung-to-showcase-ai-for-materials-research-and-live-translation-at-ces-2027-1358.html",
     "2026-12-30:1363": "news/2026-12-30/anthropic-removes-device-scanner-from-claude-desktop-for-windows-and-macos-1363.html",
-    "2026-12-30:1362": "news/2026-12-30/nvidia-took-part-in-139-investment-deals-in-2026-pitchbook-says-1362.html"
+    "2026-12-30:1362": "news/2026-12-30/nvidia-took-part-in-139-investment-deals-in-2026-pitchbook-says-1362.html",
+    "2026-12-30:1361": "news/2026-12-30/meta-ai-chief-alexandr-wang-apologizes-for-language-in-recorded-ai-remarks-1361.html",
+    "2026-12-30:1364": "news/2026-12-30/xpeng-ceo-expects-humanoid-robots-to-earn-more-profit-than-its-cars-within-four-years-1364.html"
   },
   "counts": {
-    "stories": 564,
+    "stories": 566,
     "editions": 115,
     "themes": 11,
-    "sitemap": 698
+    "sitemap": 700
   },
   "files": {
     "news/2026-09-01.html": {
@@ -3279,15 +3281,23 @@
       "lastmod": "2026-12-29"
     },
     "news/2026-12-30.html": {
-      "sha256": "eaf6dd0d1ae90e49c155ea224da3ef7a09e52919b55290eefe64ed353e892537",
+      "sha256": "11579ebc705cc89b7efaafd9d02fd6a720821fc6fa55146cca2aff9ca61f023b",
       "lastmod": "2026-12-30"
     },
     "news/2026-12-30/anthropic-removes-device-scanner-from-claude-desktop-for-windows-and-macos-1363.html": {
-      "sha256": "527adaaa73c265a3aae7ae36b60ef5bf759c58fd489426888c5d51b4a65500c5",
+      "sha256": "aa0c88fcde491e521ba04103affadeb1991accc57dddea67030785b8f0e13a9b",
+      "lastmod": "2026-12-30"
+    },
+    "news/2026-12-30/meta-ai-chief-alexandr-wang-apologizes-for-language-in-recorded-ai-remarks-1361.html": {
+      "sha256": "1c91373c39b1726308f714fa2cefd1c9711d8c5bd3db8f4ac581dbac3aeac122",
       "lastmod": "2026-12-30"
     },
     "news/2026-12-30/nvidia-took-part-in-139-investment-deals-in-2026-pitchbook-says-1362.html": {
-      "sha256": "41bb62b1ad8bd202c3e4fac9586c485353ce82bf83e1224a026e100c67b34232",
+      "sha256": "244c77876d5e276bd6aae152e22035e20a0603b860bb72b8571fb99fc8996eeb",
+      "lastmod": "2026-12-30"
+    },
+    "news/2026-12-30/xpeng-ceo-expects-humanoid-robots-to-earn-more-profit-than-its-cars-within-four-years-1364.html": {
+      "sha256": "9366dc97f3ca31d16030e9f8c201a5a8acdfc02591291bca595ff6b298ab11ba",
       "lastmod": "2026-12-30"
     },
     "themes/agent-economics.html": {
@@ -3335,10 +3345,10 @@
       "lastmod": "2026-12-23"
     },
     "sitemap.xml": {
-      "sha256": "92d2bd06b9816ac0515fdb9796fdda85cdcd52d7de9fdafc64a97c015f45d3e9"
+      "sha256": "44f144d292ddc283ccff1540a6d0694e9b058ee91914482848315b50a4f23bb2"
     },
     "js/analytics-pages.js": {
-      "sha256": "224c31007102f2d9d140b447b084b066e0dba1fb2760163d4b73938357a95787"
+      "sha256": "77baf0df31249f3a736f46b57707e24e030115e9d9b11a3d0d21256246b23c51"
     }
   }
 }
