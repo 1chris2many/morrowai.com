@@ -4,21 +4,21 @@
   "latestSavedDigest": "2026-12-30",
   "fresh": true,
   "coverage": {
-    "count": 4,
-    "sourceCount": 2,
+    "count": 5,
+    "sourceCount": 3,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": false
+    "healthy": true
   },
   "editionCoverage": {
     "2026-12-30": {
-      "count": 4,
-      "sourceCount": 2,
+      "count": 5,
+      "sourceCount": 3,
       "targetMin": 5,
       "targetMax": 8,
       "minSources": 3,
-      "healthy": false
+      "healthy": true
     },
     "2026-12-29": {
       "count": 5,
@@ -992,6 +992,25 @@
       "reviewMethod": "automated-publication-checks-v1",
       "anchor": "story-2026-12-30-nvidia-made-a-record-139-startup-investments-in-2026-even-as-stock-fell-40-on-ceo-scandal",
       "editorialNote": "Reporting by Amanda Silberling and Marina Temkin for TechCrunch."
+    },
+    {
+      "digestItemId": 1365,
+      "digestDate": "2026-12-30",
+      "title": "Sony tells PlayStation users about AI training policy added in September",
+      "summary": "Sony notified PlayStation users around December 26 that its privacy policy allows personal information to be used to develop and train AI models, The Verge reported on December 29. Archived copies examined by The Verge show the language was added in September, and Sony’s notice gives September 29 as the effective date. The report does not establish whether Sony actually used account data for training; Sony had provided no clear training opt-out and had not answered The Verge’s question about one.",
+      "whyItMatters": "Sony’s notice says users need take no action for the change to apply. That makes the unanswered opt-out question consequential: an explanatory email does not itself give users control over future training use.",
+      "editorialNote": "Reporting by Jess Weatherbed for The Verge, citing Sony’s user notice and archived policy copies.",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-30-sony-s-playstation-privacy-policy-now-allows-ai-training-on-personal-data-backdated-to-september"
     },
     {
       "digestItemId": 1364,
@@ -13083,8 +13102,8 @@
     "2026-12-14": 1302,
     "2026-12-13": 1298
   },
-  "publicationStatus": "thin",
-  "notice": "2026-12-30 · Partial edition · 4 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-30T16:30:48.693Z",
-  "contentHash": "3f3f7151ecd0c5eacfefbef7e3da6c88021d9771425ee451c12dcc39de20cf7d"
+  "publicationStatus": "current",
+  "notice": "2026-12-30 · 5 stories",
+  "publishedAt": "2026-12-30T16:38:10.610Z",
+  "contentHash": "f3c43f0d70ea5f0a8ac8ce2441c28e33b2e6a78abe17fa740c65a1998107fc21"
 }
