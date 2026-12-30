@@ -1,17 +1,25 @@
 {
   "version": 1,
-  "digestDate": "2026-12-29",
+  "digestDate": "2026-12-30",
   "latestSavedDigest": "2026-12-30",
   "fresh": false,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 2,
+    "sourceCount": 2,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
   "editionCoverage": {
+    "2026-12-30": {
+      "count": 2,
+      "sourceCount": 2,
+      "targetMin": 5,
+      "targetMax": 8,
+      "minSources": 3,
+      "healthy": false
+    },
     "2026-12-29": {
       "count": 5,
       "sourceCount": 5,
@@ -925,8 +933,47 @@
       "healthy": false
     }
   },
-  "pending": 19,
+  "pending": 17,
   "items": [
+    {
+      "digestItemId": 1363,
+      "digestDate": "2026-12-30",
+      "title": "Anthropic removes device scanner from Claude Desktop for Windows and macOS",
+      "summary": "Anthropic ended a test of an undocumented device scanner called Umber Finch, BleepingComputer reported on December 28. Anthropic’s Addy Osmani said the test covered some Claude Desktop accounts, targeted account farms and resellers, and did not read chats. Researcher Wild Variable found counters for keyboard and mouse activity on Windows but no evidence that the software recorded individual keystrokes or mouse input.",
+      "whyItMatters": "The Windows scanner could compile a report with 136 fields, including device identifiers and security settings. In one exchange, the researcher saw the app send 20 fields. A company assessing what left its employees’ computers would need to know which fields the app sent for their accounts.",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "source": "BleepingComputer",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-30-anthropic-pulls-hidden-claude-desktop-tracking-tool-after-user-backlash",
+      "editorialNote": "Bill Toulas reported for BleepingComputer that the LiteLoaderCC project found the scanner absent from Claude Desktop version 20.3155.2 on both platforms. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
+    },
+    {
+      "digestItemId": 1362,
+      "digestDate": "2026-12-30",
+      "title": "Nvidia took part in 139 investment deals in 2026, PitchBook says",
+      "summary": "Nvidia participated in 139 investment deals in 2026, TechCrunch reported on December 29, citing PitchBook. The tally excludes NVentures, Nvidia’s separate venture fund. PitchBook counted 67 venture capital deals for Nvidia in 2025 and 54 deals in 2024.",
+      "whyItMatters": "Nvidia backed data center developer Crusoe in three successive funding rounds, one each year from 2024 through 2026. The tally measures how often Nvidia helped finance a round, but it can’t tell us how many startups gained a new investor.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Funding",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-30-nvidia-made-a-record-139-startup-investments-in-2026-even-as-stock-fell-40-on-ceo-scandal",
+      "editorialNote": "Reporting by Amanda Silberling and Marina Temkin for TechCrunch."
+    },
     {
       "digestItemId": 1360,
       "digestDate": "2026-12-29",
@@ -12982,6 +13029,7 @@
     }
   ],
   "editionLeads": {
+    "2026-12-30": 1362,
     "2026-12-29": 1356,
     "2026-12-28": 1352,
     "2026-12-27": 1348,
@@ -12997,8 +13045,8 @@
     "2026-12-14": 1302,
     "2026-12-13": 1298
   },
-  "publicationStatus": "delayed",
-  "notice": "2026-12-29 · 5 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-30T14:56:44.549Z",
-  "contentHash": "65c97f1f83e442f14da67c4215e7a957cfa92d7b0acdda2db3f32cccc87d08e7"
+  "publicationStatus": "partial",
+  "notice": "2026-12-30 · Partial edition · 2 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-30T16:20:52.803Z",
+  "contentHash": "8ef50ec8b907878a097587f22946f12d3a793dd0c5c932ca4e8bb3942b2f0186"
 }
