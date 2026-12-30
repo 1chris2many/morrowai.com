@@ -798,6 +798,16 @@
       "seoDescription": "Anthropic ended a test aimed at account resellers. A researcher found keyboard and mouse activity counters but no evidence of keystroke recording.",
       "seoTitle": "Anthropic removes Claude Desktop’s device scanner",
       "disclosure": true
+    },
+    "2026-12-30:1361": {
+      "fingerprint": "25ed10d63fc8a541f74ad7b244672d2fba6cca9b1cf370153917e9bfdcb50dff",
+      "seoDescription": "Wang apologized for his language after recorded AI remarks surfaced. He said the excerpts lacked context and AI risks could be mitigated.",
+      "seoTitle": "Meta AI chief Alexandr Wang apologizes for his language"
+    },
+    "2026-12-30:1364": {
+      "fingerprint": "41a488a6140a3441ecfb49c430536886a4ffd19153771b5c22bcf8eb9f9256e8",
+      "seoDescription": "XPeng’s CEO forecasts robot profits overtaking cars within four years. IRON production is planned for January, with delivery timing still uncertain.",
+      "seoTitle": "XPeng CEO forecasts robot profits exceeding its car business"
     }
   },
   "themes": {
