@@ -813,6 +813,21 @@
       "fingerprint": "1985d4767161f42d5875387046e83ce4869b31ad7556c37c5a49ed00a96bef2d",
       "seoDescription": "Sony notified PlayStation users in December about an AI training policy effective September 29. The report does not establish actual training use.",
       "seoTitle": "Sony tells PlayStation users about its AI training policy"
+    },
+    "2026-12-31:1366": {
+      "fingerprint": "47ee3690bcf1a26641e2aa0c9ad89d4bfe76c76df184d001e061ee7e5d7c0310",
+      "seoDescription": "Google says an attacker copied code from Gemini 4 Hydrogen and Carbon in a cloud test environment. It found no sign of access to unreleased models.",
+      "seoTitle": "Google reports theft of code from two Gemini 4 models"
+    },
+    "2026-12-31:1368": {
+      "fingerprint": "e71b1ab7e813739e74f47986b4be4486b0afd994e5afeb2e9048e372fc30ac45",
+      "seoDescription": "Oracle and Broadcom disclosed matching financing terms. A report links the credit line to OpenAI’s chips, which neither company named in its filing.",
+      "seoTitle": "Report: Oracle could borrow $15.7B for OpenAI chips"
+    },
+    "2026-12-31:1369": {
+      "fingerprint": "2d716472fe1a339d1e1ad432ad9de5045322e9677baab004f79f13b9d7f08832",
+      "seoDescription": "Google will remove Camera Coach from Pixel 10 and 11 phones on January 31, 2027, citing limited use. Existing photos and videos are unaffected.",
+      "seoTitle": "Google will remove Pixel Camera Coach on January 31"
     }
   },
   "themes": {
