@@ -571,13 +571,14 @@
     "2026-12-30:1365": "news/2026-12-30/sony-tells-playstation-users-about-ai-training-policy-added-in-september-1365.html",
     "2026-12-31:1366": "news/2026-12-31/google-says-an-attacker-copied-code-from-two-gemini-4-models-1366.html",
     "2026-12-31:1369": "news/2026-12-31/google-will-remove-camera-coach-from-pixel-phones-on-january-31-1369.html",
-    "2026-12-31:1368": "news/2026-12-31/oracle-could-borrow-up-to-15-7-billion-from-broadcom-for-openai-chips-report-says-1368.html"
+    "2026-12-31:1368": "news/2026-12-31/oracle-could-borrow-up-to-15-7-billion-from-broadcom-for-openai-chips-report-says-1368.html",
+    "2026-12-31:1367": "news/2026-12-31/kailum-graves-denies-using-ai-to-write-his-prizewinning-fiction-1367.html"
   },
   "counts": {
-    "stories": 570,
+    "stories": 571,
     "editions": 116,
     "themes": 11,
-    "sitemap": 705
+    "sitemap": 706
   },
   "files": {
     "news/2026-09-01.html": {
@@ -3309,19 +3310,23 @@
       "lastmod": "2026-12-30"
     },
     "news/2026-12-31.html": {
-      "sha256": "4971917e02b134d422a955288a0ff9d9805b88edcfc6e908c59a255a1d231585",
+      "sha256": "ef6c21f4364b7f6cb5620b6bbe1e63485c015ed1df29f6f6847dc32148ae89f1",
       "lastmod": "2026-12-31"
     },
     "news/2026-12-31/google-says-an-attacker-copied-code-from-two-gemini-4-models-1366.html": {
-      "sha256": "592bb90df17d86d9cff55ecdee065cc0d0413e233a5a4b49ab71fc7e6712c2e7",
+      "sha256": "0c7046c03623590727d9e15e8f09c8cb5bb807df00e3dcd87248df5aee5be47f",
       "lastmod": "2026-12-31"
     },
     "news/2026-12-31/google-will-remove-camera-coach-from-pixel-phones-on-january-31-1369.html": {
-      "sha256": "9919cce2ae2cefc7347c1c77b819df6df5c46edc068734bb667bf6038c8cda63",
+      "sha256": "29576e0da996d7f0b86c7be2fa6aecb9bd6184f7b71fa05beac24639dbe511d7",
+      "lastmod": "2026-12-31"
+    },
+    "news/2026-12-31/kailum-graves-denies-using-ai-to-write-his-prizewinning-fiction-1367.html": {
+      "sha256": "40996eb974d52e6ccde6ee8912dbef0d24d68c334a3673adb39fd5991506fe3a",
       "lastmod": "2026-12-31"
     },
     "news/2026-12-31/oracle-could-borrow-up-to-15-7-billion-from-broadcom-for-openai-chips-report-says-1368.html": {
-      "sha256": "cc542f0934e06d97be4b2aa423e80a17614d27c2517b7024147a6299658fe726",
+      "sha256": "8ae64b5615d1a217b3560723e99be7b5c52fdfe0aca09471d5419197f37bf71b",
       "lastmod": "2026-12-31"
     },
     "themes/agent-economics.html": {
@@ -3369,10 +3374,10 @@
       "lastmod": "2026-12-23"
     },
     "sitemap.xml": {
-      "sha256": "d5d3fc30889ab01307958aea2ed02976194f241ee41d8b08d54a342e2455e73d"
+      "sha256": "e33a3084e87b06986242f4001392272bbe895c7f26f5220a552b89ffdfd2f180"
     },
     "js/analytics-pages.js": {
-      "sha256": "2bda649febc639a37ae44f4092ca95ef1553ccfb8bba9c4afd2f6486b8e9f925"
+      "sha256": "c121272a3fc93a6505124d1acd4d8cde4a52a7c30de8538d06143aa9f4a50089"
     }
   }
 }
