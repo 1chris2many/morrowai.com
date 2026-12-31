@@ -1,17 +1,25 @@
 {
   "version": 1,
-  "digestDate": "2026-12-30",
+  "digestDate": "2026-12-31",
   "latestSavedDigest": "2026-12-31",
   "fresh": false,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 3,
+    "sourceCount": 2,
     "targetMin": 5,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
   },
   "editionCoverage": {
+    "2026-12-31": {
+      "count": 3,
+      "sourceCount": 2,
+      "targetMin": 5,
+      "targetMax": 8,
+      "minSources": 3,
+      "healthy": false
+    },
     "2026-12-30": {
       "count": 5,
       "sourceCount": 3,
@@ -933,8 +941,67 @@
       "healthy": false
     }
   },
-  "pending": 19,
+  "pending": 17,
   "items": [
+    {
+      "digestItemId": 1366,
+      "digestDate": "2026-12-31",
+      "title": "Google says an attacker copied code from two Gemini 4 models",
+      "summary": "Google said on December 29 that an attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. The attacker exploited a flaw involving an employee credential in a separate cloud testing environment on December 24 and 25. Google said it blocked access and found no signs of model tampering or unauthorized access to customer, user or training data.",
+      "whyItMatters": "Both models were already available. Google said it found no sign that the attacker reached its unreleased models. It also hasn’t said whether the copies included model weights, the numbers a model learns during training.",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge (Jess Weatherbed), citing Financial Times and Google's incident disclosure",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security",
+        "Models"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-31-fbi-investigates-theft-of-google-gemini-ai-model-code",
+      "editorialNote": "Google said it was working with law enforcement. On December 30, Jess Weatherbed of The Verge cited a Financial Times report that the FBI was investigating."
+    },
+    {
+      "digestItemId": 1369,
+      "digestDate": "2026-12-31",
+      "title": "Google will remove Camera Coach from Pixel phones on January 31",
+      "summary": "Google told Pixel 10 and Pixel 11 users that Camera Coach, which offers AI photography tips, will be removed from the Pixel Camera app on January 31, 2027, The Verge reported on December 30. Google cited limited use in a statement to Android Authority. Camera Coach is the second AI feature introduced with Pixel 10 to be withdrawn, after Daily Hub.",
+      "whyItMatters": "The change removes a feature from phones people already own. Google says the removal will happen automatically and will not affect existing photos or videos.",
+      "editorialNote": "Reporting by Jess Weatherbed for The Verge, citing Google’s notice to Pixel users and its statement to Android Authority.",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-31-google-is-pulling-camera-coach-its-second-ai-pixel-feature-to-be-retired"
+    },
+    {
+      "digestItemId": 1368,
+      "digestDate": "2026-12-31",
+      "title": "Oracle could borrow up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "summary": "Oracle arranged financing from Broadcom to buy OpenAI’s Jalapeño chips and could lease them to OpenAI, according to a report by The Information that CNBC covered on December 30. Oracle and Broadcom each disclosed a $15.7 billion credit limit and a March 29, 2029 deadline to draw funds. Neither filing named the other company or identified the chips.",
+      "whyItMatters": "The $15.7 billion is a borrowing limit. Oracle reported no outstanding debt under the agreement on November 30. Each time Oracle draws funds, it has five years to repay that amount at a fixed annual rate of 5.5%.",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "source": "CNBC (Shikhar Gupta), citing The Information",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Funding",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2026-12-31-oracle-secures-up-to-15-7-billion-from-broadcom-to-buy-openai-chips",
+      "editorialNote": "Shikhar Gupta reported for CNBC, citing The Information and company filings. OpenAI models contributed to this article."
+    },
     {
       "digestItemId": 1363,
       "digestDate": "2026-12-30",
@@ -13086,6 +13153,7 @@
     }
   ],
   "editionLeads": {
+    "2026-12-31": 1366,
     "2026-12-30": 1362,
     "2026-12-29": 1356,
     "2026-12-28": 1352,
@@ -13102,8 +13170,8 @@
     "2026-12-14": 1302,
     "2026-12-13": 1298
   },
-  "publicationStatus": "delayed",
-  "notice": "2026-12-30 · 5 stories · Today’s edition is delayed",
-  "publishedAt": "2026-12-31T14:56:47.567Z",
-  "contentHash": "4ab86e323d31c34c8117d5e77168cb4f8e0d0ff68f71dff7045ca9f793a88ae0"
+  "publicationStatus": "partial",
+  "notice": "2026-12-31 · Partial edition · 3 stories from 2 source publishers. Target: 5–8 stories from at least 3 publishers.",
+  "publishedAt": "2026-12-31T16:23:45.489Z",
+  "contentHash": "1bb084bf86cfb65aa3e873f26b7586825f46027bab00227c147fe3845b203734"
 }

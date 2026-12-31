@@ -568,13 +568,16 @@
     "2026-12-30:1362": "news/2026-12-30/nvidia-took-part-in-139-investment-deals-in-2026-pitchbook-says-1362.html",
     "2026-12-30:1361": "news/2026-12-30/meta-ai-chief-alexandr-wang-apologizes-for-language-in-recorded-ai-remarks-1361.html",
     "2026-12-30:1364": "news/2026-12-30/xpeng-ceo-expects-humanoid-robots-to-earn-more-profit-than-its-cars-within-four-years-1364.html",
-    "2026-12-30:1365": "news/2026-12-30/sony-tells-playstation-users-about-ai-training-policy-added-in-september-1365.html"
+    "2026-12-30:1365": "news/2026-12-30/sony-tells-playstation-users-about-ai-training-policy-added-in-september-1365.html",
+    "2026-12-31:1366": "news/2026-12-31/google-says-an-attacker-copied-code-from-two-gemini-4-models-1366.html",
+    "2026-12-31:1369": "news/2026-12-31/google-will-remove-camera-coach-from-pixel-phones-on-january-31-1369.html",
+    "2026-12-31:1368": "news/2026-12-31/oracle-could-borrow-up-to-15-7-billion-from-broadcom-for-openai-chips-report-says-1368.html"
   },
   "counts": {
-    "stories": 567,
-    "editions": 115,
+    "stories": 570,
+    "editions": 116,
     "themes": 11,
-    "sitemap": 701
+    "sitemap": 705
   },
   "files": {
     "news/2026-09-01.html": {
@@ -3282,8 +3285,8 @@
       "lastmod": "2026-12-29"
     },
     "news/2026-12-30.html": {
-      "sha256": "edcb843482a709df136a4697b935a10fcebc6e6c69ac938db52f615e6a0586b7",
-      "lastmod": "2026-12-30"
+      "sha256": "8c73990e7d3f4005b1b57ec57779e5bc33631060f84ffe05b47738f23f2fe3d4",
+      "lastmod": "2026-12-31"
     },
     "news/2026-12-30/anthropic-removes-device-scanner-from-claude-desktop-for-windows-and-macos-1363.html": {
       "sha256": "17d13096ebf86419f2e48d9ef4d3560ff32559a9ceadf79c048498ef21f1c66d",
@@ -3304,6 +3307,22 @@
     "news/2026-12-30/xpeng-ceo-expects-humanoid-robots-to-earn-more-profit-than-its-cars-within-four-years-1364.html": {
       "sha256": "df638425cd563acbe39f4b5d9335657d8dce27cd34229f096eeb658cfcae87a1",
       "lastmod": "2026-12-30"
+    },
+    "news/2026-12-31.html": {
+      "sha256": "4971917e02b134d422a955288a0ff9d9805b88edcfc6e908c59a255a1d231585",
+      "lastmod": "2026-12-31"
+    },
+    "news/2026-12-31/google-says-an-attacker-copied-code-from-two-gemini-4-models-1366.html": {
+      "sha256": "592bb90df17d86d9cff55ecdee065cc0d0413e233a5a4b49ab71fc7e6712c2e7",
+      "lastmod": "2026-12-31"
+    },
+    "news/2026-12-31/google-will-remove-camera-coach-from-pixel-phones-on-january-31-1369.html": {
+      "sha256": "9919cce2ae2cefc7347c1c77b819df6df5c46edc068734bb667bf6038c8cda63",
+      "lastmod": "2026-12-31"
+    },
+    "news/2026-12-31/oracle-could-borrow-up-to-15-7-billion-from-broadcom-for-openai-chips-report-says-1368.html": {
+      "sha256": "cc542f0934e06d97be4b2aa423e80a17614d27c2517b7024147a6299658fe726",
+      "lastmod": "2026-12-31"
     },
     "themes/agent-economics.html": {
       "sha256": "8c653d7dec707034e325d2beafddb8398dfc548bd7f7a725adc8e73b9252a6f4",
@@ -3350,10 +3369,10 @@
       "lastmod": "2026-12-23"
     },
     "sitemap.xml": {
-      "sha256": "6700d59d781cdc1759f90ccd82121605a2c919a3547c7bf65dda8e650c5e480a"
+      "sha256": "d5d3fc30889ab01307958aea2ed02976194f241ee41d8b08d54a342e2455e73d"
     },
     "js/analytics-pages.js": {
-      "sha256": "1fd9a1098503ebc25be3795de597488d03574cda24475fcc386fed3c54d43779"
+      "sha256": "2bda649febc639a37ae44f4092ca95ef1553ccfb8bba9c4afd2f6486b8e9f925"
     }
   }
 }
