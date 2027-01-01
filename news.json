@@ -2,11 +2,11 @@
   "version": 1,
   "digestDate": "2026-12-31",
   "latestSavedDigest": "2026-12-31",
-  "fresh": true,
+  "fresh": false,
   "coverage": {
-    "count": 4,
-    "sourceCount": 3,
-    "targetMin": 5,
+    "count": 0,
+    "sourceCount": 0,
+    "targetMin": 3,
     "targetMax": 8,
     "minSources": 3,
     "healthy": false
@@ -13189,8 +13189,8 @@
     "2026-12-14": 1302,
     "2026-12-13": 1298
   },
-  "publicationStatus": "thin",
-  "notice": "2026-12-31 · Partial edition · 4 stories from 3 source publishers. Target: 5–8 stories from at least 3 publishers.",
-  "publishedAt": "2026-12-31T16:40:05.021Z",
-  "contentHash": "8d6aec9cda9e47651f56e15508caae288f49db5e046fafb72d3624b5a5139e32"
+  "publicationStatus": "delayed",
+  "notice": "2026-12-31 · 4 stories · Today’s edition is delayed",
+  "publishedAt": "2027-01-01T08:11:49.753Z",
+  "contentHash": "af1795320a9636620d9d16bb646b00c9434e3f1ccf6de4731b0a2528c74a1001"
 }
