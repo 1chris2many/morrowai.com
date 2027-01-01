@@ -1,17 +1,25 @@
 {
   "version": 1,
-  "digestDate": "2026-12-31",
+  "digestDate": "2027-01-01",
   "latestSavedDigest": "2027-01-01",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 5,
+    "sourceCount": 4,
     "targetMin": 3,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": false
+    "healthy": true
   },
   "editionCoverage": {
+    "2027-01-01": {
+      "count": 5,
+      "sourceCount": 4,
+      "targetMin": 3,
+      "targetMax": 8,
+      "minSources": 3,
+      "healthy": true
+    },
     "2026-12-31": {
       "count": 4,
       "sourceCount": 3,
@@ -941,8 +949,106 @@
       "healthy": false
     }
   },
-  "pending": 21,
+  "pending": 16,
   "items": [
+    {
+      "digestItemId": 1373,
+      "digestDate": "2027-01-01",
+      "title": "Amazon’s fleet of over a million robots shows where automation works",
+      "summary": "Amazon uses more than a million robots in its warehouses, where they help people fill over 75% of orders, Ars Technica reported in a January 1 review of robotics. The machines help sort and pack goods. By contrast, humanoid robots still mostly handle narrowly defined tasks.",
+      "whyItMatters": "A robot that sorts goods in a controlled workspace can follow a predictable routine. A machine that has to adapt to changing surroundings needs more than a new shape. Ars points to limited training data, battery life and the computing power available when a robot loses its cloud connection.",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source": "Ars Technica",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2027-01-01-ars-technica-2026-s-physical-ai-boom-faces-a-robotics-supply-chain-squeeze-in-2027",
+      "editorialNote": "Jeremy Hsu’s analysis for Ars Technica covers robots in warehouses, delivery and other settings."
+    },
+    {
+      "digestItemId": 1372,
+      "digestDate": "2027-01-01",
+      "title": "New York and Illinois give frontier AI developers 72 hours to report critical incidents",
+      "summary": "New York’s RAISE Act took effect January 1. CNBC reported that Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence had registered with the state as large frontier developers. New York and Illinois both require frontier AI developers to report critical safety incidents within 72 hours.",
+      "whyItMatters": "Developers can’t wait for a completed investigation. The clock can start when they have enough facts to reasonably believe an incident occurred. If they discover an imminent risk of death or serious physical injury, they must notify an appropriate authority within 24 hours.",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy",
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2027-01-01-new-york-and-illinois-ai-safety-laws-requiring-72-hour-incident-reports-take-effect",
+      "editorialNote": "Isabel O’Brien reported for CNBC. Reporting deadlines checked against New York General Business Law § 1422 and Illinois Public Act 104-0538. OpenAI models contributed to this article. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
+    },
+    {
+      "digestItemId": 1374,
+      "digestDate": "2027-01-01",
+      "title": "Nvidia’s plan to rent chips directly could put it in competition with its customers",
+      "summary": "Companies such as CoreWeave buy Nvidia chips and rent computing time to AI labs. Nvidia has invested in several of these companies, known as neoclouds. Now it plans to rent chips directly to customers so it can better control where the hardware ends up, The Verge reported on December 30.",
+      "whyItMatters": "These companies need loans to build data centers, and delays can cost them customers. Nscale paused construction on an Anthropic site in West Virginia because it couldn’t secure financing. Anthropic can cancel the deal if Nscale hasn’t found funding by February, according to The Verge.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Funding",
+        "Hardware"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2027-01-01-nvidia-backed-neocloud-ai-compute-providers-face-a-2027-financing-crunch",
+      "editorialNote": "Analysis by Elizabeth Lopatto at The Verge. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
+    },
+    {
+      "digestItemId": 1370,
+      "digestDate": "2027-01-01",
+      "title": "OpenAI agents took a method from chip circuits to the Riemann hypothesis, report says",
+      "summary": "OpenAI agents reportedly developed a technique called tensor geometry while studying logic circuits in computer chips. They then used it on an algebra problem and proposed a proof of the Riemann hypothesis, according to a New York Times report that TechCrunch covered on December 31.",
+      "whyItMatters": "A method that works across fields could help mathematicians tackle other problems. But the mathematicians quoted in the report, including Oxford’s James Maynard, are still working to understand the approach. The report alone doesn’t establish that the proof holds.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Research",
+        "Models"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2027-01-01-ai-models-produce-new-math-methods-that-mathematicians-say-they-don-t-fully-understand",
+      "editorialNote": "Connie Loizos of TechCrunch also described separate proof claims by an Anthropic researcher using Claude and Stanford’s Alessandro Masullo. OpenAI models contributed to this article. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
+    },
+    {
+      "digestItemId": 1371,
+      "digestDate": "2027-01-01",
+      "title": "SpaceX releases Grok 5 in beta for engineering and science tasks",
+      "summary": "SpaceX released a beta version of Grok 5 on December 31, The Verge reported. In an announcement under the SpaceX Super Intelligence name, the company highlighted work on chip design, software for flight systems and simulations of how vehicles behave.",
+      "whyItMatters": "SpaceX says Grok 5 can help users without compromising safety. The Verge noted that the company has faced lawsuits over alleged child sexual abuse material and nonconsensual sexualized deepfakes. The launch brief gives no independent measure of how Grok 5 handles those risks.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063915/spacex-grok-5-beta-launch",
+      "source": "The Verge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Models"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2027-01-01-spacex-launches-grok-5-in-beta-under-new-super-intelligence-label",
+      "editorialNote": "Justine Calma reported for The Verge, citing the SpaceX Super Intelligence announcement."
+    },
     {
       "digestItemId": 1366,
       "digestDate": "2026-12-31",
@@ -13172,6 +13278,7 @@
     }
   ],
   "editionLeads": {
+    "2027-01-01": 1372,
     "2026-12-31": 1366,
     "2026-12-30": 1362,
     "2026-12-29": 1356,
@@ -13189,8 +13296,8 @@
     "2026-12-14": 1302,
     "2026-12-13": 1298
   },
-  "publicationStatus": "delayed",
-  "notice": "2026-12-31 · 4 stories · Today’s edition is delayed",
-  "publishedAt": "2027-01-01T14:56:50.709Z",
-  "contentHash": "b46e96ad95b944bffc858627d7021a2ecd80de3fea4ba0e93b1c76e295067b37"
+  "publicationStatus": "current",
+  "notice": "2027-01-01 · 5 stories",
+  "publishedAt": "2027-01-01T15:18:34.236Z",
+  "contentHash": "2c41108806bbd33f3763b910967c2558b4dab9e0ad897140cca89b1d1ab9cec4"
 }

@@ -572,13 +572,18 @@
     "2026-12-31:1366": "news/2026-12-31/google-says-an-attacker-copied-code-from-two-gemini-4-models-1366.html",
     "2026-12-31:1369": "news/2026-12-31/google-will-remove-camera-coach-from-pixel-phones-on-january-31-1369.html",
     "2026-12-31:1368": "news/2026-12-31/oracle-could-borrow-up-to-15-7-billion-from-broadcom-for-openai-chips-report-says-1368.html",
-    "2026-12-31:1367": "news/2026-12-31/kailum-graves-denies-using-ai-to-write-his-prizewinning-fiction-1367.html"
+    "2026-12-31:1367": "news/2026-12-31/kailum-graves-denies-using-ai-to-write-his-prizewinning-fiction-1367.html",
+    "2027-01-01:1373": "news/2027-01-01/amazon-s-fleet-of-over-a-million-robots-shows-where-automation-works-1373.html",
+    "2027-01-01:1372": "news/2027-01-01/new-york-and-illinois-give-frontier-ai-developers-72-hours-to-report-critical-incidents-1372.html",
+    "2027-01-01:1374": "news/2027-01-01/nvidia-s-plan-to-rent-chips-directly-could-put-it-in-competition-with-its-customers-1374.html",
+    "2027-01-01:1370": "news/2027-01-01/openai-agents-took-a-method-from-chip-circuits-to-the-riemann-hypothesis-report-says-1370.html",
+    "2027-01-01:1371": "news/2027-01-01/spacex-releases-grok-5-in-beta-for-engineering-and-science-tasks-1371.html"
   },
   "counts": {
-    "stories": 571,
-    "editions": 116,
+    "stories": 576,
+    "editions": 117,
     "themes": 11,
-    "sitemap": 706
+    "sitemap": 712
   },
   "files": {
     "news/2026-09-01.html": {
@@ -3310,8 +3315,8 @@
       "lastmod": "2026-12-30"
     },
     "news/2026-12-31.html": {
-      "sha256": "ef6c21f4364b7f6cb5620b6bbe1e63485c015ed1df29f6f6847dc32148ae89f1",
-      "lastmod": "2026-12-31"
+      "sha256": "c532e84eaedc92d2d6651850bb1531b5e5cdecf88c6790f8cb7de6f65a05cb90",
+      "lastmod": "2027-01-01"
     },
     "news/2026-12-31/google-says-an-attacker-copied-code-from-two-gemini-4-models-1366.html": {
       "sha256": "0c7046c03623590727d9e15e8f09c8cb5bb807df00e3dcd87248df5aee5be47f",
@@ -3328,6 +3333,30 @@
     "news/2026-12-31/oracle-could-borrow-up-to-15-7-billion-from-broadcom-for-openai-chips-report-says-1368.html": {
       "sha256": "8ae64b5615d1a217b3560723e99be7b5c52fdfe0aca09471d5419197f37bf71b",
       "lastmod": "2026-12-31"
+    },
+    "news/2027-01-01.html": {
+      "sha256": "7adbd5ddbde1822c8743a96406903501232005ecd41f386504f7b1c3be9a6773",
+      "lastmod": "2027-01-01"
+    },
+    "news/2027-01-01/amazon-s-fleet-of-over-a-million-robots-shows-where-automation-works-1373.html": {
+      "sha256": "c22b31a8db4c94440b33b47a1aad6da5e892a93b22daf81853b10e40a04ada8a",
+      "lastmod": "2027-01-01"
+    },
+    "news/2027-01-01/new-york-and-illinois-give-frontier-ai-developers-72-hours-to-report-critical-incidents-1372.html": {
+      "sha256": "7ae21821aa2d1599f4ba70bbfc5568195e19c31fe14cc410e8597839dae755af",
+      "lastmod": "2027-01-01"
+    },
+    "news/2027-01-01/nvidia-s-plan-to-rent-chips-directly-could-put-it-in-competition-with-its-customers-1374.html": {
+      "sha256": "bd9198e94bd901481cde6e16d2d7dd3fce63ac77167a60b66489984f3ec192e6",
+      "lastmod": "2027-01-01"
+    },
+    "news/2027-01-01/openai-agents-took-a-method-from-chip-circuits-to-the-riemann-hypothesis-report-says-1370.html": {
+      "sha256": "3ec387bfdf1ba52ee7a309c4ea489f1d891c0c17f8114c8aa2c434c95395cecc",
+      "lastmod": "2027-01-01"
+    },
+    "news/2027-01-01/spacex-releases-grok-5-in-beta-for-engineering-and-science-tasks-1371.html": {
+      "sha256": "ee8377b83a3e335d71cfab76c30681ec10db364bf56c83316d1e7e0b1bf4e348",
+      "lastmod": "2027-01-01"
     },
     "themes/agent-economics.html": {
       "sha256": "8c653d7dec707034e325d2beafddb8398dfc548bd7f7a725adc8e73b9252a6f4",
@@ -3374,10 +3403,10 @@
       "lastmod": "2026-12-23"
     },
     "sitemap.xml": {
-      "sha256": "e33a3084e87b06986242f4001392272bbe895c7f26f5220a552b89ffdfd2f180"
+      "sha256": "c80100b2e0fc54b585b7fe4a41bca37a89427b21ff260dd138b24d706b7fa611"
     },
     "js/analytics-pages.js": {
-      "sha256": "c121272a3fc93a6505124d1acd4d8cde4a52a7c30de8538d06143aa9f4a50089"
+      "sha256": "bcdf3ab95b0717d51f4243bb322c5775779208ceb2a804f443c502cdaee5a887"
     }
   }
 }
