@@ -833,6 +833,34 @@
       "fingerprint": "86e46170bd75a14bea41f9591378076f1a120af0b18712800c65516d3bc4ab8b",
       "seoDescription": "Kailum Graves says he used Grammarly for editing. The Furphy award committee is investigating, and the journal Jacaranda withdrew two pieces.",
       "seoTitle": "Kailum Graves denies using AI to write prizewinning fiction"
+    },
+    "2027-01-01:1372": {
+      "fingerprint": "b1cf3444478cea642f8f1eb5e6e2377593c2d7921cc598f29bfd203f2ff489a7",
+      "seoDescription": "Six companies registered under New York’s RAISE Act. New York and Illinois give developers 72 hours to report critical AI safety incidents.",
+      "seoTitle": "New York and Illinois set 72-hour AI reporting deadlines",
+      "disclosure": true
+    },
+    "2027-01-01:1370": {
+      "fingerprint": "c6bbf9dc3825b517ab94b11e39ede7c5d0f2b2b3b63bf842e6e7c84a8cdf45df",
+      "seoDescription": "A report traces a proposed proof of the Riemann hypothesis to work on chip circuits. Mathematicians are still trying to understand the method.",
+      "seoTitle": "Report: OpenAI agents linked chips and number theory",
+      "disclosure": true
+    },
+    "2027-01-01:1374": {
+      "fingerprint": "80b941faf4529ef28f491e0368b7d39253484fb393407c175a46169197a1a301",
+      "seoDescription": "Nvidia has invested in companies that rent out computing time on its chips. Direct rentals could turn their supplier into a competitor.",
+      "seoTitle": "Nvidia’s chip rental plan could put it up against customers",
+      "disclosure": true
+    },
+    "2027-01-01:1371": {
+      "fingerprint": "2af2eac1fdd9e629b30b8c5177950769e8a1c783aa3d520704c856332a9e1dc1",
+      "seoDescription": "SpaceX says its Grok 5 beta can help engineers design chips, write flight software and simulate vehicles. The Verge reported the December 31 launch.",
+      "seoTitle": "SpaceX releases Grok 5 in beta for technical tasks"
+    },
+    "2027-01-01:1373": {
+      "fingerprint": "6f9c603252e01c8616527500ff43e2d1e4012cb15be7f4ecffe7271e99316466",
+      "seoDescription": "Robots help Amazon workers fill more than 75% of orders. An Ars Technica review explains why more general-purpose machines still struggle.",
+      "seoTitle": "What Amazon’s million warehouse robots actually do"
     }
   },
   "themes": {
