@@ -861,6 +861,22 @@
       "fingerprint": "6f9c603252e01c8616527500ff43e2d1e4012cb15be7f4ecffe7271e99316466",
       "seoDescription": "Robots help Amazon workers fill more than 75% of orders. An Ars Technica review explains why more general-purpose machines still struggle.",
       "seoTitle": "What Amazon’s million warehouse robots actually do"
+    },
+    "2027-01-02:1375": {
+      "fingerprint": "95eb03574dbab33e206b087b44f0188194036af1070cedc600fe2595e6ec3de6",
+      "seoDescription": "Anthropic says Claude apps sent titles and some location data to Sift. Full conversations were not shared, and the vendor is deleting the data.",
+      "seoTitle": "Anthropic discloses Claude data sent to Sift",
+      "disclosure": true
+    },
+    "2027-01-02:1377": {
+      "fingerprint": "c7f2c0ce3d58283f53f4f5d26e5ca857b292e5589ffb9440b187efc3119e75d6",
+      "seoDescription": "The FAA acquired a warrant for a potential stake of up to 10% in Air Space Intelligence, with no obligation to exercise it.",
+      "seoTitle": "FAA gets equity option in Air Space Intelligence"
+    },
+    "2027-01-02:1376": {
+      "fingerprint": "a5f5916d7660e57756a222036c6dd779419a6e052fe4dae400c8b9f3b210d800",
+      "seoDescription": "China’s draft AI law would impose safety duties and emergency intervention powers. Public comment runs through January 29, 2027.",
+      "seoTitle": "China seeks comment on draft AI law"
     }
   },
   "themes": {
