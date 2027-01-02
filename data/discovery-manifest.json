@@ -577,13 +577,16 @@
     "2027-01-01:1372": "news/2027-01-01/new-york-and-illinois-give-frontier-ai-developers-72-hours-to-report-critical-incidents-1372.html",
     "2027-01-01:1374": "news/2027-01-01/nvidia-s-plan-to-rent-chips-directly-could-put-it-in-competition-with-its-customers-1374.html",
     "2027-01-01:1370": "news/2027-01-01/openai-agents-took-a-method-from-chip-circuits-to-the-riemann-hypothesis-report-says-1370.html",
-    "2027-01-01:1371": "news/2027-01-01/spacex-releases-grok-5-in-beta-for-engineering-and-science-tasks-1371.html"
+    "2027-01-01:1371": "news/2027-01-01/spacex-releases-grok-5-in-beta-for-engineering-and-science-tasks-1371.html",
+    "2027-01-02:1375": "news/2027-01-02/anthropic-says-claude-sent-chat-titles-and-some-location-data-to-fraud-vendor-sift-1375.html",
+    "2027-01-02:1376": "news/2027-01-02/china-opens-consultation-on-draft-ai-law-with-emergency-shutdown-powers-1376.html",
+    "2027-01-02:1377": "news/2027-01-02/faa-gets-an-option-to-acquire-up-to-10-of-ai-flight-planning-firm-air-space-intelligence-1377.html"
   },
   "counts": {
-    "stories": 576,
-    "editions": 117,
+    "stories": 579,
+    "editions": 118,
     "themes": 11,
-    "sitemap": 712
+    "sitemap": 716
   },
   "files": {
     "news/2026-09-01.html": {
@@ -3335,8 +3338,8 @@
       "lastmod": "2026-12-31"
     },
     "news/2027-01-01.html": {
-      "sha256": "7adbd5ddbde1822c8743a96406903501232005ecd41f386504f7b1c3be9a6773",
-      "lastmod": "2027-01-01"
+      "sha256": "d93fa07b6de3e7e61ff0e11513409e46af8e67676dd230af243349ce6f2d559f",
+      "lastmod": "2027-01-02"
     },
     "news/2027-01-01/amazon-s-fleet-of-over-a-million-robots-shows-where-automation-works-1373.html": {
       "sha256": "c22b31a8db4c94440b33b47a1aad6da5e892a93b22daf81853b10e40a04ada8a",
@@ -3357,6 +3360,22 @@
     "news/2027-01-01/spacex-releases-grok-5-in-beta-for-engineering-and-science-tasks-1371.html": {
       "sha256": "ee8377b83a3e335d71cfab76c30681ec10db364bf56c83316d1e7e0b1bf4e348",
       "lastmod": "2027-01-01"
+    },
+    "news/2027-01-02.html": {
+      "sha256": "c526c9be1535bfe7b16688e2a827afdf72bf62e405e8ad190eb70a9571bee2ad",
+      "lastmod": "2027-01-02"
+    },
+    "news/2027-01-02/anthropic-says-claude-sent-chat-titles-and-some-location-data-to-fraud-vendor-sift-1375.html": {
+      "sha256": "fcf7e600077c207a015aa597a3f8cbf576c6f086b562e05085a0a60d9f2efabc",
+      "lastmod": "2027-01-02"
+    },
+    "news/2027-01-02/china-opens-consultation-on-draft-ai-law-with-emergency-shutdown-powers-1376.html": {
+      "sha256": "8ef618932fe961807dea069196e08159657bdcce25a11e9855e723199b0d730d",
+      "lastmod": "2027-01-02"
+    },
+    "news/2027-01-02/faa-gets-an-option-to-acquire-up-to-10-of-ai-flight-planning-firm-air-space-intelligence-1377.html": {
+      "sha256": "293f58eb84ad4d72b5a361575a8f78561d6939d8d0f51f778edae6b84d46c749",
+      "lastmod": "2027-01-02"
     },
     "themes/agent-economics.html": {
       "sha256": "8c653d7dec707034e325d2beafddb8398dfc548bd7f7a725adc8e73b9252a6f4",
@@ -3403,10 +3422,10 @@
       "lastmod": "2026-12-23"
     },
     "sitemap.xml": {
-      "sha256": "c80100b2e0fc54b585b7fe4a41bca37a89427b21ff260dd138b24d706b7fa611"
+      "sha256": "cad1ba1c2ca1c8fbfe2d0257b7e6961667271ecbbda48abb0d6e2d11a3aa3a6f"
     },
     "js/analytics-pages.js": {
-      "sha256": "bcdf3ab95b0717d51f4243bb322c5775779208ceb2a804f443c502cdaee5a887"
+      "sha256": "a2e5ea48af695a1beee305a6ece9b2420e5332100afb3db6105a27c3d8559ff4"
     }
   }
 }

@@ -1,17 +1,25 @@
 {
   "version": 1,
-  "digestDate": "2027-01-01",
+  "digestDate": "2027-01-02",
   "latestSavedDigest": "2027-01-02",
-  "fresh": false,
+  "fresh": true,
   "coverage": {
-    "count": 0,
-    "sourceCount": 0,
+    "count": 3,
+    "sourceCount": 3,
     "targetMin": 3,
     "targetMax": 8,
     "minSources": 3,
-    "healthy": false
+    "healthy": true
   },
   "editionCoverage": {
+    "2027-01-02": {
+      "count": 3,
+      "sourceCount": 3,
+      "targetMin": 3,
+      "targetMax": 8,
+      "minSources": 3,
+      "healthy": true
+    },
     "2027-01-01": {
       "count": 5,
       "sourceCount": 4,
@@ -949,8 +957,65 @@
       "healthy": false
     }
   },
-  "pending": 19,
+  "pending": 16,
   "items": [
+    {
+      "digestItemId": 1375,
+      "digestDate": "2027-01-02",
+      "title": "Anthropic says Claude sent chat titles and some location data to fraud vendor Sift",
+      "summary": "Anthropic said on January 1 that Claude’s web and desktop apps unintentionally sent chat, project and artifact titles to fraud-prevention vendor Sift from June 2024 through December 2026, with shorter windows for Claude Code and Duet. Some page addresses could contain pre-filled prompts; mobile app versions released from September 2025 through July 2026 could also transmit location when users had granted access. Anthropic said full conversations were not shared and Sift is deleting the data.",
+      "whyItMatters": "A chat title can quote a prompt verbatim, so sending metadata can expose what a user wrote even without sending the conversation. Anthropic is auditing its other vendors; the boundary that matters is what leaves the app, not what the field is called.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Security"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2027-01-02-anthropic-says-it-unintentionally-sent-claude-chat-and-location-data-to-a-third-party-vendor-for-over-two-years",
+      "editorialNote": "Emma Roth reported for The Verge. Details checked against Anthropic’s support disclosure. Disclosure: this article includes editorial contributions produced with Anthropic's Claude models."
+    },
+    {
+      "digestItemId": 1376,
+      "digestDate": "2027-01-02",
+      "title": "China opens consultation on draft AI law with emergency shutdown powers",
+      "summary": "China’s legislature released an 81-article draft AI law on December 31 for public comment through January 29. The accompanying State Council explanation describes powers to interrupt systems, suspend functions or restrict access during major emergencies, alongside stronger safety obligations for critical AI. The proposal has received its first reading and is not enacted law.",
+      "whyItMatters": "The draft combines duties to test and monitor critical systems with powers to intervene when an emergency develops. That would make maintaining control an ongoing responsibility for providers, while leaving the rules open to revision during the legislative process.",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "source": "The Guardian",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2027-01-02-china-proposes-draft-ai-law-giving-regulators-power-to-shut-down-runaway-models",
+      "editorialNote": "The Guardian’s January 1 report, checked against the Ministry of Justice account and the State Council explanation reproduced by NPC Observer."
+    },
+    {
+      "digestItemId": 1377,
+      "digestDate": "2027-01-02",
+      "title": "FAA gets an option to acquire up to 10% of AI flight-planning firm Air Space Intelligence",
+      "summary": "The FAA announced a December 31 agreement giving it a warrant to acquire shares in Air Space Intelligence, obtained without upfront payment and with no obligation to exercise it. An agency spokesperson told CNBC the option covers up to 10% of the company. ASI’s SMART flight-planning tool is separate from air traffic control systems; the FAA expects its broader Flow Management Data and Services platform to be operable by the end of 2027.",
+      "whyItMatters": "The warrant gives the government a potential financial return alongside the technology it buys. The FAA says proceeds would go to the Treasury, or back into the airspace system with congressional approval; receiving the warrant does not mean the agency already owns the shares.",
+      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "source": "CNBC",
+      "linkKind": "article",
+      "newsletters": [],
+      "tags": [
+        "Policy"
+      ],
+      "themes": [],
+      "reviewed": true,
+      "reviewMethod": "automated-publication-checks-v1",
+      "anchor": "story-2027-01-02-faa-strikes-deal-for-a-potential-equity-stake-in-ai-air-traffic-firm-air-space-intelligence",
+      "editorialNote": "Laya Neelakandan and Sara Salinas reported for CNBC. Terms checked against the FAA’s December 31 release."
+    },
     {
       "digestItemId": 1373,
       "digestDate": "2027-01-01",
@@ -13278,6 +13343,7 @@
     }
   ],
   "editionLeads": {
+    "2027-01-02": 1375,
     "2027-01-01": 1372,
     "2026-12-31": 1366,
     "2026-12-30": 1362,
@@ -13296,8 +13362,8 @@
     "2026-12-14": 1302,
     "2026-12-13": 1298
   },
-  "publicationStatus": "delayed",
-  "notice": "2027-01-01 · 5 stories · Today’s edition is delayed",
-  "publishedAt": "2027-01-02T14:56:53.793Z",
-  "contentHash": "40e2e5b4b59860f1ce103e675af291b576a7e66ec6572c2f0c89697fbb11d10c"
+  "publicationStatus": "current",
+  "notice": "2027-01-02 · 3 stories",
+  "publishedAt": "2027-01-02T16:08:56.450Z",
+  "contentHash": "faa678a156e87c251bc4700aefcaf8f4bc2b52fc01e31c44570859963cf0890d"
 }
